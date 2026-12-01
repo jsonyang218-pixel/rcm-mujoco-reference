@@ -1,0 +1,32 @@
+{
+  "fps": 25,
+  "resolution": [
+    1280,
+    720
+  ],
+  "source": "saved closed-loop trajectory replay",
+  "segments": [
+    {
+      "target": "E08",
+      "indices": "0..1399",
+      "speed": "4x"
+    },
+    {
+      "target": "E08",
+      "indices": "1400..1599",
+      "speed": "0.5x; 10s simulation shown over 20s"
+    },
+    {
+      "target": "E41 below_receding",
+      "indices": "0..239",
+      "speed": "1x 12s",
+      "separate_initialization": true
+    }
+  ],
+  "sources": {
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_quantization_recovery_v3/candidate2/standard/E08/cycles.jsonl": "edc8ba1aca9213ad8fc35fb8c415edc82e18eaf9fe2f245ba7a3699b151962ad",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_quantization_recovery_v3/candidate2/near/below_receding/cycles.jsonl": "d579194f2f00741a1498fdbf88530f60e519c23463ed6b490b2c807271e896e0",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_quantization_recovery_v3/candidate2/checkpoint.pth": "dae7252fe5ee1af6a35d39974b395b674f9b6607175b8e6d984d5331812cd843"
+  },
+  "nframes": 1238
+}

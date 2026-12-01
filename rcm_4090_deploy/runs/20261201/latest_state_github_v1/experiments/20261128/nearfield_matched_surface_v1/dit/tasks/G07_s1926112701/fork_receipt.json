@@ -1,0 +1,244 @@
+{
+  "job": {
+    "id": "G07_s1926112701",
+    "target_id": "G07",
+    "seed": 1926112701,
+    "target_robot_mm": [
+      0.8146491462629204,
+      5.767955344028558,
+      23.26795324595435
+    ],
+    "target_world_mm": [
+      348.56066532869704,
+      -10.446102829099283,
+      372.4375947725473
+    ],
+    "goal_state_si": [
+      0.03499734216465323,
+      -0.002624284621911993,
+      0.019986050328016328
+    ],
+    "fork": {
+      "mode": "exact_replay_recorded_raw_robot_targets",
+      "source_trajectory": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_v3_generalization_v1/tasks/G07_s1926112701/cycles.jsonl",
+      "source_trajectory_sha256": "7fda922ba09cfcc4d5469ab9a33370e52008f2e4679e8c9bb218d154b870d264",
+      "cutoff_cycle": 685,
+      "cutoff_time_s": 34.200000000000195,
+      "selection_rule": "chronological first recorded pre-tick with valid measured OCT norm <= 0.050 mm",
+      "measured_OCT_norm_mm": 0.04524053774240063,
+      "actual_XYZ_error_um": 45.1930682416954,
+      "prefix_cycles": 684,
+      "prefix_path": "forks/G07_s1926112701/prefix.json",
+      "prefix_sha256": "a04973869fd92295f954def08cb726bb48d02c3b56a1106c9301b255c027a5ec",
+      "history_source": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_v3_generalization_v1/tasks/G07_s1926112701/sensors/0684.npz",
+      "previous_history_source": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_v3_generalization_v1/tasks/G07_s1926112701/sensors/0683.npz"
+    }
+  },
+  "source": {
+    "mode": "exact_replay_recorded_raw_robot_targets",
+    "cutoff_cycle": 685,
+    "source_history": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_v3_generalization_v1/tasks/G07_s1926112701/sensors/0684.npz",
+    "previous_history": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_v3_generalization_v1/tasks/G07_s1926112701/sensors/0683.npz"
+  },
+  "prefix_replay": {
+    "cycles": 684,
+    "max_abs_state_deg_deg_mm": 0.0,
+    "max_abs_velocity_deg_deg_mm_s": 0.0,
+    "max_abs_encoder_counts": 0,
+    "max_abs_needle_xyz_mm": 0.0,
+    "max_abs_post_state_deg_deg_mm": 0.0,
+    "max_abs_post_needle_xyz_mm": 0.0,
+    "first_mismatch_cycle": null,
+    "exact_zero": true
+  },
+  "initialization_error": {
+    "state_deg_deg_mm": 0.0,
+    "velocity_deg_deg_mm_s": 0.0,
+    "encoder_counts": 0,
+    "needle_xyz_mm": 0.0
+  },
+  "frozen_state_sha256": "50fb9afefc139c594962fba4eb818c2cdca3f7f94a37c771c37a2cbce68b2444",
+  "frozen_backend": {
+    "fields": {
+      "initial_robot": [
+        0,
+        1466018,
+        893518,
+        0
+      ],
+      "initial_handles": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "needle_profile": "legacy",
+      "offset_sign": 1.0,
+      "tip_offset_mm": 4.0,
+      "tau_s": 0.04,
+      "timeout_s": 0.5,
+      "speed_limits": [
+        10.0,
+        10.0,
+        2.0
+      ],
+      "robot": [
+        1108,
+        1453803,
+        2166219,
+        0
+      ],
+      "handles": [
+        133,
+        -19,
+        16971,
+        0
+      ],
+      "target": [
+        1108,
+        1453800,
+        2166343,
+        0
+      ],
+      "_native": [
+        1.9943898115316216,
+        54.093536106092124,
+        33.941190644194315
+      ],
+      "_target_native": [
+        1.9944,
+        54.09350055501221,
+        33.94313457321858
+      ],
+      "_anchor_robot": [
+        0,
+        1466018,
+        893518,
+        0
+      ],
+      "_anchor_handles": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "last_command_s": 34.1500000000002,
+      "now_s": 34.200000000000195,
+      "fault": null,
+      "status": "moving",
+      "accepted_commands": 684
+    },
+    "history_records": 685,
+    "time_s": 34.200000000000195,
+    "actual_velocity_rad_rad_m_per_s": [
+      0.0,
+      -3.259499505613335e-05,
+      9.683072886547406e-05
+    ],
+    "revision": 685,
+    "epoch": 1,
+    "control_period_s": 0.05,
+    "integration_step_s": 0.002,
+    "driver": {
+      "variant": "g10",
+      "control_gear": 10,
+      "kinematics_path": "/home/him1/mujoco_bc/rcm_4090_deploy/mujoco_model/vendor/simulation_driver/ros_msg/src/robot_control/kinematics.py",
+      "kinematics_sha256": "e48eb4a909208e8d1caa3ee2a7aff157de91c808730282dd17ccb17a46591530"
+    }
+  },
+  "sensor_match": {
+    "current_rgb_exact": true,
+    "current_OCT_exact": true,
+    "previous_rgb_sha256": "cfcff07fb3852420d715843b32de19b27253d89f29e14543bf6477cbf4e03582",
+    "previous_OCT_sha256": "86da473e08d88c8bee3f9bafda76c1a797f983d3eb30703536d34f6144a8f23d",
+    "current_rgb_sha256": "db742569571aad61682a2402e9b4505af0082b86ebdabe27dc4d556294701a98",
+    "current_OCT_sha256": "4713bfcf6cd00517ac00b65113277d93698520f7d1ae76fea34bffacce504c48"
+  },
+  "input_signature": {
+    "target_id": "G07",
+    "seed": 1926112701,
+    "state_deg_deg_mm": [
+      1.9944,
+      -0.142469678741719,
+      19.941191821641294
+    ],
+    "actual_velocity_deg_deg_mm_s": [
+      0.0,
+      -0.0018675556499662248,
+      0.09683072886547406
+    ],
+    "previous_accepted_deg_deg_mm": [
+      0.001019787508994341,
+      -0.0015173478750512004,
+      0.007702425122261047
+    ],
+    "previous_rgb_sha256": "cfcff07fb3852420d715843b32de19b27253d89f29e14543bf6477cbf4e03582",
+    "previous_OCT_sha256": "86da473e08d88c8bee3f9bafda76c1a797f983d3eb30703536d34f6144a8f23d",
+    "current_rgb_sha256": "db742569571aad61682a2402e9b4505af0082b86ebdabe27dc4d556294701a98",
+    "current_OCT_sha256": "4713bfcf6cd00517ac00b65113277d93698520f7d1ae76fea34bffacce504c48"
+  },
+  "input_signature_sha256": "b15e87f6102bc1ab2445c5836261b8c9b31f665bc3c7713d1f5a6aacfcd85dac",
+  "target_world_mm": [
+    348.56066532869704,
+    -10.446102829099283,
+    372.4375947725473
+  ],
+  "initial_true_error_um": 45.1930682416954,
+  "current_sensor_path": "sensors/0684.npz",
+  "eye_reference": {
+    "center_mm": [
+      341.639398138278,
+      -11.2607519753622,
+      382.20653166679705
+    ],
+    "rotation": [
+      [
+        -2.7755575615628914e-17,
+        0.8191520442889921,
+        0.5735764363510466
+      ],
+      [
+        1.0000000000000004,
+        -2.7755575615628914e-17,
+        0.0
+      ],
+      [
+        0.0,
+        0.5735764363510466,
+        -0.819152044288992
+      ]
+    ],
+    "radii_mm": [
+      12.0,
+      11.5,
+      12.0
+    ]
+  },
+  "initial_surface": {
+    "world_xyz_mm": [
+      348.53220793456745,
+      -10.451976515352172,
+      372.47220820846826
+    ],
+    "eye_local_mm": [
+      0.8087754600100291,
+      0.06288067600906544,
+      11.927444240061599
+    ],
+    "normalized_xyz": [
+      0.06739795500083576,
+      0.005467884870353517,
+      0.9939536866717998
+    ],
+    "ellipsoid_value": 0.9925163133517126,
+    "normalized_radius": 0.9962511296614487,
+    "signed_radial_surface_offset_mm": -0.04498638877493387,
+    "signed_radial_surface_offset_um": -44.98638877493387,
+    "inside_ellipsoid": true,
+    "posterior_cap": true,
+    "outside_posterior_proxy": false,
+    "inside_clearance_lower_bound_mm": 0.043112008893340104,
+    "outside_depth_mm": 0.0
+  },
+  "exact_recorded_state_verified": true
+}

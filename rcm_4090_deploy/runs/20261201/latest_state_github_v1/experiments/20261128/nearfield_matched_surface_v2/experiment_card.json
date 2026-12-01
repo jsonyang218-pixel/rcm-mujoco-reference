@@ -1,0 +1,43 @@
+{
+  "name": "nearfield_matched_surface_v2",
+  "created_at": "2026-11-28T15:18:30.030465+08:00",
+  "status": "frozen_before_policy_actions",
+  "source_plan_sha256": "3e9c646c4e8d0f3b1ac7bd47252472d9c190a470ae534c9add73990ffbeb8678",
+  "plan_sha256": "71eb3e39884e18af142fde90bd48f4d96e18b1735890b6df7360184270a7a585",
+  "methods": [
+    "dit",
+    "diffusion_policy",
+    "flow_policy"
+  ],
+  "protocol": {
+    "shared_fork": true,
+    "three_methods_per_target_seed": true,
+    "cycles": 240,
+    "control_period_s": 0.05,
+    "driver": "G10",
+    "integration_step_s": 0.002,
+    "integration_steps_per_tick": 25,
+    "replan_each_tick": true,
+    "action_execute_steps": 1,
+    "same_action_limits": true,
+    "no_geometry_or_teacher_control": true,
+    "no_training": true,
+    "near_far_switch_during_method_episode": false,
+    "success": "last 200 post-action XYZ errors <=20 um including final cycle",
+    "surface_joint_success": "target success AND no recorded 50 ms post-action tip outside eye_reference posterior proxy across all 240 cycles",
+    "initial_surface_outside": "reported separately as a mandatory stratum, never altered or dropped",
+    "failures": "all planned episodes remain in original denominator"
+  },
+  "adaptations": {
+    "dit": "task-local evaluator loads frozen candidate2; original v3 relative OCT/state/velocity/previous-action input and fixed sample path retained",
+    "diffusion_policy": "official DiffusionUnetImagePolicy + DDPM; original paper_baselines_v1 RGB/OCT/motion adapter retained",
+    "flow_policy": "official FlowPolicy + task-local RGB/OCT replacement from paper_baselines_v1; original adapter retained"
+  },
+  "limitations": [
+    "10 targets with two paired sampling seeds are repeated controls, not 20 independent spatial targets",
+    "targets were already examined in earlier development analysis; this is not a blind test",
+    "the eye surface is an eye_reference ellipsoid proxy, not measured retina",
+    "no shaft/tissue collision or clinical safety claim",
+    "all three methods share training-data preparation but have different pretraining histories; near DiT uses an existing warm start while DP/Flow are scratch"
+  ]
+}

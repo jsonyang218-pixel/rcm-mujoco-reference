@@ -1,0 +1,48 @@
+{
+  "time": "2026-11-27T14:41:52.217412+08:00",
+  "command": [
+    "gnome-terminal",
+    "--window",
+    "--title=Paper DP and FlowPolicy official-core train then20loops",
+    "--working-directory=/home/him1/mujoco_bc/rcm_4090_deploy",
+    "--",
+    "bash",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/launch_train.sh",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/train_startup_1795761712089751777.fifo"
+  ],
+  "returncode": 0,
+  "stdout": "",
+  "stderr": "",
+  "events": [
+    {
+      "stage": "pipeline_actual_start",
+      "time": "2026-11-27T14:41:52.251085+08:00",
+      "pid": 391377,
+      "ppid": 391373,
+      "methods": [
+        "diffusion_policy",
+        "flow_policy"
+      ],
+      "resume": false
+    },
+    {
+      "time": "2026-11-27T14:41:56.302560+08:00",
+      "status": "failed_stage",
+      "method": "flow_policy",
+      "stage": "training_preflight",
+      "returncode": 1,
+      "evaluation_jobs": 20,
+      "evaluation_status": "blocked_by_training_failure",
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/flow_policy/training_preflight_1795761712254748512.log"
+    },
+    {
+      "stage": "first_optimizer_update",
+      "method": "diffusion_policy",
+      "pid": 391452,
+      "step": 1,
+      "time": "2026-11-27T14:42:05.074733+08:00",
+      "loss": 1.1944602727890015,
+      "parameter_count": 288840983
+    }
+  ]
+}

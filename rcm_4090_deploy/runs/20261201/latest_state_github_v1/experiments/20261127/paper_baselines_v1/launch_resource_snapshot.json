@@ -1,0 +1,62 @@
+{
+  "time": "2026-11-27T14:50:07.688859+08:00",
+  "nvidia_smi": "Fri Nov 27 14:50:07 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 595.99.02              Driver Version: 595.99.02      CUDA Version: 13.2     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA GeForce RTX 4090        Off |   00000000:01:00.0  On |                  Off |\n| 70%   54C    P2            216W /  450W |   25203MiB /  49140MiB |     76%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n\n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|    0   N/A  N/A            2615      G   /usr/lib/xorg/Xorg                      225MiB |\n|    0   N/A  N/A            2798      G   /usr/bin/gnome-shell                     47MiB |\n|    0   N/A  N/A            3868      G   ...rack-uuid=3190708988185955192        105MiB |\n|    0   N/A  N/A          165633      G   /usr/bin/nautilus                        17MiB |\n|    0   N/A  N/A          390560    C+G   ..._4090_deploy/.venv/bin/python       1783MiB |\n|    0   N/A  N/A          390561    C+G   ..._4090_deploy/.venv/bin/python       1783MiB |\n|    0   N/A  N/A          390562    C+G   ..._4090_deploy/.venv/bin/python       1783MiB |\n|    0   N/A  N/A          390563    C+G   ..._4090_deploy/.venv/bin/python       1783MiB |\n|    0   N/A  N/A          391202      G   ..._4090_deploy/.venv/bin/python        989MiB |\n|    0   N/A  N/A          391203      G   ..._4090_deploy/.venv/bin/python        989MiB |\n|    0   N/A  N/A          391204      G   ..._4090_deploy/.venv/bin/python        989MiB |\n|    0   N/A  N/A          391452      C   ..._4090_deploy/.venv/bin/python       7248MiB |\n|    0   N/A  N/A          391693      C   ..._4090_deploy/.venv/bin/python       7300MiB |\n+-----------------------------------------------------------------------------------------+\n",
+  "free": "               total        used        free      shared  buff/cache   available\nMem:            31Gi        19Gi       3.9Gi       129Mi       8.0Gi        11Gi\nSwap:          8.0Gi       2.1Gi       5.9Gi\n",
+  "processes": [
+    {
+      "pid": 390560,
+      "start_ticks": "52468573",
+      "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/evaluate.py --method raw_v5 --job G00_s1926112701 ",
+      "rss_kib": 2743792
+    },
+    {
+      "pid": 390561,
+      "start_ticks": "52468573",
+      "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/evaluate.py --method raw_v5 --job G00_s1926112702 ",
+      "rss_kib": 2762684
+    },
+    {
+      "pid": 390562,
+      "start_ticks": "52468573",
+      "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/evaluate.py --method raw_v5 --job G01_s1926112701 ",
+      "rss_kib": 2751580
+    },
+    {
+      "pid": 390563,
+      "start_ticks": "52468574",
+      "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/evaluate.py --method raw_v5 --job G01_s1926112702 ",
+      "rss_kib": 2755304
+    },
+    {
+      "pid": 391202,
+      "start_ticks": "52489124",
+      "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/evaluate.py --method geometry --job G00_s1926112701 --resume ",
+      "rss_kib": 1982444
+    },
+    {
+      "pid": 391203,
+      "start_ticks": "52489124",
+      "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/evaluate.py --method geometry --job G00_s1926112702 --resume ",
+      "rss_kib": 1984184
+    },
+    {
+      "pid": 391204,
+      "start_ticks": "52489125",
+      "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/evaluate.py --method geometry --job G01_s1926112701 --resume ",
+      "rss_kib": 2000700
+    },
+    {
+      "pid": 391452,
+      "start_ticks": "52505904",
+      "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/train.py --method diffusion_policy ",
+      "rss_kib": 2238100
+    },
+    {
+      "pid": 391693,
+      "start_ticks": "52522077",
+      "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/train.py --method flow_policy ",
+      "rss_kib": 1991868
+    }
+  ],
+  "active_experiment_workers": 9
+}

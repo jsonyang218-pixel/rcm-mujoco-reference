@@ -1,0 +1,120 @@
+{
+  "training_windows": 5941,
+  "bands": [
+    {
+      "range_um": [
+        0,
+        20
+      ],
+      "windows": 5570,
+      "episodes": 118,
+      "targets": {
+        "E40": 3014,
+        "E42": 2556
+      },
+      "input_class": {
+        "settled": 4556,
+        "approaching": 790,
+        "receding": 224
+      }
+    },
+    {
+      "range_um": [
+        20,
+        50
+      ],
+      "windows": 248,
+      "episodes": 99,
+      "targets": {
+        "E40": 151,
+        "E42": 97
+      },
+      "input_class": {
+        "receding": 12,
+        "settled": 15,
+        "approaching": 221
+      }
+    },
+    {
+      "range_um": [
+        50,
+        100
+      ],
+      "windows": 113,
+      "episodes": 60,
+      "targets": {
+        "E40": 83,
+        "E42": 30
+      },
+      "input_class": {
+        "settled": 19,
+        "receding": 12,
+        "approaching": 82
+      }
+    },
+    {
+      "range_um": [
+        100,
+        120
+      ],
+      "windows": 10,
+      "episodes": 10,
+      "targets": {
+        "E40": 5,
+        "E42": 5
+      },
+      "input_class": {
+        "receding": 6,
+        "settled": 4
+      }
+    },
+    {
+      "range_um": [
+        120,
+        150
+      ],
+      "windows": 0,
+      "episodes": 0,
+      "targets": {},
+      "input_class": {}
+    }
+  ],
+  "failure_state": {
+    "job": "G02_s1926112702",
+    "pre_cycle": 1266,
+    "observed_norm_um": 118.43778603130005,
+    "nearest_training_windows": [
+      {
+        "normalized_distance": 2.115745578455287,
+        "episode": "E40_below_70_A-1_B+1_approaching",
+        "distance_um": 66.52841709743161,
+        "input_class": "approaching"
+      },
+      {
+        "normalized_distance": 2.1344615524653068,
+        "episode": "E40_below_70_A-1_B+1_hold",
+        "distance_um": 64.52425762993073,
+        "input_class": "approaching"
+      },
+      {
+        "normalized_distance": 2.1462044010220613,
+        "episode": "E40_below_70_A-1_B+1_receding",
+        "distance_um": 61.81875373366959,
+        "input_class": "approaching"
+      },
+      {
+        "normalized_distance": 2.1564741361963438,
+        "episode": "E40_below_70_A-1_B+1_approaching",
+        "distance_um": 61.26717809612144,
+        "input_class": "approaching"
+      },
+      {
+        "normalized_distance": 2.1644734625062982,
+        "episode": "E40_below_70_A-1_B+1_receding",
+        "distance_um": 66.97563227264573,
+        "input_class": "approaching"
+      }
+    ]
+  },
+  "limitations": "Raw window counts are not effective sampling probabilities; nearest comparison uses fixed policy normalization and does not prove out-of-distribution or predict success; same-target validation is not blind."
+}

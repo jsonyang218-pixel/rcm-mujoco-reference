@@ -1,0 +1,338 @@
+{
+  "time": "2026-11-28T15:21:18.734564+08:00",
+  "result": "PASS",
+  "scope": "G00 repaired-history DiT parity against existing v3 cycles 661-668; interface validation only, not model selection",
+  "tolerances": {
+    "action_deg_deg_mm": 5e-07,
+    "state_and_world_mm": 1e-08,
+    "encoder": "exact integer equality",
+    "previous_action": "exact serialized value"
+  },
+  "checks": {
+    "compared_row_count": true,
+    "first_v3_cycle_is_cutoff": true,
+    "first_action_and_subsequent_actions_pass": true,
+    "all_previous_action_inputs_are_the_preceding_accepted": true,
+    "all_pre_and_post_encoders_exact": true,
+    "fork_receipt_previous_action_equals_last_prefix": true,
+    "prefix_replay_exact": true,
+    "all_25_g10_inner_samples_per_tick": true
+  },
+  "comparisons": [
+    {
+      "v3_cycle": 661,
+      "local_cycle": 1,
+      "values": {
+        "raw_action_max_abs_error": 0.0,
+        "accepted_action_max_abs_error": 0.0,
+        "pre_state_max_abs_error": 0.0,
+        "pre_velocity_max_abs_error": 0.0,
+        "pre_OCT_max_abs_error": 0.0,
+        "post_state_max_abs_error": 0.0,
+        "post_needle_xyz_max_abs_error_mm": 0.0
+      },
+      "pre_encoder_exact": true,
+      "post_encoder_exact": true,
+      "previous_action_input_exact": true,
+      "previous_action_input": [
+        0.0008931049960665405,
+        -0.0018078471766784787,
+        0.013132899068295956
+      ],
+      "expected_previous_action_input": [
+        0.0008931049960665405,
+        -0.0018078471766784787,
+        0.013132899068295956
+      ],
+      "checks": {
+        "raw_action_within_fp32_tolerance": true,
+        "accepted_action_within_fp32_tolerance": true,
+        "pre_state_within_tolerance": true,
+        "pre_velocity_within_tolerance": true,
+        "pre_OCT_within_fp32_tolerance": true,
+        "post_state_within_tolerance": true,
+        "post_needle_within_tolerance": true,
+        "pre_encoder_exact": true,
+        "post_encoder_exact": true,
+        "previous_action_input_exact": true
+      },
+      "pass": true
+    },
+    {
+      "v3_cycle": 662,
+      "local_cycle": 2,
+      "values": {
+        "raw_action_max_abs_error": 0.0,
+        "accepted_action_max_abs_error": 0.0,
+        "pre_state_max_abs_error": 0.0,
+        "pre_velocity_max_abs_error": 0.0,
+        "pre_OCT_max_abs_error": 0.0,
+        "post_state_max_abs_error": 0.0,
+        "post_needle_xyz_max_abs_error_mm": 0.0
+      },
+      "pre_encoder_exact": true,
+      "post_encoder_exact": true,
+      "previous_action_input_exact": true,
+      "previous_action_input": [
+        0.00042626855429261923,
+        0.0005170105141587555,
+        0.009719469584524632
+      ],
+      "expected_previous_action_input": [
+        0.00042626855429261923,
+        0.0005170105141587555,
+        0.009719469584524632
+      ],
+      "checks": {
+        "raw_action_within_fp32_tolerance": true,
+        "accepted_action_within_fp32_tolerance": true,
+        "pre_state_within_tolerance": true,
+        "pre_velocity_within_tolerance": true,
+        "pre_OCT_within_fp32_tolerance": true,
+        "post_state_within_tolerance": true,
+        "post_needle_within_tolerance": true,
+        "pre_encoder_exact": true,
+        "post_encoder_exact": true,
+        "previous_action_input_exact": true
+      },
+      "pass": true
+    },
+    {
+      "v3_cycle": 663,
+      "local_cycle": 3,
+      "values": {
+        "raw_action_max_abs_error": 0.0,
+        "accepted_action_max_abs_error": 0.0,
+        "pre_state_max_abs_error": 0.0,
+        "pre_velocity_max_abs_error": 0.0,
+        "pre_OCT_max_abs_error": 0.0,
+        "post_state_max_abs_error": 0.0,
+        "post_needle_xyz_max_abs_error_mm": 0.0
+      },
+      "pre_encoder_exact": true,
+      "post_encoder_exact": true,
+      "previous_action_input_exact": true,
+      "previous_action_input": [
+        0.00035325431963428855,
+        -5.438420339487493e-05,
+        0.005751235410571098
+      ],
+      "expected_previous_action_input": [
+        0.00035325431963428855,
+        -5.438420339487493e-05,
+        0.005751235410571098
+      ],
+      "checks": {
+        "raw_action_within_fp32_tolerance": true,
+        "accepted_action_within_fp32_tolerance": true,
+        "pre_state_within_tolerance": true,
+        "pre_velocity_within_tolerance": true,
+        "pre_OCT_within_fp32_tolerance": true,
+        "post_state_within_tolerance": true,
+        "post_needle_within_tolerance": true,
+        "pre_encoder_exact": true,
+        "post_encoder_exact": true,
+        "previous_action_input_exact": true
+      },
+      "pass": true
+    },
+    {
+      "v3_cycle": 664,
+      "local_cycle": 4,
+      "values": {
+        "raw_action_max_abs_error": 0.0,
+        "accepted_action_max_abs_error": 0.0,
+        "pre_state_max_abs_error": 0.0,
+        "pre_velocity_max_abs_error": 0.0,
+        "pre_OCT_max_abs_error": 0.0,
+        "post_state_max_abs_error": 0.0,
+        "post_needle_xyz_max_abs_error_mm": 0.0
+      },
+      "pre_encoder_exact": true,
+      "post_encoder_exact": true,
+      "previous_action_input_exact": true,
+      "previous_action_input": [
+        0.0005719414330087602,
+        0.00010449761612107977,
+        0.006748390384018421
+      ],
+      "expected_previous_action_input": [
+        0.0005719414330087602,
+        0.00010449761612107977,
+        0.006748390384018421
+      ],
+      "checks": {
+        "raw_action_within_fp32_tolerance": true,
+        "accepted_action_within_fp32_tolerance": true,
+        "pre_state_within_tolerance": true,
+        "pre_velocity_within_tolerance": true,
+        "pre_OCT_within_fp32_tolerance": true,
+        "post_state_within_tolerance": true,
+        "post_needle_within_tolerance": true,
+        "pre_encoder_exact": true,
+        "post_encoder_exact": true,
+        "previous_action_input_exact": true
+      },
+      "pass": true
+    },
+    {
+      "v3_cycle": 665,
+      "local_cycle": 5,
+      "values": {
+        "raw_action_max_abs_error": 0.0,
+        "accepted_action_max_abs_error": 0.0,
+        "pre_state_max_abs_error": 0.0,
+        "pre_velocity_max_abs_error": 0.0,
+        "pre_OCT_max_abs_error": 0.0,
+        "post_state_max_abs_error": 0.0,
+        "post_needle_xyz_max_abs_error_mm": 0.0
+      },
+      "pre_encoder_exact": true,
+      "post_encoder_exact": true,
+      "previous_action_input_exact": true,
+      "previous_action_input": [
+        0.00020924535056110471,
+        -0.00010208700405200943,
+        0.004275379702448845
+      ],
+      "expected_previous_action_input": [
+        0.00020924535056110471,
+        -0.00010208700405200943,
+        0.004275379702448845
+      ],
+      "checks": {
+        "raw_action_within_fp32_tolerance": true,
+        "accepted_action_within_fp32_tolerance": true,
+        "pre_state_within_tolerance": true,
+        "pre_velocity_within_tolerance": true,
+        "pre_OCT_within_fp32_tolerance": true,
+        "post_state_within_tolerance": true,
+        "post_needle_within_tolerance": true,
+        "pre_encoder_exact": true,
+        "post_encoder_exact": true,
+        "previous_action_input_exact": true
+      },
+      "pass": true
+    },
+    {
+      "v3_cycle": 666,
+      "local_cycle": 6,
+      "values": {
+        "raw_action_max_abs_error": 0.0,
+        "accepted_action_max_abs_error": 0.0,
+        "pre_state_max_abs_error": 0.0,
+        "pre_velocity_max_abs_error": 0.0,
+        "pre_OCT_max_abs_error": 0.0,
+        "post_state_max_abs_error": 0.0,
+        "post_needle_xyz_max_abs_error_mm": 0.0
+      },
+      "pre_encoder_exact": true,
+      "post_encoder_exact": true,
+      "previous_action_input_exact": true,
+      "previous_action_input": [
+        0.0003792349307332188,
+        -1.592654371052049e-05,
+        0.0042535546235740185
+      ],
+      "expected_previous_action_input": [
+        0.0003792349307332188,
+        -1.592654371052049e-05,
+        0.0042535546235740185
+      ],
+      "checks": {
+        "raw_action_within_fp32_tolerance": true,
+        "accepted_action_within_fp32_tolerance": true,
+        "pre_state_within_tolerance": true,
+        "pre_velocity_within_tolerance": true,
+        "pre_OCT_within_fp32_tolerance": true,
+        "post_state_within_tolerance": true,
+        "post_needle_within_tolerance": true,
+        "pre_encoder_exact": true,
+        "post_encoder_exact": true,
+        "previous_action_input_exact": true
+      },
+      "pass": true
+    },
+    {
+      "v3_cycle": 667,
+      "local_cycle": 7,
+      "values": {
+        "raw_action_max_abs_error": 0.0,
+        "accepted_action_max_abs_error": 0.0,
+        "pre_state_max_abs_error": 0.0,
+        "pre_velocity_max_abs_error": 0.0,
+        "pre_OCT_max_abs_error": 0.0,
+        "post_state_max_abs_error": 0.0,
+        "post_needle_xyz_max_abs_error_mm": 0.0
+      },
+      "pre_encoder_exact": true,
+      "post_encoder_exact": true,
+      "previous_action_input_exact": true,
+      "previous_action_input": [
+        0.00035681205918081105,
+        -3.1139202292251866e-06,
+        0.002684967592358589
+      ],
+      "expected_previous_action_input": [
+        0.00035681205918081105,
+        -3.1139202292251866e-06,
+        0.002684967592358589
+      ],
+      "checks": {
+        "raw_action_within_fp32_tolerance": true,
+        "accepted_action_within_fp32_tolerance": true,
+        "pre_state_within_tolerance": true,
+        "pre_velocity_within_tolerance": true,
+        "pre_OCT_within_fp32_tolerance": true,
+        "post_state_within_tolerance": true,
+        "post_needle_within_tolerance": true,
+        "pre_encoder_exact": true,
+        "post_encoder_exact": true,
+        "previous_action_input_exact": true
+      },
+      "pass": true
+    },
+    {
+      "v3_cycle": 668,
+      "local_cycle": 8,
+      "values": {
+        "raw_action_max_abs_error": 0.0,
+        "accepted_action_max_abs_error": 0.0,
+        "pre_state_max_abs_error": 0.0,
+        "pre_velocity_max_abs_error": 0.0,
+        "pre_OCT_max_abs_error": 0.0,
+        "post_state_max_abs_error": 0.0,
+        "post_needle_xyz_max_abs_error_mm": 0.0
+      },
+      "pre_encoder_exact": true,
+      "post_encoder_exact": true,
+      "previous_action_input_exact": true,
+      "previous_action_input": [
+        0.0003767898306250572,
+        4.569385782815516e-05,
+        0.0029319007880985737
+      ],
+      "expected_previous_action_input": [
+        0.0003767898306250572,
+        4.569385782815516e-05,
+        0.0029319007880985737
+      ],
+      "checks": {
+        "raw_action_within_fp32_tolerance": true,
+        "accepted_action_within_fp32_tolerance": true,
+        "pre_state_within_tolerance": true,
+        "pre_velocity_within_tolerance": true,
+        "pre_OCT_within_fp32_tolerance": true,
+        "post_state_within_tolerance": true,
+        "post_needle_within_tolerance": true,
+        "pre_encoder_exact": true,
+        "post_encoder_exact": true,
+        "previous_action_input_exact": true
+      },
+      "pass": true
+    }
+  ],
+  "repaired_cycles": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/interface_validation/dit_reference_parity/cycles.jsonl",
+  "repaired_cycles_sha256": "b2fb435016ff9ea38d34daf8fa79edc8251714b2e77bcbb1f1a8750bb584dce9",
+  "prior_failed_attempt": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/interface_validation/dit_reference_parity_attempt1_stale_evaluator.json"
+}

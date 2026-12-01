@@ -1,0 +1,125 @@
+{
+  "status": "completed",
+  "cases": [
+    {
+      "spec": {
+        "id": "E40_C-120_approaching",
+        "family": "E40_C-120",
+        "target": "E40",
+        "role": "training_diagnostic_only",
+        "side": "below",
+        "level_um": 120,
+        "requested_incoming": "approaching",
+        "initial_C_offset_m": -0.0001249198784569159,
+        "initial_AB_offset_rad": [
+          0.0,
+          0.0
+        ],
+        "prefix_actions_deg_deg_mm": [
+          [
+            0.0,
+            0.0,
+            0.0035253906140321183
+          ],
+          [
+            0.0,
+            0.0,
+            0.0035253906140321183
+          ]
+        ],
+        "teacher_steps": 240,
+        "setup_compensation_m": 4.919878456915934e-06,
+        "teacher": "unchanged_v3_quantized",
+        "history": "continuous_two_prefix_plus_240_teacher"
+      },
+      "rollout": {
+        "id": "E40_C-120_approaching",
+        "status": "completed",
+        "cycles": 240,
+        "initial_inside": true,
+        "prefix_end_outside": false,
+        "teacher_2ms_outside_samples": 0,
+        "teacher_2ms_infeasible_cycles": 0,
+        "last200_max_error_um": 8.589653417735349,
+        "end_error_um": 8.589653417735349,
+        "position_pass20": true,
+        "last200_mean_step_um": 0.0,
+        "truth_used_for_offline_teacher_only": true,
+        "qualification": "Simulated geometry proxy; no real retina, policy or true safety guarantee; prefix checked only at endpoint."
+      },
+      "audit": {
+        "id": "E40_C-120_approaching",
+        "status": "completed",
+        "prefix_2ms_samples": 50,
+        "initial_outside": false,
+        "prefix_outside_samples": 0,
+        "teacher_outside_samples": 0,
+        "last200_max_error_um": 8.589653417735349,
+        "encoder_settled_at_end": true,
+        "last200_mean_step_um": 0.0,
+        "sampled_position_and_proxy_gate": true
+      }
+    },
+    {
+      "spec": {
+        "id": "E42_C-120_receding",
+        "family": "E42_C-120",
+        "target": "E42",
+        "role": "training_diagnostic_only",
+        "side": "below",
+        "level_um": 120,
+        "requested_incoming": "receding",
+        "initial_C_offset_m": -0.00011508012154308406,
+        "initial_AB_offset_rad": [
+          0.0,
+          0.0
+        ],
+        "prefix_actions_deg_deg_mm": [
+          [
+            0.0,
+            0.0,
+            -0.0035253906140321183
+          ],
+          [
+            0.0,
+            0.0,
+            -0.0035253906140321183
+          ]
+        ],
+        "teacher_steps": 240,
+        "setup_compensation_m": -4.919878456915934e-06,
+        "teacher": "unchanged_v3_quantized",
+        "history": "continuous_two_prefix_plus_240_teacher"
+      },
+      "rollout": {
+        "id": "E42_C-120_receding",
+        "status": "completed",
+        "cycles": 240,
+        "initial_inside": true,
+        "prefix_end_outside": false,
+        "teacher_2ms_outside_samples": 0,
+        "teacher_2ms_infeasible_cycles": 0,
+        "last200_max_error_um": 8.145566539762081,
+        "end_error_um": 8.145566539762081,
+        "position_pass20": true,
+        "last200_mean_step_um": 0.0,
+        "truth_used_for_offline_teacher_only": true,
+        "qualification": "Simulated geometry proxy; no real retina, policy or true safety guarantee; prefix checked only at endpoint."
+      },
+      "audit": {
+        "id": "E42_C-120_receding",
+        "status": "completed",
+        "prefix_2ms_samples": 50,
+        "initial_outside": false,
+        "prefix_outside_samples": 0,
+        "teacher_outside_samples": 0,
+        "last200_max_error_um": 8.145566539762081,
+        "encoder_settled_at_end": true,
+        "last200_mean_step_um": 0.0,
+        "sampled_position_and_proxy_gate": true
+      }
+    }
+  ],
+  "sampled_gate_pass": 2,
+  "scope": "Two training-target privileged teacher trials near 120um; no neural inference or physical safety claims"
+}

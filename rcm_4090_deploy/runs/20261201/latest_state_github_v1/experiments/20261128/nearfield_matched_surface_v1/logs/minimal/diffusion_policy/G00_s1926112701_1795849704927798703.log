@@ -1,0 +1,11 @@
+Warning: wandb not available, logging will be local only
+{"event_id": "1795849711054430824-422806-d160c4bc8a0dc6da", "time": "2026-11-28T15:08:31.054454+08:00", "experiment": "nearfield_matched_surface_v1", "stage": "episode_failed_or_interrupted", "result": {"time": "2026-11-28T15:08:31.052682+08:00", "status": "failed_or_incomplete", "method": "diffusion_policy", "job": "G00_s1926112701", "probe": true, "error": "AttributeError(\"'NoneType' object has no attribute 'backend'\")", "traceback": "Traceback (most recent call last):\n  File \"/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py\", line 604, in run_episode\n    install_substep_capture(scene)\n  File \"/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py\", line 515, in install_substep_capture\n    backend_class = scene.motor_execution.backend.__class__\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAttributeError: 'NoneType' object has no attribute 'backend'\n", "saved_cycles": 0, "expected_cycles": 1, "included_in_original_denominator": true, "elapsed_s": 5.530666156089865}, "command": ["/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py", "--method", "diffusion_policy", "--job", "G00_s1926112701", "--probe"], "output": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1"}
+Traceback (most recent call last):
+  File "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py", line 843, in <module>
+    run_episode(arguments.method, arguments.job, arguments.probe)
+  File "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py", line 604, in run_episode
+    install_substep_capture(scene)
+  File "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py", line 515, in install_substep_capture
+    backend_class = scene.motor_execution.backend.__class__
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'backend'

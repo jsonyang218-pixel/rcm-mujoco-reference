@@ -1,0 +1,111 @@
+{
+  "time": "2026-11-28T15:26:04.361967+08:00",
+  "status": "completed",
+  "method": "dit",
+  "job": {
+    "id": "G02_s1926112702",
+    "target_id": "G02",
+    "seed": 1926112702,
+    "target_robot_mm": [
+      3.754675237099205,
+      8.6408992608693,
+      21.4258751265023
+    ],
+    "target_world_mm": [
+      350.571306104368,
+      -7.506076738262999,
+      375.19519920732137
+    ],
+    "goal_state_si": [
+      0.17347874633668126,
+      -0.1378972536771309,
+      0.019405786701349036
+    ],
+    "fork": {
+      "mode": "constructed_existing_four_state_prefix",
+      "recorded_origin": "runs/20261127/dit_quantization_recovery_v3/candidate2/near/above_approaching",
+      "construction": "G02 x seed2 never reached <=50 um in its recorded far trajectory; set the G02 scene to the E41 above_approaching pre-prefix state offset relative to E41's goal, initialize a fresh G10 session there, then execute the exact two-action setup prefix from E41 above_approaching",
+      "start_task_si": [
+        0.17348904525995842,
+        -0.13789715677315684,
+        0.019460189685568913
+      ],
+      "source_e41_goal_state_si": [
+        -0.05954347970880375,
+        -0.0385895223852399,
+        0.019939183976147298
+      ],
+      "source_pre_state_deg_deg_mm": [
+        -3.411,
+        -2.211011213911128,
+        19.993586960367175
+      ],
+      "target_relative_start_offset_state": [
+        0.0005900848373108182,
+        5.552188731701196e-06,
+        0.05440298421987774
+      ],
+      "prefix_actions": [
+        {
+          "cycle": 1,
+          "accepted_action_deg_deg_mm": [
+            0.0,
+            0.0,
+            -0.003
+          ],
+          "requested_robot_ABCE": null,
+          "source": "same real G10 action prefix as E41 above_approaching"
+        },
+        {
+          "cycle": 2,
+          "accepted_action_deg_deg_mm": [
+            0.0,
+            0.0,
+            -0.003
+          ],
+          "requested_robot_ABCE": null,
+          "source": "same real G10 action prefix as E41 above_approaching"
+        }
+      ],
+      "prefix_sha256": "6aa449b21eb978fe6f66b6f173ce0a320f6298b805015e288382f5a62d5c7186",
+      "sensor_history_source": "fresh real StrictRGBD observations after prefix actions",
+      "selection_rule": "fixed before evaluation; not chosen using method outcome"
+    }
+  },
+  "probe": false,
+  "reference_parity_cycles": null,
+  "metrics": {
+    "completed_cycles": 240,
+    "expected_cycles": 240,
+    "endpoint_um": 9.327415926180993,
+    "last200_max_post_error_um": 16.46749126824291,
+    "last200_includes_final_post": true,
+    "target_success": true,
+    "surface_success": false,
+    "joint_success": false,
+    "initial_was_outside_posterior_proxy": true,
+    "post_outside_posterior_proxy_cycles": 39,
+    "post_outside_posterior_proxy_max_depth_um": 43.09837128081011,
+    "post_minimum_inside_clearance_lower_bound_mm": 0.0013981730737958054,
+    "inner_2ms_samples": 6000,
+    "inner_2ms_outside_posterior_proxy_samples": 1000,
+    "inner_2ms_outside_posterior_proxy_max_depth_um": 47.84014568482624,
+    "inference_wall_ms_median": 28.766050992999226,
+    "inference_wall_ms_p95": 43.325705488677954,
+    "inference_wall_ms_max": 298.1209990102798,
+    "inference_over_50ms_fraction": 0.04583333333333333,
+    "actual_tip_xyz_match_max_mm": 2.5079316401388496e-10,
+    "elapsed_s": 182.9164859750308,
+    "rss_max_kib": 2676172
+  },
+  "model_path": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_quantization_recovery_v3/candidate2/checkpoint.pth",
+  "model_checkpoint_sha256": "dae7252fe5ee1af6a35d39974b395b674f9b6607175b8e6d984d5331812cd843",
+  "eval_updates": 0,
+  "truth_setup_and_offline_scoring_only": true,
+  "simulation_only": true,
+  "geometry_or_teacher_control_calls": 0,
+  "cycles_file": "dit/tasks/G02_s1926112702/cycles.jsonl",
+  "sensor_file_pattern": "dit/tasks/G02_s1926112702/sensors/*.npz",
+  "inner_steps_file": "dit/tasks/G02_s1926112702/g10_inner_25_steps.npz",
+  "surface_score_file": "dit/tasks/G02_s1926112702/surface_score.json"
+}

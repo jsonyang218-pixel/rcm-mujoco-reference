@@ -1,0 +1,25 @@
+Warning: wandb not available, logging will be local only
+加载模型: /home/him1/mujoco_bc/rcm_4090_deploy/outputs/homog_label_fix_20261124_v5/homog_label_fix_20261124_v5_phase1_A/step_004000.pth
+模型加载完成 (type=dit_rectified_flow, epoch=3, train_loss=0.103753, val_loss=0.148062)
+{"event_id": "1795930642498388566-34501-cb1594ccffb83a39", "time": "2026-11-29T13:37:22.498413+08:00", "experiment": "xz_oscillation_v5", "stage": "matched_budget_training", "result": {"arm": "mixed_data", "steps": 600, "batch": 12, "mixed_slots": 3, "seed": 20261129, "initial_checkpoint_sha256": "dae7252fe5ee1af6a35d39974b395b674f9b6607175b8e6d984d5331812cd843", "checkpoint_sha256": "ebdd94fd55d58f2c941e21e06ac8c825a632d3df3268c7c090638e25669639cc", "teacher_data_sha256": "1657d12e54d9444c541ab0bd95bf6c1027fec5af0dd091799212fc5577fffca3", "validation_before": {"mse": 0.036678575318260694, "n": 1350}, "validation_after": {"mse": 0.03858229066118782, "n": 1350}, "elapsed_s": 24.521133782996912, "truth_inputs": false, "notes": "holdout families unseen in new data training but warm start has used E40/E42; not an independent test"}, "command": ["/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/xz_oscillation_v5/train_matched.py", "mixed_data"], "output": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/xz_oscillation_v5"}
+{
+  "arm": "mixed_data",
+  "steps": 600,
+  "batch": 12,
+  "mixed_slots": 3,
+  "seed": 20261129,
+  "initial_checkpoint_sha256": "dae7252fe5ee1af6a35d39974b395b674f9b6607175b8e6d984d5331812cd843",
+  "checkpoint_sha256": "ebdd94fd55d58f2c941e21e06ac8c825a632d3df3268c7c090638e25669639cc",
+  "teacher_data_sha256": "1657d12e54d9444c541ab0bd95bf6c1027fec5af0dd091799212fc5577fffca3",
+  "validation_before": {
+    "mse": 0.036678575318260694,
+    "n": 1350
+  },
+  "validation_after": {
+    "mse": 0.03858229066118782,
+    "n": 1350
+  },
+  "elapsed_s": 24.521133782996912,
+  "truth_inputs": false,
+  "notes": "holdout families unseen in new data training but warm start has used E40/E42; not an independent test"
+}

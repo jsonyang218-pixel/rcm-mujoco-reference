@@ -1,0 +1,53 @@
+{
+  "name": "paper_baselines_v1",
+  "created_at": "2026-11-27T14:53:25.900806+08:00",
+  "scope": "first batch only; paired G development/interface comparison, not future formal blind test",
+  "output": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1",
+  "frozen_plan_sha256": "3e9c646c4e8d0f3b1ac7bd47252472d9c190a470ae534c9add73990ffbeb8678",
+  "targets": 10,
+  "seeds": [
+    1926112701,
+    1926112702
+  ],
+  "jobs_per_method": 20,
+  "methods": [
+    "existing dual DiT20 reused without modification",
+    "original v5 DiT full20",
+    "existing StrictRGBD geometry full20",
+    "official Diffusion Policy core adaptation train+20",
+    "official FlowPolicy core RGB/OCT adaptation train+20"
+  ],
+  "protocol": {
+    "cycles": 1600,
+    "control_period_s": 0.05,
+    "K": 1,
+    "exec_steps": 1,
+    "flow_integration_steps": 4,
+    "switch": "only existing referenced dual DiT uses its original near latch; every new baseline controls the full trajectory without near/far switching",
+    "start": "Fresh RCMSceneV9 default exact zero ABC SI; fresh G10 motor session and zero time; same method for all20 jobs; no target-relative offsets",
+    "control": "unchanged PolicyEvaluator.evaluate_episode feedback/safety/clipping/G10/StrictRGBD; named method produces raw actions",
+    "success": "All final200 post-action XYZ errors<=20um including action1600; endpoint and per-cycle20um rate, first entry and longest/terminal hold also reported",
+    "original_early_stop_error_mm": 30.0,
+    "stop_on_success": false,
+    "max_consecutive_safety_limited": null,
+    "invalid_or_unreachable": "Never replace/drop frozen job; preserve negative or incomplete in denominator, record sensor validity and all exceptions",
+    "truth": "setup and independent post-action scoring only; actions use the named original v5 neural, sensor geometry or paper adapter; no live truth injection"
+  },
+  "safety": "unchanged original PolicyEvaluator.evaluate_episode feedback/G10 limits; all20 denominators retained",
+  "start_equivalence": "per-episode exact numeric initial_state_comparison against corresponding dual-DiT task before first action",
+  "training_config": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/training_config.json",
+  "data_dependency": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/data/data_dependency_manifest.json",
+  "source_freeze": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/frozen_inputs.json",
+  "geometry_information": "same real RGB and visible registered simulated metric depth; camera intrinsics/extrinsics, calibrated RCM, shaft dimensions and fiducial radius/color, encoder task and nominal actuation Jacobian; no live needle/target truth passed to controller; no extra calibration added",
+  "selection": "fixed3600th update EMA only; G reports never imported by training selection",
+  "budget": "two3600update from-scratch adapters; equal12windows/update with native respective horizon16/4; differences from pretrained v3 disclosed",
+  "native_hyperparameters": "native width512/1024/2048, AdamW1e-4 betas.95/.999, EMApower.75; DP100stepDDPMcosineepsilon; Flowconsistency defaultparams one samplingstep; batch adapted12; DP FP16 AMP and Flow native FP32 after documented dtype failure; native recommended multiple execution actions deferred",
+  "concurrency": "baseline stable memory probes; up to12 simulation/training children, baseline admission reserves training host/GPU memory; actual processes in processes.jsonl",
+  "timeouts": {
+    "worker_s": 14400,
+    "training_s": 172800
+  },
+  "failure_policy": "retain raw data and errors; explicit resume skips completed tasks; unfinished episodes replay exact stored prefix; report numerical replay mismatch rather than deleting/replacing",
+  "future_formal_rule": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/future_formal_selection_rule.json",
+  "simulation_only": true
+}

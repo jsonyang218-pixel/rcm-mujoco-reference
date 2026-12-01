@@ -1,0 +1,38 @@
+{
+  "experiment": "paper_baselines_v1",
+  "created_at": "2026-11-27",
+  "output": "runs/20261127/paper_baselines_v1",
+  "inherited_plan": "runs/20261127/dit_v3_generalization_v1/frozen_plan.json",
+  "plan_sha256": "3e9c646c4e8d0f3b1ac7bd47252472d9c190a470ae534c9add73990ffbeb8678",
+  "raw_v5": {
+    "status": "GNOME actually started;20episodes scheduled; live status in tasks",
+    "scope": "G00-G09 x seeds 1926112701,1926112702; 1600 x 50ms; standard zero ABC; G10; same target/seed pairing",
+    "model": "original far-field v5 checkpoint from v3 frozen card; force far-field route for all cycles; K=1, exec=1",
+    "training_updates": 0,
+    "truth_for_control": false,
+    "implementation": "task-local copy of v3 evaluator with only the near-model switch disabled"
+  },
+  "other_methods": {
+    "geometry": "GNOME actually started; report-only Shell metadata preflight failure repaired with exact saved80tick replay;20episodes scheduled",
+    "diffusion_policy": "official-core adapter passed loss/backward/sampling preflight; first optimizer update acknowledged PID391452; final3600EMA->automatic20episode pipeline",
+    "flow_policy": "official-core RGB/OCT adapter passed loss/backward/sampling preflight after native-config and FP32 fixes; first optimizer update acknowledged PID391693; final3600EMA->automatic20episode pipeline"
+  },
+  "resource_snapshot": {
+    "gpu": "RTX 4090, 49140 MiB total, 426 MiB in use before run",
+    "host_memory_available_gib": 27,
+    "worker_concurrency": 9,
+    "remaining_work": "running training/evaluations and completion summaries; native execution ablation and future formal targets intentionally not run in first batch",
+    "concurrency_max": 12
+  },
+  "status": "all_four_method_branches_actually_started_not_complete",
+  "updated_at": "2026-11-27T14:52:41.169117+08:00",
+  "current_handoff": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/launch_handoff.json",
+  "source_card": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/experiment_card.json",
+  "training_config": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/training_config.json",
+  "outputs_index": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/METHODS_AND_LIMITATIONS.md",
+  "resume": {
+    "baseline": "batch.py launch --methods raw_v5,geometry --resume; first check existing supervisors; completed jobs retained",
+    "training": "train_pipeline.py launch --methods METHOD --resume; first check existing live processes",
+    "prefix": "exact replay and check before appending; mismatch is reported, never silently erased"
+  }
+}

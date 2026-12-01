@@ -1,0 +1,111 @@
+{
+  "time": "2026-11-28T16:09:34.363108+08:00",
+  "status": "completed",
+  "method": "diffusion_policy",
+  "job": {
+    "id": "G02_s1926112702",
+    "target_id": "G02",
+    "seed": 1926112702,
+    "target_robot_mm": [
+      3.754675237099205,
+      8.6408992608693,
+      21.4258751265023
+    ],
+    "target_world_mm": [
+      350.571306104368,
+      -7.506076738262999,
+      375.19519920732137
+    ],
+    "goal_state_si": [
+      0.17347874633668126,
+      -0.1378972536771309,
+      0.019405786701349036
+    ],
+    "fork": {
+      "mode": "constructed_existing_four_state_prefix",
+      "recorded_origin": "runs/20261127/dit_quantization_recovery_v3/candidate2/near/above_approaching",
+      "construction": "G02 x seed2 never reached <=50 um in its recorded far trajectory; set the G02 scene to the E41 above_approaching pre-prefix state offset relative to E41's goal, initialize a fresh G10 session there, then execute the exact two-action setup prefix from E41 above_approaching",
+      "start_task_si": [
+        0.17348904525995842,
+        -0.13789715677315684,
+        0.019460189685568913
+      ],
+      "source_e41_goal_state_si": [
+        -0.05954347970880375,
+        -0.0385895223852399,
+        0.019939183976147298
+      ],
+      "source_pre_state_deg_deg_mm": [
+        -3.411,
+        -2.211011213911128,
+        19.993586960367175
+      ],
+      "target_relative_start_offset_state": [
+        0.0005900848373108182,
+        5.552188731701196e-06,
+        0.05440298421987774
+      ],
+      "prefix_actions": [
+        {
+          "cycle": 1,
+          "accepted_action_deg_deg_mm": [
+            0.0,
+            0.0,
+            -0.003
+          ],
+          "requested_robot_ABCE": null,
+          "source": "same real G10 action prefix as E41 above_approaching"
+        },
+        {
+          "cycle": 2,
+          "accepted_action_deg_deg_mm": [
+            0.0,
+            0.0,
+            -0.003
+          ],
+          "requested_robot_ABCE": null,
+          "source": "same real G10 action prefix as E41 above_approaching"
+        }
+      ],
+      "prefix_sha256": "6aa449b21eb978fe6f66b6f173ce0a320f6298b805015e288382f5a62d5c7186",
+      "sensor_history_source": "fresh real StrictRGBD observations after prefix actions",
+      "selection_rule": "fixed before evaluation; not chosen using method outcome"
+    }
+  },
+  "probe": false,
+  "reference_parity_cycles": null,
+  "metrics": {
+    "completed_cycles": 240,
+    "expected_cycles": 240,
+    "endpoint_um": 21.184940815124207,
+    "last200_max_post_error_um": 44.02537836424912,
+    "last200_includes_final_post": true,
+    "target_success": false,
+    "surface_success": false,
+    "joint_success": false,
+    "initial_was_outside_posterior_proxy": true,
+    "post_outside_posterior_proxy_cycles": 240,
+    "post_outside_posterior_proxy_max_depth_um": 47.52752673216243,
+    "post_minimum_inside_clearance_lower_bound_mm": null,
+    "inner_2ms_samples": 6000,
+    "inner_2ms_outside_posterior_proxy_samples": 6000,
+    "inner_2ms_outside_posterior_proxy_max_depth_um": 48.13790356115587,
+    "inference_wall_ms_median": 9668.857008509804,
+    "inference_wall_ms_p95": 9781.337423081277,
+    "inference_wall_ms_max": 9895.54307796061,
+    "inference_over_50ms_fraction": 1.0,
+    "actual_tip_xyz_match_max_mm": 2.5079316401388496e-10,
+    "elapsed_s": 2415.9998157699592,
+    "rss_max_kib": 3102148
+  },
+  "model_path": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/diffusion_policy/checkpoint.pth",
+  "model_checkpoint_sha256": "c5c5961a77cca57aa72b08157ff208b0e8a677ea76e1f4b671d6f67600c39f58",
+  "eval_updates": 0,
+  "truth_setup_and_offline_scoring_only": true,
+  "simulation_only": true,
+  "geometry_or_teacher_control_calls": 0,
+  "cycles_file": "diffusion_policy/tasks/G02_s1926112702/cycles.jsonl",
+  "sensor_file_pattern": "diffusion_policy/tasks/G02_s1926112702/sensors/*.npz",
+  "inner_steps_file": "diffusion_policy/tasks/G02_s1926112702/g10_inner_25_steps.npz",
+  "surface_score_file": "diffusion_policy/tasks/G02_s1926112702/surface_score.json"
+}

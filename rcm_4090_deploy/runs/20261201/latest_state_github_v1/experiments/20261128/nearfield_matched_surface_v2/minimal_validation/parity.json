@@ -1,0 +1,461 @@
+{
+  "time": "2026-11-28T15:21:56.297067+08:00",
+  "result": "PASS",
+  "test_job": "G00_s1926112701",
+  "checks": {
+    "one_input_signature": true,
+    "one_frozen_mujoco_state": true,
+    "one_motor_backend_latent": true,
+    "one_initialization_error": true,
+    "one_initial_surface": true,
+    "one_current_pre_observation_state_velocity": true,
+    "one_complete_interface_input": true,
+    "previous_action_is_last_prefix_accepted": true,
+    "all_pre_and_post_encoders_match_motor_records": true,
+    "all_recorded_states_exact": true,
+    "all_first_tick_25_inner_samples": true
+  },
+  "input_signatures": {
+    "dit": "da238a5056535634cb3f44dd4179bcfe7eda71954cf5928b2326c95bca6078ae",
+    "diffusion_policy": "da238a5056535634cb3f44dd4179bcfe7eda71954cf5928b2326c95bca6078ae",
+    "flow_policy": "da238a5056535634cb3f44dd4179bcfe7eda71954cf5928b2326c95bca6078ae"
+  },
+  "frozen_state_sha256": {
+    "dit": "72e817a362bb2135899daf1ad8ecdcc66f2ef0918fe05cecbd052d5f0b4c927e",
+    "diffusion_policy": "72e817a362bb2135899daf1ad8ecdcc66f2ef0918fe05cecbd052d5f0b4c927e",
+    "flow_policy": "72e817a362bb2135899daf1ad8ecdcc66f2ef0918fe05cecbd052d5f0b4c927e"
+  },
+  "initialization_error": {
+    "dit": {
+      "true_error_um": 44.99787528267641,
+      "state_deg_deg_mm": 0.0,
+      "velocity_deg_deg_mm_s": 0.0,
+      "encoder_counts": 0,
+      "needle_xyz_mm": 0.0
+    },
+    "diffusion_policy": {
+      "true_error_um": 44.99787528267641,
+      "state_deg_deg_mm": 0.0,
+      "velocity_deg_deg_mm_s": 0.0,
+      "encoder_counts": 0,
+      "needle_xyz_mm": 0.0
+    },
+    "flow_policy": {
+      "true_error_um": 44.99787528267641,
+      "state_deg_deg_mm": 0.0,
+      "velocity_deg_deg_mm_s": 0.0,
+      "encoder_counts": 0,
+      "needle_xyz_mm": 0.0
+    }
+  },
+  "first_tick_inputs": {
+    "dit": {
+      "target_id": "G00",
+      "seed": 1926112701,
+      "state_deg_deg_mm": [
+        1.9944,
+        -10.791016857387383,
+        19.44462880235282
+      ],
+      "actual_velocity_deg_deg_mm_s": [
+        0.03599999999999044,
+        -0.07377056982448545,
+        0.1877074646938065
+      ],
+      "previous_accepted_deg_deg_mm": [
+        0.0008931049960665405,
+        -0.0018078471766784787,
+        0.013132899068295956
+      ],
+      "previous_rgb_sha256": "86f1deb6dd5fe1e3636910dd00061e0eaf72044a36943b56b499fb4f03e73c7f",
+      "previous_OCT_sha256": "3ae6f6fe82268e1edf67e30098bb64fe0b448011992bdbf9c1aa6b31d1335107",
+      "current_rgb_sha256": "0b38df878bc9d6a6125aa9076aadcbc235ded6f9c7a23b7d3c6130a8e87a9bd7",
+      "current_OCT_sha256": "d6155ec73c6fbc7d8006851e773cbe8c441812c74caf850ee8dee990912d61e1"
+    },
+    "diffusion_policy": {
+      "target_id": "G00",
+      "seed": 1926112701,
+      "state_deg_deg_mm": [
+        1.9944,
+        -10.791016857387383,
+        19.44462880235282
+      ],
+      "actual_velocity_deg_deg_mm_s": [
+        0.03599999999999044,
+        -0.07377056982448545,
+        0.1877074646938065
+      ],
+      "previous_accepted_deg_deg_mm": [
+        0.0008931049960665405,
+        -0.0018078471766784787,
+        0.013132899068295956
+      ],
+      "previous_rgb_sha256": "86f1deb6dd5fe1e3636910dd00061e0eaf72044a36943b56b499fb4f03e73c7f",
+      "previous_OCT_sha256": "3ae6f6fe82268e1edf67e30098bb64fe0b448011992bdbf9c1aa6b31d1335107",
+      "current_rgb_sha256": "0b38df878bc9d6a6125aa9076aadcbc235ded6f9c7a23b7d3c6130a8e87a9bd7",
+      "current_OCT_sha256": "d6155ec73c6fbc7d8006851e773cbe8c441812c74caf850ee8dee990912d61e1"
+    },
+    "flow_policy": {
+      "target_id": "G00",
+      "seed": 1926112701,
+      "state_deg_deg_mm": [
+        1.9944,
+        -10.791016857387383,
+        19.44462880235282
+      ],
+      "actual_velocity_deg_deg_mm_s": [
+        0.03599999999999044,
+        -0.07377056982448545,
+        0.1877074646938065
+      ],
+      "previous_accepted_deg_deg_mm": [
+        0.0008931049960665405,
+        -0.0018078471766784787,
+        0.013132899068295956
+      ],
+      "previous_rgb_sha256": "86f1deb6dd5fe1e3636910dd00061e0eaf72044a36943b56b499fb4f03e73c7f",
+      "previous_OCT_sha256": "3ae6f6fe82268e1edf67e30098bb64fe0b448011992bdbf9c1aa6b31d1335107",
+      "current_rgb_sha256": "0b38df878bc9d6a6125aa9076aadcbc235ded6f9c7a23b7d3c6130a8e87a9bd7",
+      "current_OCT_sha256": "d6155ec73c6fbc7d8006851e773cbe8c441812c74caf850ee8dee990912d61e1"
+    }
+  },
+  "shared_pre_fields": {
+    "state_deg_deg_mm": true,
+    "actual_velocity_deg_deg_mm_s": true,
+    "previous_accepted_deg_deg_mm": true,
+    "signed_OCT_mm": true,
+    "needle_site_world_mm": true,
+    "encoder_ABCE": true
+  },
+  "shared_interface_input_fields": {
+    "target_id": true,
+    "seed": true,
+    "state_deg_deg_mm": true,
+    "actual_velocity_deg_deg_mm_s": true,
+    "previous_accepted_deg_deg_mm": true,
+    "previous_rgb_sha256": true,
+    "previous_OCT_sha256": true,
+    "current_rgb_sha256": true,
+    "current_OCT_sha256": true
+  },
+  "prefix_last_accepted": {
+    "dit": [
+      0.0008931049960665405,
+      -0.0018078471766784787,
+      0.013132899068295956
+    ],
+    "diffusion_policy": [
+      0.0008931049960665405,
+      -0.0018078471766784787,
+      0.013132899068295956
+    ],
+    "flow_policy": [
+      0.0008931049960665405,
+      -0.0018078471766784787,
+      0.013132899068295956
+    ]
+  },
+  "native_interfaces": {
+    "dit": {
+      "native_image_shape": [
+        3,
+        224,
+        224
+      ],
+      "native_state_units": "degrees,degrees,millimeters",
+      "native_lowdim_fields": [
+        "signed_OCT_mm(4)",
+        "actual_velocity(3)",
+        "previous_action(3)"
+      ],
+      "image_history": 2,
+      "policy_inputs": "v3 relative input; current/previous RGB+OCT, state, velocity, previous accepted"
+    },
+    "diffusion_policy": {
+      "native_image_shape": [
+        3,
+        84,
+        84
+      ],
+      "native_state_units": "degrees,degrees,millimeters",
+      "native_lowdim_shape": [
+        2,
+        10
+      ],
+      "native_lowdim_fields": [
+        "signed_OCT_mm(4)",
+        "actual_velocity(3)",
+        "previous_action(3)"
+      ],
+      "image_history": 2,
+      "policy_inputs": "official adapter RGB+OCT/motion interface unchanged"
+    },
+    "flow_policy": {
+      "native_image_shape": [
+        3,
+        84,
+        84
+      ],
+      "native_state_units": "degrees,degrees,millimeters",
+      "native_lowdim_shape": [
+        2,
+        10
+      ],
+      "native_lowdim_fields": [
+        "signed_OCT_mm(4)",
+        "actual_velocity(3)",
+        "previous_action(3)"
+      ],
+      "image_history": 2,
+      "policy_inputs": "official adapter RGB+OCT/motion interface unchanged"
+    }
+  },
+  "first_actions": {
+    "dit": {
+      "raw_deg_deg_mm": [
+        0.00042626855429261923,
+        0.0005170105141587555,
+        0.009719469584524632
+      ],
+      "clipped_deg_deg_mm": [
+        0.00042626855429261923,
+        0.0005170105141587555,
+        0.009719469584524632
+      ],
+      "accepted_deg_deg_mm": [
+        0.00042626855429261923,
+        0.0005170105141587555,
+        0.009719469584524632
+      ],
+      "safety_scale": 1.0,
+      "safety_error": null,
+      "inference_wall_ms": 137.05714500974864,
+      "inference_cuda_event_ms": 107.65628814697266
+    },
+    "diffusion_policy": {
+      "raw_deg_deg_mm": [
+        -0.0006893512327224016,
+        -0.0007088531856425107,
+        0.0017537805251777172
+      ],
+      "clipped_deg_deg_mm": [
+        -0.0006893512327224016,
+        -0.0007088531856425107,
+        0.0017537805251777172
+      ],
+      "accepted_deg_deg_mm": [
+        -0.0006893512327224016,
+        -0.0007088531856425107,
+        0.0017537805251777172
+      ],
+      "safety_scale": 1.0,
+      "safety_error": null,
+      "inference_wall_ms": 1323.4105448937044,
+      "inference_cuda_event_ms": null
+    },
+    "flow_policy": {
+      "raw_deg_deg_mm": [
+        0.0010437772143632174,
+        0.0073850154876708984,
+        0.002120384480804205
+      ],
+      "clipped_deg_deg_mm": [
+        0.0010437772143632174,
+        0.0073850154876708984,
+        0.002120384480804205
+      ],
+      "accepted_deg_deg_mm": [
+        0.0010437772143632174,
+        0.0073850154876708984,
+        0.002120384480804205
+      ],
+      "safety_scale": 1.0,
+      "safety_error": null,
+      "inference_wall_ms": 296.9778929837048,
+      "inference_cuda_event_ms": null
+    }
+  },
+  "first_post": {
+    "dit": {
+      "state_deg_deg_mm": [
+        1.9944,
+        -10.792072731790576,
+        19.451522899553595
+      ],
+      "actual_velocity_deg_deg_mm_s": [
+        0.0,
+        -0.02111748806386447,
+        0.13788194401544163
+      ],
+      "previous_accepted_deg_deg_mm": [
+        0.00042626855429261923,
+        0.0005170105141587555,
+        0.009719469584524632
+      ],
+      "encoder_ABCE": [
+        1108,
+        604010,
+        2134967,
+        0
+      ],
+      "needle_site_world_mm": [
+        351.5621838807545,
+        -10.518413525250116,
+        375.69649080109207
+      ],
+      "true_error_xyz_um": [
+        -26.89485736448205,
+        0.7993300563136074,
+        26.997477886709476
+      ],
+      "true_error_um": 38.11608706882342,
+      "surface": {
+        "world_xyz_mm": [
+          351.5621838807545,
+          -10.518413525250116,
+          375.69649080109207
+        ],
+        "eye_local_mm": [
+          0.7423384501120848,
+          4.394264185740539,
+          11.024189368391754
+        ],
+        "normalized_xyz": [
+          0.0618615375093404,
+          0.3821099291948295,
+          0.9186824473659795
+        ],
+        "ellipsoid_value": 0.9938122869106429,
+        "normalized_radius": 0.9969013426165314,
+        "signed_radial_surface_offset_mm": -0.03696033588987666,
+        "signed_radial_surface_offset_um": -36.96033588987666,
+        "inside_ellipsoid": true,
+        "posterior_cap": true,
+        "outside_posterior_proxy": false,
+        "inside_clearance_lower_bound_mm": 0.03563455990988884,
+        "outside_depth_mm": 0.0
+      }
+    },
+    "diffusion_policy": {
+      "state_deg_deg_mm": [
+        1.9944,
+        -10.792072731790576,
+        19.445647248530207
+      ],
+      "actual_velocity_deg_deg_mm_s": [
+        0.0,
+        -0.02111748806386447,
+        0.020368923547703366
+      ],
+      "previous_accepted_deg_deg_mm": [
+        -0.0006893512327224016,
+        -0.0007088531856425107,
+        0.0017537805251777172
+      ],
+      "encoder_ABCE": [
+        1108,
+        604010,
+        2134592,
+        0
+      ],
+      "needle_site_world_mm": [
+        351.5579733036044,
+        -10.518599514096834,
+        375.7005846651788
+      ],
+      "true_error_xyz_um": [
+        -31.10543451458625,
+        0.6133412095952195,
+        31.091341973422004
+      ],
+      "true_error_um": 43.98404016787082,
+      "surface": {
+        "world_xyz_mm": [
+          351.5579733036044,
+          -10.518599514096834,
+          375.7005846651788
+        ],
+        "eye_local_mm": [
+          0.7421524612653664,
+          4.393163226834155,
+          11.018420783419344
+        ],
+        "normalized_xyz": [
+          0.06184603843878053,
+          0.38201419363775263,
+          0.918201731951612
+        ],
+        "ellipsoid_value": 0.9928541971702134,
+        "normalized_radius": 0.9964206928653245,
+        "signed_radial_surface_offset_mm": -0.04269333637141824,
+        "signed_radial_surface_offset_um": -42.69333637141824,
+        "inside_ellipsoid": true,
+        "posterior_cap": true,
+        "outside_posterior_proxy": false,
+        "inside_clearance_lower_bound_mm": 0.041162032048767894,
+        "outside_depth_mm": 0.0
+      }
+    },
+    "flow_policy": {
+      "state_deg_deg_mm": [
+        1.9944,
+        -10.786725026793732,
+        19.44647767387485
+      ],
+      "actual_velocity_deg_deg_mm_s": [
+        0.0,
+        0.08583661187301565,
+        0.03697743044053792
+      ],
+      "previous_accepted_deg_deg_mm": [
+        0.0010437772143632174,
+        0.0073850154876708984,
+        0.002120384480804205
+      ],
+      "encoder_ABCE": [
+        1108,
+        604400,
+        2134645,
+        0
+      ],
+      "needle_site_world_mm": [
+        351.55704224768994,
+        -10.518541580255729,
+        375.69843798981475
+      ],
+      "true_error_xyz_um": [
+        -32.03649042904999,
+        0.6712750507009702,
+        28.94466660939088
+      ],
+      "true_error_um": 43.18079497106431,
+      "surface": {
+        "world_xyz_mm": [
+          351.55704224768994,
+          -10.518541580255729,
+          375.69843798981475
+        ],
+        "eye_local_mm": [
+          0.7422103951064721,
+          4.391169268073173,
+          11.019645205198753
+        ],
+        "normalized_xyz": [
+          0.06185086625887268,
+          0.38184080591940633,
+          0.918303767099896
+        ],
+        "ellipsoid_value": 0.9929097393920149,
+        "normalized_radius": 0.9964485633448497,
+        "signed_radial_surface_offset_mm": -0.042361149980011586,
+        "signed_radial_surface_offset_um": -42.36114998001159,
+        "inside_ellipsoid": true,
+        "posterior_cap": true,
+        "outside_posterior_proxy": false,
+        "inside_clearance_lower_bound_mm": 0.04084152153422893,
+        "outside_depth_mm": 0.0
+      }
+    }
+  },
+  "scope": "minimum parity only; policy actions are expected to differ because pretraining, architecture, and stochastic sampling differ"
+}

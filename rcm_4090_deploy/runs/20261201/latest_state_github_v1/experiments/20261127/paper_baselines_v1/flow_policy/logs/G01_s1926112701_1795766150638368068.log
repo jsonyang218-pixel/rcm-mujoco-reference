@@ -1,0 +1,33 @@
+Warning: wandb not available, logging will be local only
+[FlowUnetHybridPointcloudPolicy] use_pc_color: False
+[FlowUnetHybridPointcloudPolicy] pointnet_type: mlp
+----------------------------------
+Class name: FlowPolicy
+  Number of parameters: 289.3688M
+   _dummy_variable: 0.0000M (0.00%)
+   obs_encoder: 11.1765M (3.86%)
+   model: 278.1923M (96.14%)
+   mask_generator: 0.0000M (0.00%)
+----------------------------------
+  closed-loop step 1/1600, error=19666.455 um
+  closed-loop step 80/1600, error=17243.701 um
+  closed-loop step 160/1600, error=14759.081 um
+  closed-loop step 240/1600, error=12351.353 um
+  closed-loop step 320/1600, error=10120.137 um
+  closed-loop step 400/1600, error=7971.529 um
+  closed-loop step 480/1600, error=5786.266 um
+  closed-loop step 560/1600, error=3825.104 um
+  closed-loop step 640/1600, error=2778.307 um
+  closed-loop step 720/1600, error=2516.406 um
+  closed-loop step 800/1600, error=2507.478 um
+  closed-loop step 880/1600, error=2478.745 um
+  closed-loop step 960/1600, error=2458.872 um
+  closed-loop step 1040/1600, error=2463.610 um
+  closed-loop step 1120/1600, error=2517.675 um
+  closed-loop step 1200/1600, error=2523.819 um
+  closed-loop step 1280/1600, error=2522.993 um
+  closed-loop step 1360/1600, error=2485.188 um
+  closed-loop step 1440/1600, error=2526.905 um
+  closed-loop step 1520/1600, error=2496.167 um
+  closed-loop step 1600/1600, error=2525.083 um
+{"time": "2026-11-27T16:19:31.538635+08:00", "experiment": "paper_baselines_v1", "stage": "episode_completed", "result": {"time": "2026-11-27T16:19:30.765442+08:00", "status": "completed", "method": "flow_policy", "job": {"id": "G01_s1926112701", "target_id": "G01", "target_robot_mm": [4.357816530468215, 5.1499125918781905, 22.597533220345248], "seed": 1926112701}, "metrics": {"completed_cycles": 1600, "expected_cycles": 1600, "endpoint_um": 2525.86273548475, "last200_max_post_error_um": 2541.1338212276833, "strict20um_pass": false, "endpoint_le20um": false, "first_enter20_post_cycle": null, "first_enter20_s": null, "terminal_hold_s": 0.0, "longest_hold_s": 0.0, "ten_second_hold": false, "last200_includes_final_post": true, "terminal_le20_cycles": 0, "longest_le20_cycles": 0, "path_length_mm": 25.986060683093434, "net_displacement_mm": 19.93912051211312, "actual_tip_speed_mm_s_mean": 0.3248257585386679, "actual_tip_speed_mm_s_max": 0.7848299585483857, "last200_actual_tip_speed_mm_s_max": 0.45675021255074055, "actual_ABC_velocity_abs_max": [2.051999999999996, 0.8379230957949372, 0.612947914759715], "inference_ms_median": 38.822220521979034, "inference_ms_p95": 51.28855825169012, "inference_exceeds50ms_fraction": 0.070625}, "model_checkpoint_sha256": "050af4356bc0fc111ddd4bd4738c2d27a39c54da8bfef83a99cc8ccc9c48d489", "model_path": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/flow_policy/checkpoint.pth", "geometry_invalid_cycles": 0, "expected_cycles": 1600, "probe": false, "elapsed_s": 1417.5579906679923, "eval_updates": 0, "simulation_only": true, "truth_setup_scoring_only": true, "seed_qualification": "paired target/environment seeds do not imply equal internal policy random draws", "rss_max_kib": 3199004, "cuda_peak_reserved_bytes": 1243611136}, "command": ["/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/evaluate.py", "--method", "flow_policy", "--job", "G01_s1926112701"], "output": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1"}

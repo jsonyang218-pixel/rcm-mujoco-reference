@@ -1,0 +1,647 @@
+{
+  "time": "2026-11-28T17:02:45.514795+08:00",
+  "status": "ended",
+  "interface_gates": {
+    "time": "2026-11-28T15:23:00.126715+08:00",
+    "result": "PASS",
+    "results": {
+      "static_forks": {
+        "result": "PASS",
+        "checks": {
+          "frozen_plan_hash": true,
+          "expected_job_count": true,
+          "ten_spatial_targets": true,
+          "two_forks_per_target": true,
+          "all_forks_pass": true,
+          "one_constructed_fork": true,
+          "nineteen_exact_replay_forks": true
+        },
+        "path": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/interface_validation/static_forks.json",
+        "sha256": "0096dc2a31c069ebd49dd468071497f5a5ed436dacb5ff87f918130bd0abc96e"
+      },
+      "dit_reference_parity": {
+        "result": "PASS",
+        "checks": {
+          "compared_row_count": true,
+          "first_v3_cycle_is_cutoff": true,
+          "first_action_and_subsequent_actions_pass": true,
+          "all_previous_action_inputs_are_the_preceding_accepted": true,
+          "all_pre_and_post_encoders_exact": true,
+          "fork_receipt_previous_action_equals_last_prefix": true,
+          "prefix_replay_exact": true,
+          "all_25_g10_inner_samples_per_tick": true
+        },
+        "path": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/interface_validation/reference_parity.json",
+        "sha256": "01235005d7de088b846d9e674f6984dd36c547829d277005ac7e54bafce57aa0"
+      }
+    },
+    "qualification": "interface compatibility only; no model outcome selection"
+  },
+  "worker_exits": [
+    {
+      "phase": "full",
+      "method": "dit",
+      "job": "G00_s1926112702",
+      "probe": false,
+      "pid": 427072,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/dit/G00_s1926112702_1795850581223845673.log"
+    },
+    {
+      "phase": "full",
+      "method": "dit",
+      "job": "G03_s1926112701",
+      "probe": false,
+      "pid": 427077,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/dit/G03_s1926112701_1795850581233512377.log"
+    },
+    {
+      "phase": "full",
+      "method": "dit",
+      "job": "G00_s1926112701",
+      "probe": false,
+      "pid": 427071,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/dit/G00_s1926112701_1795850581221421476.log"
+    },
+    {
+      "phase": "full",
+      "method": "dit",
+      "job": "G01_s1926112701",
+      "probe": false,
+      "pid": 427073,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/dit/G01_s1926112701_1795850581225874364.log"
+    },
+    {
+      "phase": "full",
+      "method": "dit",
+      "job": "G02_s1926112702",
+      "probe": false,
+      "pid": 427076,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/dit/G02_s1926112702_1795850581231626706.log"
+    },
+    {
+      "phase": "full",
+      "method": "dit",
+      "job": "G04_s1926112701",
+      "probe": false,
+      "pid": 427080,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/dit/G04_s1926112701_1795850581237515143.log"
+    },
+    {
+      "phase": "full",
+      "method": "dit",
+      "job": "G03_s1926112702",
+      "probe": false,
+      "pid": 427078,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/dit/G03_s1926112702_1795850581235498501.log"
+    },
+    {
+      "phase": "full",
+      "method": "dit",
+      "job": "G01_s1926112702",
+      "probe": false,
+      "pid": 427074,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/dit/G01_s1926112702_1795850581228075497.log"
+    },
+    {
+      "phase": "full",
+      "method": "dit",
+      "job": "G02_s1926112701",
+      "probe": false,
+      "pid": 427075,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/dit/G02_s1926112701_1795850581229843415.log"
+    },
+    {
+      "phase": "full",
+      "method": "dit",
+      "job": "G04_s1926112702",
+      "probe": false,
+      "pid": 427818,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/dit/G04_s1926112702_1795850762821193422.log"
+    },
+    {
+      "phase": "full",
+      "method": "dit",
+      "job": "G07_s1926112701",
+      "probe": false,
+      "pid": 427837,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/dit/G07_s1926112701_1795850767864030702.log"
+    },
+    {
+      "phase": "full",
+      "method": "dit",
+      "job": "G05_s1926112701",
+      "probe": false,
+      "pid": 427820,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/dit/G05_s1926112701_1795850764836860798.log"
+    },
+    {
+      "phase": "full",
+      "method": "dit",
+      "job": "G05_s1926112702",
+      "probe": false,
+      "pid": 427826,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/dit/G05_s1926112702_1795850765844237058.log"
+    },
+    {
+      "phase": "full",
+      "method": "dit",
+      "job": "G07_s1926112702",
+      "probe": false,
+      "pid": 427870,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/dit/G07_s1926112702_1795850771878486246.log"
+    },
+    {
+      "phase": "full",
+      "method": "dit",
+      "job": "G06_s1926112701",
+      "probe": false,
+      "pid": 427828,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/dit/G06_s1926112701_1795850766852953798.log"
+    },
+    {
+      "phase": "full",
+      "method": "dit",
+      "job": "G06_s1926112702",
+      "probe": false,
+      "pid": 427829,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/dit/G06_s1926112702_1795850766858331311.log"
+    },
+    {
+      "phase": "full",
+      "method": "dit",
+      "job": "G08_s1926112701",
+      "probe": false,
+      "pid": 427888,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/dit/G08_s1926112701_1795850773892467667.log"
+    },
+    {
+      "phase": "full",
+      "method": "dit",
+      "job": "G08_s1926112702",
+      "probe": false,
+      "pid": 427889,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/dit/G08_s1926112702_1795850773897167904.log"
+    },
+    {
+      "phase": "full",
+      "method": "dit",
+      "job": "G09_s1926112702",
+      "probe": false,
+      "pid": 428519,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/dit/G09_s1926112702_1795850948490040962.log"
+    },
+    {
+      "phase": "full",
+      "method": "dit",
+      "job": "G09_s1926112701",
+      "probe": false,
+      "pid": 428513,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/dit/G09_s1926112701_1795850943455672127.log"
+    },
+    {
+      "phase": "full",
+      "method": "diffusion_policy",
+      "job": "G00_s1926112701",
+      "probe": false,
+      "pid": 428521,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/diffusion_policy/G00_s1926112701_1795850949502895780.log"
+    },
+    {
+      "phase": "full",
+      "method": "diffusion_policy",
+      "job": "G01_s1926112701",
+      "probe": false,
+      "pid": 428523,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/diffusion_policy/G01_s1926112701_1795850949510346590.log"
+    },
+    {
+      "phase": "full",
+      "method": "diffusion_policy",
+      "job": "G01_s1926112702",
+      "probe": false,
+      "pid": 428539,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/diffusion_policy/G01_s1926112702_1795850951518623605.log"
+    },
+    {
+      "phase": "full",
+      "method": "diffusion_policy",
+      "job": "G00_s1926112702",
+      "probe": false,
+      "pid": 428522,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/diffusion_policy/G00_s1926112702_1795850949507380426.log"
+    },
+    {
+      "phase": "full",
+      "method": "diffusion_policy",
+      "job": "G02_s1926112701",
+      "probe": false,
+      "pid": 428548,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/diffusion_policy/G02_s1926112701_1795850954531677168.log"
+    },
+    {
+      "phase": "full",
+      "method": "diffusion_policy",
+      "job": "G02_s1926112702",
+      "probe": false,
+      "pid": 428568,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/diffusion_policy/G02_s1926112702_1795850957547880113.log"
+    },
+    {
+      "phase": "full",
+      "method": "diffusion_policy",
+      "job": "G03_s1926112701",
+      "probe": false,
+      "pid": 428589,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/diffusion_policy/G03_s1926112701_1795850959560284025.log"
+    },
+    {
+      "phase": "full",
+      "method": "diffusion_policy",
+      "job": "G03_s1926112702",
+      "probe": false,
+      "pid": 429485,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/diffusion_policy/G03_s1926112702_1795851103879582702.log"
+    },
+    {
+      "phase": "full",
+      "method": "diffusion_policy",
+      "job": "G04_s1926112701",
+      "probe": false,
+      "pid": 429505,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/diffusion_policy/G04_s1926112701_1795851111901651498.log"
+    },
+    {
+      "phase": "full",
+      "method": "diffusion_policy",
+      "job": "G04_s1926112702",
+      "probe": false,
+      "pid": 433018,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/diffusion_policy/G04_s1926112702_1795853360463154550.log"
+    },
+    {
+      "phase": "full",
+      "method": "diffusion_policy",
+      "job": "G05_s1926112701",
+      "probe": false,
+      "pid": 433020,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/diffusion_policy/G05_s1926112701_1795853361470961446.log"
+    },
+    {
+      "phase": "full",
+      "method": "diffusion_policy",
+      "job": "G06_s1926112701",
+      "probe": false,
+      "pid": 433046,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/diffusion_policy/G06_s1926112701_1795853371502720386.log"
+    },
+    {
+      "phase": "full",
+      "method": "diffusion_policy",
+      "job": "G05_s1926112702",
+      "probe": false,
+      "pid": 433030,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/diffusion_policy/G05_s1926112702_1795853366486360055.log"
+    },
+    {
+      "phase": "full",
+      "method": "diffusion_policy",
+      "job": "G06_s1926112702",
+      "probe": false,
+      "pid": 433050,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/diffusion_policy/G06_s1926112702_1795853374514876495.log"
+    },
+    {
+      "phase": "full",
+      "method": "diffusion_policy",
+      "job": "G07_s1926112701",
+      "probe": false,
+      "pid": 433060,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/diffusion_policy/G07_s1926112701_1795853377527354731.log"
+    },
+    {
+      "phase": "full",
+      "method": "diffusion_policy",
+      "job": "G07_s1926112702",
+      "probe": false,
+      "pid": 433086,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/diffusion_policy/G07_s1926112702_1795853389556599557.log"
+    },
+    {
+      "phase": "full",
+      "method": "diffusion_policy",
+      "job": "G08_s1926112701",
+      "probe": false,
+      "pid": 433427,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/diffusion_policy/G08_s1926112701_1795853550903191916.log"
+    },
+    {
+      "phase": "full",
+      "method": "diffusion_policy",
+      "job": "G08_s1926112702",
+      "probe": false,
+      "pid": 433440,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/diffusion_policy/G08_s1926112702_1795853563937352705.log"
+    },
+    {
+      "phase": "full",
+      "method": "flow_policy",
+      "job": "G00_s1926112701",
+      "probe": false,
+      "pid": 434009,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/flow_policy/G00_s1926112701_1795855821462988150.log"
+    },
+    {
+      "phase": "full",
+      "method": "flow_policy",
+      "job": "G00_s1926112702",
+      "probe": false,
+      "pid": 434020,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/flow_policy/G00_s1926112702_1795855826494642866.log"
+    },
+    {
+      "phase": "full",
+      "method": "flow_policy",
+      "job": "G01_s1926112701",
+      "probe": false,
+      "pid": 434022,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/flow_policy/G01_s1926112701_1795855827502245572.log"
+    },
+    {
+      "phase": "full",
+      "method": "flow_policy",
+      "job": "G01_s1926112702",
+      "probe": false,
+      "pid": 434033,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/flow_policy/G01_s1926112702_1795855831516888317.log"
+    },
+    {
+      "phase": "full",
+      "method": "flow_policy",
+      "job": "G02_s1926112701",
+      "probe": false,
+      "pid": 434066,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/flow_policy/G02_s1926112701_1795855854573286865.log"
+    },
+    {
+      "phase": "full",
+      "method": "flow_policy",
+      "job": "G02_s1926112702",
+      "probe": false,
+      "pid": 434090,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/flow_policy/G02_s1926112702_1795855922744134106.log"
+    },
+    {
+      "phase": "full",
+      "method": "flow_policy",
+      "job": "G03_s1926112701",
+      "probe": false,
+      "pid": 434103,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/flow_policy/G03_s1926112701_1795855933780675331.log"
+    },
+    {
+      "phase": "full",
+      "method": "flow_policy",
+      "job": "G04_s1926112702",
+      "probe": false,
+      "pid": 434142,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/flow_policy/G04_s1926112702_1795856002994936894.log"
+    },
+    {
+      "phase": "full",
+      "method": "flow_policy",
+      "job": "G04_s1926112701",
+      "probe": false,
+      "pid": 434130,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/flow_policy/G04_s1926112701_1795855995971806764.log"
+    },
+    {
+      "phase": "full",
+      "method": "flow_policy",
+      "job": "G03_s1926112702",
+      "probe": false,
+      "pid": 434129,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/flow_policy/G03_s1926112702_1795855994963935883.log"
+    },
+    {
+      "phase": "full",
+      "method": "flow_policy",
+      "job": "G05_s1926112701",
+      "probe": false,
+      "pid": 434158,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/flow_policy/G05_s1926112701_1795856010024148016.log"
+    },
+    {
+      "phase": "full",
+      "method": "flow_policy",
+      "job": "G05_s1926112702",
+      "probe": false,
+      "pid": 434176,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/flow_policy/G05_s1926112702_1795856028081987802.log"
+    },
+    {
+      "phase": "full",
+      "method": "flow_policy",
+      "job": "G06_s1926112701",
+      "probe": false,
+      "pid": 434205,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/flow_policy/G06_s1926112701_1795856099290199747.log"
+    },
+    {
+      "phase": "full",
+      "method": "flow_policy",
+      "job": "G06_s1926112702",
+      "probe": false,
+      "pid": 434223,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/flow_policy/G06_s1926112702_1795856114337752260.log"
+    },
+    {
+      "phase": "full",
+      "method": "flow_policy",
+      "job": "G07_s1926112701",
+      "probe": false,
+      "pid": 434251,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/flow_policy/G07_s1926112701_1795856177541705270.log"
+    },
+    {
+      "phase": "full",
+      "method": "flow_policy",
+      "job": "G07_s1926112702",
+      "probe": false,
+      "pid": 434253,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/flow_policy/G07_s1926112702_1795856179553072339.log"
+    },
+    {
+      "phase": "full",
+      "method": "flow_policy",
+      "job": "G08_s1926112701",
+      "probe": false,
+      "pid": 434254,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/flow_policy/G08_s1926112701_1795856180562463127.log"
+    },
+    {
+      "phase": "full",
+      "method": "flow_policy",
+      "job": "G08_s1926112702",
+      "probe": false,
+      "pid": 434261,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/flow_policy/G08_s1926112702_1795856184580213152.log"
+    },
+    {
+      "phase": "full",
+      "method": "flow_policy",
+      "job": "G09_s1926112701",
+      "probe": false,
+      "pid": 434297,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/flow_policy/G09_s1926112701_1795856205643973260.log"
+    },
+    {
+      "phase": "full",
+      "method": "flow_policy",
+      "job": "G09_s1926112702",
+      "probe": false,
+      "pid": 434320,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/flow_policy/G09_s1926112702_1795856277876744957.log"
+    },
+    {
+      "phase": "full",
+      "method": "diffusion_policy",
+      "job": "G09_s1926112702",
+      "probe": false,
+      "pid": 433993,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/diffusion_policy/G09_s1926112702_1795855814443731111.log"
+    },
+    {
+      "phase": "full",
+      "method": "diffusion_policy",
+      "job": "G09_s1926112701",
+      "probe": false,
+      "pid": 433990,
+      "returncode": 0,
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/logs/full/diffusion_policy/G09_s1926112701_1795855810430453487.log"
+    }
+  ],
+  "method_summary": {
+    "dit": {
+      "denominator": 20,
+      "completed": 20,
+      "failed_or_incomplete": 0,
+      "target_success_count": 20,
+      "target_success_denominator_rate": 1.0,
+      "surface_success_count": 1,
+      "surface_success_denominator_rate": 0.05,
+      "joint_success_count": 1,
+      "joint_success_denominator_rate": 0.05,
+      "initial_outside_posterior_proxy_count": 2,
+      "initial_outside_jobs": [
+        "G02_s1926112702",
+        "G09_s1926112701"
+      ],
+      "endpoint_mean_um_completed": 7.566834217323207,
+      "last200_max_mean_um_completed": 13.089721347225908,
+      "inference_wall_ms_median_mean_completed": 32.48092372959945,
+      "inference_wall_ms_p95_max_completed": 95.00705216196366,
+      "elapsed_s_total_completed": 3591.435440906789
+    },
+    "diffusion_policy": {
+      "denominator": 20,
+      "completed": 20,
+      "failed_or_incomplete": 0,
+      "target_success_count": 0,
+      "target_success_denominator_rate": 0.0,
+      "surface_success_count": 18,
+      "surface_success_denominator_rate": 0.9,
+      "joint_success_count": 0,
+      "joint_success_denominator_rate": 0.0,
+      "initial_outside_posterior_proxy_count": 2,
+      "initial_outside_jobs": [
+        "G02_s1926112702",
+        "G09_s1926112701"
+      ],
+      "endpoint_mean_um_completed": 22.54420010048339,
+      "last200_max_mean_um_completed": 33.85035185705782,
+      "inference_wall_ms_median_mean_completed": 8948.588915370055,
+      "inference_wall_ms_p95_max_completed": 9821.445271203993,
+      "elapsed_s_total_completed": 45187.27368542284
+    },
+    "flow_policy": {
+      "denominator": 20,
+      "completed": 20,
+      "failed_or_incomplete": 0,
+      "target_success_count": 0,
+      "target_success_denominator_rate": 0.0,
+      "surface_success_count": 2,
+      "surface_success_denominator_rate": 0.1,
+      "joint_success_count": 0,
+      "joint_success_denominator_rate": 0.0,
+      "initial_outside_posterior_proxy_count": 2,
+      "initial_outside_jobs": [
+        "G02_s1926112702",
+        "G09_s1926112701"
+      ],
+      "endpoint_mean_um_completed": 51.13862793133005,
+      "last200_max_mean_um_completed": 81.3104540133171,
+      "inference_wall_ms_median_mean_completed": 60.17478343273979,
+      "inference_wall_ms_p95_max_completed": 107.47298112255521,
+      "elapsed_s_total_completed": 3388.42079461494
+    }
+  }
+}

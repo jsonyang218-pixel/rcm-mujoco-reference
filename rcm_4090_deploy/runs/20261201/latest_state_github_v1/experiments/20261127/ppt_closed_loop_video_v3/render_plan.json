@@ -1,0 +1,31 @@
+{
+  "fps": 25,
+  "resolution": [
+    1280,
+    720
+  ],
+  "source": "saved closed-loop trajectory replay",
+  "segments": [
+    {
+      "target": "E10",
+      "indices": "0..1399",
+      "speed": "4x"
+    },
+    {
+      "target": "E10",
+      "indices": "1400..1599",
+      "speed": "0.5x; 10s simulation shown over 20s"
+    }
+  ],
+  "posterior_proxy_surface": {
+    "shape": "eye_reference ellipsoid",
+    "recorded_samples": 1323,
+    "outside_samples": 0,
+    "minimum_approx_inward_clearance_um": 5.742055411046002
+  },
+  "sources": {
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_quantization_recovery_v3/candidate2/standard/E10/cycles.jsonl": "0322589bc66e307b2b456ac321bc63494b7271a756f36ebd2a64754f04ce0229",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_quantization_recovery_v3/candidate2/checkpoint.pth": "dae7252fe5ee1af6a35d39974b395b674f9b6607175b8e6d984d5331812cd843"
+  },
+  "nframes": 938
+}

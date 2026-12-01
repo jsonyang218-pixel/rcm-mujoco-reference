@@ -1,0 +1,37 @@
+{
+  "time": "2026-11-27T14:44:46.546721+08:00",
+  "method": "flow_policy",
+  "parameter_count": 289368856,
+  "trainable_parameters": 289368772,
+  "data_windows": 5941,
+  "training_targets": [
+    "E40",
+    "E42"
+  ],
+  "training_initialization": "random from seed; no original or near v3 weights loaded",
+  "horizon": 4,
+  "config_sha256": "fdfcb83fc503e443e6e129ab13a688d4d561cfd69fe949367092eff3383b067b",
+  "data_ready": {
+    "status": "passed",
+    "time": "2026-11-27T14:40:24.471232+08:00",
+    "training_windows": 5941,
+    "unique_rgb_frames": 6071,
+    "episodes": 130,
+    "training_targets": [
+      "E40",
+      "E42"
+    ],
+    "source_sha256": "5d17ea3a1a5ae811bba3339cab64a0ef634eed0aca147eb7dfea01fe76782496",
+    "data_sha256": "b467d250b72f53a6114e107d211507230d6adcca5eda877cbec3b80ae703cddd",
+    "images_sha256": "eeb7bd52dada68518082ff63ee21d758a16eca1d65ef7f8c4ee55d35aa4bebf5",
+    "manifest_sha256": "3e1c96e536abb39d6b302aa540e9f0d5011d9eb3f0d7a24d1e11c2166cedb1c1",
+    "elapsed_s": 158.6566225689603,
+    "scope": "same exact v3 window selection; subset is near-target continuous recovery/hold, not full standard-start coverage"
+  },
+  "seed": 2026112703,
+  "source_sha256": {
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/train.py": "d3763726ab6a9003082fbb782614cadd7ffac9a55d80c0e8a470a814871cc920",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/policy_adapter.py": "24a1aab9921067ed7f8b5be9f3afeebf7477fc9e7493efe4c104463af6219b1e",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/flowpolicy_rgb.py": "acc2c617fb6fe327a3b52387bb4db3faa6afeb8d64c520d034657336a3718a95"
+  }
+}

@@ -1,0 +1,14 @@
+Warning: wandb not available, logging will be local only
+加载模型: /home/him1/mujoco_bc/rcm_4090_deploy/outputs/homog_label_fix_20261124_v5/homog_label_fix_20261124_v5_phase1_A/step_004000.pth
+模型加载完成 (type=dit_rectified_flow, epoch=3, train_loss=0.103753, val_loss=0.148062)
+{"event_id": "1795849765616741677-423042-6e20109321fdbbd2", "time": "2026-11-28T15:09:25.616772+08:00", "experiment": "nearfield_matched_surface_v1", "stage": "episode_failed_or_interrupted", "result": {"time": "2026-11-28T15:09:25.614801+08:00", "status": "failed_or_incomplete", "method": "dit", "job": "G02_s1926112702", "probe": false, "error": "AttributeError(\"'NoneType' object has no attribute 'preview'\")", "traceback": "Traceback (most recent call last):\n  File \"/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py\", line 605, in run_episode\n    fork = prepare_fork(scene, sensor, folder, method, job)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py\", line 304, in prepare_fork\n    prepared = motor.preview(\n               ^^^^^^^^^^^^^\nAttributeError: 'NoneType' object has no attribute 'preview'\n", "saved_cycles": 0, "expected_cycles": 240, "included_in_original_denominator": true, "elapsed_s": 6.992375685018487}, "command": ["/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py", "--method", "dit", "--job", "G02_s1926112702"], "output": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1"}
+Traceback (most recent call last):
+  File "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py", line 843, in <module>
+    run_episode(arguments.method, arguments.job, arguments.probe)
+  File "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py", line 605, in run_episode
+    fork = prepare_fork(scene, sensor, folder, method, job)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py", line 304, in prepare_fork
+    prepared = motor.preview(
+               ^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'preview'

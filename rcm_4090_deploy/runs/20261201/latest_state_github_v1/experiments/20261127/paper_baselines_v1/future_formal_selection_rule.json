@@ -1,0 +1,13 @@
+{
+ "frozen_on": "2026-11-27",
+ "status": "rule frozen; no future final targets generated or evaluated in this batch",
+ "prerequisite": "complete this first batch and freeze all methods/checkpoints/configuration before sampling formal targets",
+ "sample_size": "20 independent spatial targets, each two paired environment seeds; target is statistical sampling unit",
+ "candidate_generator": "existing rcm.fundus.make_random_fundus_targets using compiled posterior eye proxy and normalized z>=0.9; no policy or sensor execution during selection",
+ "generator_seed": "new OS cryptographic64bit seed recorded and frozen before generation; cannot change after generation begins; same for both environment seeds",
+ "exclusions": "all historical training/development/final and current G coordinates inventoried by history-only geometry audit; exclude positions within150um of any known historical target and within1mm of an already selected formal target",
+ "geometry_eligibility": "same mechanism nominal reachability, task limits, eye constraints and G10 encoder reachability as current plan; first20 candidates satisfying geometry-only rules, with complete accepted/rejected candidate ledger",
+ "forbidden_screening": "no sensor visibility/success screening, no learned-model execution, no error-based exclusions, no replacement after target/seed freeze",
+ "freeze_receipt": "before the first formal policy call, write target coordinates/seeds/generation ledger/model+code+driver hashes and SHA-256 of complete plan; all models use same zeroABC initial-state and control protocol",
+ "reporting": "retain failures/incomplete tasks in full denominator, report20spatial targets and two nonindependent spatial replicates per target, method-native settings as separate preregistered arm if used"
+}

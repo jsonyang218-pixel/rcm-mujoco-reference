@@ -1,0 +1,26 @@
+{"event_id": "1795930588103512130-34364-e768f581154bc771", "time": "2026-11-29T13:36:28.103553+08:00", "experiment": "xz_oscillation_v5", "stage": "teacher_windows_ready", "result": {"status": "passed", "windows": 5400, "train": 4050, "validation": 1350, "heldout_families": ["E40_C+15", "E40_C-50"], "train_families": ["E40_C+50", "E40_C-15", "E42_C+15", "E42_C+50", "E42_C-15", "E42_C-50"], "targets": ["E40", "E42"], "source": "real contiguous executed teacher actions", "sha256": "1657d12e54d9444c541ab0bd95bf6c1027fec5af0dd091799212fc5577fffca3", "notes": "The initial policy saw E40/E42 historically; this is family-disjoint fine-tune validation, not blind generalization."}, "command": ["/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/xz_oscillation_v5/prepare_teacher_windows.py"], "output": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/xz_oscillation_v5"}
+{
+  "status": "passed",
+  "windows": 5400,
+  "train": 4050,
+  "validation": 1350,
+  "heldout_families": [
+    "E40_C+15",
+    "E40_C-50"
+  ],
+  "train_families": [
+    "E40_C+50",
+    "E40_C-15",
+    "E42_C+15",
+    "E42_C+50",
+    "E42_C-15",
+    "E42_C-50"
+  ],
+  "targets": [
+    "E40",
+    "E42"
+  ],
+  "source": "real contiguous executed teacher actions",
+  "sha256": "1657d12e54d9444c541ab0bd95bf6c1027fec5af0dd091799212fc5577fffca3",
+  "notes": "The initial policy saw E40/E42 historically; this is family-disjoint fine-tune validation, not blind generalization."
+}

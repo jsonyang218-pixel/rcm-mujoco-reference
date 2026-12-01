@@ -1,0 +1,24 @@
+{
+  "time": "2026-11-27T14:50:07.687854+08:00",
+  "probes": {
+    "raw_v5": {
+      "status": "completed",
+      "rss_max_kib": 2765976,
+      "cuda_peak_reserved_bytes": 350224384,
+      "elapsed_s": 44.86662986990996
+    },
+    "geometry": {
+      "status": "completed",
+      "rss_max_kib": 1989544,
+      "cuda_peak_reserved_bytes": 0,
+      "elapsed_s": 43.20270301506389
+    }
+  },
+  "stable_probe_cycles": 80,
+  "host_rss_includes_EGL_and_native_buffers": true,
+  "torch_reserved_excludes_EGL": "GPU process memory captured separately in launch_resource_snapshot.json",
+  "observed_workers": 9,
+  "maximum": 12,
+  "admission": "raw baseline admitted4 workers from measured2.83GB peak RSS plus35% margin and10GiB reserve; geometry independently admitted with current available memory; two native trainers are additional reserved processes; no request to force12",
+  "provenance": "memory_admission histories also retained as exact-readback TEST_LOG records"
+}

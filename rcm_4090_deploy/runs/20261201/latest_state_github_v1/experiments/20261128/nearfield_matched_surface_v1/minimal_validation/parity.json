@@ -1,0 +1,421 @@
+{
+  "time": "2026-11-28T15:09:18.389541+08:00",
+  "result": "PASS",
+  "test_job": "G00_s1926112701",
+  "checks": {
+    "one_input_signature": true,
+    "one_frozen_mujoco_state": true,
+    "one_motor_backend_latent": true,
+    "one_initialization_error": true,
+    "one_initial_surface": true,
+    "all_recorded_states_exact": true,
+    "all_first_tick_25_inner_samples": true
+  },
+  "input_signatures": {
+    "dit": "bee354d9df19478b3569aba752deda0b045881aadfa73cdb5026f1d2d99377ee",
+    "diffusion_policy": "bee354d9df19478b3569aba752deda0b045881aadfa73cdb5026f1d2d99377ee",
+    "flow_policy": "bee354d9df19478b3569aba752deda0b045881aadfa73cdb5026f1d2d99377ee"
+  },
+  "frozen_state_sha256": {
+    "dit": "72e817a362bb2135899daf1ad8ecdcc66f2ef0918fe05cecbd052d5f0b4c927e",
+    "diffusion_policy": "72e817a362bb2135899daf1ad8ecdcc66f2ef0918fe05cecbd052d5f0b4c927e",
+    "flow_policy": "72e817a362bb2135899daf1ad8ecdcc66f2ef0918fe05cecbd052d5f0b4c927e"
+  },
+  "initialization_error": {
+    "dit": {
+      "true_error_um": 44.99787528267641,
+      "state_deg_deg_mm": 0.0,
+      "velocity_deg_deg_mm_s": 0.0,
+      "encoder_counts": 0,
+      "needle_xyz_mm": 0.0
+    },
+    "diffusion_policy": {
+      "true_error_um": 44.99787528267641,
+      "state_deg_deg_mm": 0.0,
+      "velocity_deg_deg_mm_s": 0.0,
+      "encoder_counts": 0,
+      "needle_xyz_mm": 0.0
+    },
+    "flow_policy": {
+      "true_error_um": 44.99787528267641,
+      "state_deg_deg_mm": 0.0,
+      "velocity_deg_deg_mm_s": 0.0,
+      "encoder_counts": 0,
+      "needle_xyz_mm": 0.0
+    }
+  },
+  "first_tick_inputs": {
+    "dit": {
+      "target_id": "G00",
+      "seed": 1926112701,
+      "state_deg_deg_mm": [
+        1.9944,
+        -10.791016857387383,
+        19.44462880235282
+      ],
+      "actual_velocity_deg_deg_mm_s": [
+        0.03599999999999044,
+        -0.07377056982448545,
+        0.1877074646938065
+      ],
+      "previous_accepted_deg_deg_mm": [
+        0.003092339262366295,
+        -0.0190367940813303,
+        0.004376611206680536
+      ],
+      "previous_rgb_sha256": "86f1deb6dd5fe1e3636910dd00061e0eaf72044a36943b56b499fb4f03e73c7f",
+      "previous_OCT_sha256": "3ae6f6fe82268e1edf67e30098bb64fe0b448011992bdbf9c1aa6b31d1335107",
+      "current_rgb_sha256": "0b38df878bc9d6a6125aa9076aadcbc235ded6f9c7a23b7d3c6130a8e87a9bd7",
+      "current_OCT_sha256": "d6155ec73c6fbc7d8006851e773cbe8c441812c74caf850ee8dee990912d61e1"
+    },
+    "diffusion_policy": {
+      "target_id": "G00",
+      "seed": 1926112701,
+      "state_deg_deg_mm": [
+        1.9944,
+        -10.791016857387383,
+        19.44462880235282
+      ],
+      "actual_velocity_deg_deg_mm_s": [
+        0.03599999999999044,
+        -0.07377056982448545,
+        0.1877074646938065
+      ],
+      "previous_accepted_deg_deg_mm": [
+        0.003092339262366295,
+        -0.0190367940813303,
+        0.004376611206680536
+      ],
+      "previous_rgb_sha256": "86f1deb6dd5fe1e3636910dd00061e0eaf72044a36943b56b499fb4f03e73c7f",
+      "previous_OCT_sha256": "3ae6f6fe82268e1edf67e30098bb64fe0b448011992bdbf9c1aa6b31d1335107",
+      "current_rgb_sha256": "0b38df878bc9d6a6125aa9076aadcbc235ded6f9c7a23b7d3c6130a8e87a9bd7",
+      "current_OCT_sha256": "d6155ec73c6fbc7d8006851e773cbe8c441812c74caf850ee8dee990912d61e1"
+    },
+    "flow_policy": {
+      "target_id": "G00",
+      "seed": 1926112701,
+      "state_deg_deg_mm": [
+        1.9944,
+        -10.791016857387383,
+        19.44462880235282
+      ],
+      "actual_velocity_deg_deg_mm_s": [
+        0.03599999999999044,
+        -0.07377056982448545,
+        0.1877074646938065
+      ],
+      "previous_accepted_deg_deg_mm": [
+        0.003092339262366295,
+        -0.0190367940813303,
+        0.004376611206680536
+      ],
+      "previous_rgb_sha256": "86f1deb6dd5fe1e3636910dd00061e0eaf72044a36943b56b499fb4f03e73c7f",
+      "previous_OCT_sha256": "3ae6f6fe82268e1edf67e30098bb64fe0b448011992bdbf9c1aa6b31d1335107",
+      "current_rgb_sha256": "0b38df878bc9d6a6125aa9076aadcbc235ded6f9c7a23b7d3c6130a8e87a9bd7",
+      "current_OCT_sha256": "d6155ec73c6fbc7d8006851e773cbe8c441812c74caf850ee8dee990912d61e1"
+    }
+  },
+  "native_interfaces": {
+    "dit": {
+      "native_image_shape": [
+        3,
+        224,
+        224
+      ],
+      "native_state_units": "degrees,degrees,millimeters",
+      "native_lowdim_fields": [
+        "signed_OCT_mm(4)",
+        "actual_velocity(3)",
+        "previous_action(3)"
+      ],
+      "image_history": 2,
+      "policy_inputs": "v3 relative input; current/previous RGB+OCT, state, velocity, previous accepted"
+    },
+    "diffusion_policy": {
+      "native_image_shape": [
+        3,
+        84,
+        84
+      ],
+      "native_state_units": "degrees,degrees,millimeters",
+      "native_lowdim_shape": [
+        2,
+        10
+      ],
+      "native_lowdim_fields": [
+        "signed_OCT_mm(4)",
+        "actual_velocity(3)",
+        "previous_action(3)"
+      ],
+      "image_history": 2,
+      "policy_inputs": "official adapter RGB+OCT/motion interface unchanged"
+    },
+    "flow_policy": {
+      "native_image_shape": [
+        3,
+        84,
+        84
+      ],
+      "native_state_units": "degrees,degrees,millimeters",
+      "native_lowdim_shape": [
+        2,
+        10
+      ],
+      "native_lowdim_fields": [
+        "signed_OCT_mm(4)",
+        "actual_velocity(3)",
+        "previous_action(3)"
+      ],
+      "image_history": 2,
+      "policy_inputs": "official adapter RGB+OCT/motion interface unchanged"
+    }
+  },
+  "first_actions": {
+    "dit": {
+      "raw_deg_deg_mm": [
+        -0.01746288314461708,
+        -0.020759232342243195,
+        0.001341533730737865
+      ],
+      "clipped_deg_deg_mm": [
+        -0.01746288314461708,
+        -0.020759232342243195,
+        0.001341533730737865
+      ],
+      "accepted_deg_deg_mm": [
+        -0.01746288314461708,
+        -0.020759232342243195,
+        0.001341533730737865
+      ],
+      "safety_scale": 1.0,
+      "safety_error": null,
+      "inference_wall_ms": 123.08782793115824,
+      "inference_cuda_event_ms": 97.90675354003906
+    },
+    "diffusion_policy": {
+      "raw_deg_deg_mm": [
+        -0.0007844480569474399,
+        -0.000756079622078687,
+        0.0013321356382220984
+      ],
+      "clipped_deg_deg_mm": [
+        -0.0007844480569474399,
+        -0.000756079622078687,
+        0.0013321356382220984
+      ],
+      "accepted_deg_deg_mm": [
+        -0.0007844480569474399,
+        -0.000756079622078687,
+        0.0013321356382220984
+      ],
+      "safety_scale": 1.0,
+      "safety_error": null,
+      "inference_wall_ms": 1310.7551309512928,
+      "inference_cuda_event_ms": null
+    },
+    "flow_policy": {
+      "raw_deg_deg_mm": [
+        0.000923703599255532,
+        0.00711138267070055,
+        0.001936933840624988
+      ],
+      "clipped_deg_deg_mm": [
+        0.000923703599255532,
+        0.00711138267070055,
+        0.001936933840624988
+      ],
+      "accepted_deg_deg_mm": [
+        0.000923703599255532,
+        0.00711138267070055,
+        0.001936933840624988
+      ],
+      "safety_scale": 1.0,
+      "safety_error": null,
+      "inference_wall_ms": 279.23489990644157,
+      "inference_cuda_event_ms": null
+    }
+  },
+  "first_post": {
+    "dit": {
+      "state_deg_deg_mm": [
+        1.9836,
+        -10.808133009133968,
+        19.445647248530207
+      ],
+      "actual_velocity_deg_deg_mm_s": [
+        -0.21599999999999833,
+        -0.3423230349316989,
+        0.020368923547703366
+      ],
+      "previous_accepted_deg_deg_mm": [
+        -0.01746288314461708,
+        -0.020759232342243195,
+        0.001341533730737865
+      ],
+      "encoder_ABCE": [
+        1102,
+        602839,
+        2134592,
+        0
+      ],
+      "needle_site_world_mm": [
+        351.5626061385852,
+        -10.522711344756287,
+        375.70516459024356
+      ],
+      "true_error_xyz_um": [
+        -26.472599533803987,
+        -3.4984894498570895,
+        35.671267038196675
+      ],
+      "true_error_um": 44.55869439983915,
+      "surface": {
+        "world_xyz_mm": [
+          351.5626061385852,
+          -10.522711344756287,
+          375.70516459024356
+        ],
+        "eye_local_mm": [
+          0.7380406306059141,
+          4.399585160176926,
+          11.017326413418322
+        ],
+        "normalized_xyz": [
+          0.06150338588382617,
+          0.38257262262408054,
+          0.9181105344515269
+        ],
+        "ellipsoid_value": 0.9930714315275103,
+        "normalized_radius": 0.9965296942527655,
+        "signed_radial_surface_offset_mm": -0.041392507337821,
+        "signed_radial_surface_offset_um": -41.392507337821,
+        "inside_ellipsoid": true,
+        "posterior_cap": true,
+        "outside_posterior_proxy": false,
+        "inside_clearance_lower_bound_mm": 0.03990851609319679,
+        "outside_depth_mm": 0.0
+      }
+    },
+    "diffusion_policy": {
+      "state_deg_deg_mm": [
+        1.9944,
+        -10.792072731790576,
+        19.445647248530207
+      ],
+      "actual_velocity_deg_deg_mm_s": [
+        0.0,
+        -0.02111748806386447,
+        0.020368923547703366
+      ],
+      "previous_accepted_deg_deg_mm": [
+        -0.0007844480569474399,
+        -0.000756079622078687,
+        0.0013321356382220984
+      ],
+      "encoder_ABCE": [
+        1108,
+        604010,
+        2134592,
+        0
+      ],
+      "needle_site_world_mm": [
+        351.5579733036044,
+        -10.518599514096834,
+        375.7005846651788
+      ],
+      "true_error_xyz_um": [
+        -31.10543451458625,
+        0.6133412095952195,
+        31.091341973422004
+      ],
+      "true_error_um": 43.98404016787082,
+      "surface": {
+        "world_xyz_mm": [
+          351.5579733036044,
+          -10.518599514096834,
+          375.7005846651788
+        ],
+        "eye_local_mm": [
+          0.7421524612653664,
+          4.393163226834155,
+          11.018420783419344
+        ],
+        "normalized_xyz": [
+          0.06184603843878053,
+          0.38201419363775263,
+          0.918201731951612
+        ],
+        "ellipsoid_value": 0.9928541971702134,
+        "normalized_radius": 0.9964206928653245,
+        "signed_radial_surface_offset_mm": -0.04269333637141824,
+        "signed_radial_surface_offset_um": -42.69333637141824,
+        "inside_ellipsoid": true,
+        "posterior_cap": true,
+        "outside_posterior_proxy": false,
+        "inside_clearance_lower_bound_mm": 0.041162032048767894,
+        "outside_depth_mm": 0.0
+      }
+    },
+    "flow_policy": {
+      "state_deg_deg_mm": [
+        1.9944,
+        -10.786725026793732,
+        19.445647248530207
+      ],
+      "actual_velocity_deg_deg_mm_s": [
+        0.0,
+        0.08583661187301565,
+        0.020368923547703366
+      ],
+      "previous_accepted_deg_deg_mm": [
+        0.000923703599255532,
+        0.00711138267070055,
+        0.001936933840624988
+      ],
+      "encoder_ABCE": [
+        1108,
+        604400,
+        2134592,
+        0
+      ],
+      "needle_site_world_mm": [
+        351.5564472068391,
+        -10.518567867800282,
+        375.6990166448103
+      ],
+      "true_error_xyz_um": [
+        -32.631531279889714,
+        0.6449875061473875,
+        29.523321604926878
+      ],
+      "true_error_um": 44.009764384071055,
+      "surface": {
+        "world_xyz_mm": [
+          351.5564472068391,
+          -10.518567867800282,
+          375.6990166448103
+        ],
+        "eye_local_mm": [
+          0.7421841075619185,
+          4.391013742013987,
+          11.018829897365514
+        ],
+        "normalized_xyz": [
+          0.06184867563015988,
+          0.38182728191425974,
+          0.9182358247804595
+        ],
+        "ellipsoid_value": 0.992774361801487,
+        "normalized_radius": 0.9963806309847091,
+        "signed_radial_surface_offset_mm": -0.04317142262853955,
+        "signed_radial_surface_offset_um": -43.171422628539545,
+        "inside_ellipsoid": true,
+        "posterior_cap": true,
+        "outside_posterior_proxy": false,
+        "inside_clearance_lower_bound_mm": 0.041622743675845564,
+        "outside_depth_mm": 0.0
+      }
+    }
+  },
+  "scope": "minimum parity only; policy actions are expected to differ because pretraining, architecture, and stochastic sampling differ"
+}

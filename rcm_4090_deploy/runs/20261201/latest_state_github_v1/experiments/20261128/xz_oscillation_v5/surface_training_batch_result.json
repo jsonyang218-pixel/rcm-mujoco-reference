@@ -1,0 +1,74 @@
+{
+  "status": "completed",
+  "arms": [
+    {
+      "arm": "original_data",
+      "returncode": 0,
+      "result": {
+        "arm": "original_data",
+        "steps": 600,
+        "batch": 12,
+        "safe_replaced_slots": 0,
+        "seed": 20261129,
+        "checkpoint_sha256": "4e1f7b5ea55bd6969a9d139e9d23ba9951dbb5820aa799151394a331f56c015c",
+        "initial_checkpoint_sha256": "7cfcaef5c0afbdfdd1051140e2ce9a378534eed3bdb314c1cc37589409b002e6",
+        "surface_windows_sha256": "2250a47a3726a6825837dc12b80ae924b521f4fe7f111b3968623cca857783f2",
+        "original_data_sha256": "5d17ea3a1a5ae811bba3339cab64a0ef634eed0aca147eb7dfea01fe76782496",
+        "training_code_sha256": "1efea237276a909c75020939ac058905c7a7c2d5a4ee6d9d083b4d597f34dc1b",
+        "sampler_sha256": "24389b8feb1182b98087d8a4fd2f439c3461cd3548a08da4b68524016eede6fc",
+        "surface_sampler_counts": {
+          "approaching": 28,
+          "settled": 1317,
+          "receding": 5
+        },
+        "validation_before": {
+          "normalized_mse": 0.17780486212836372,
+          "samples": 1350
+        },
+        "validation_after": {
+          "normalized_mse": 0.08577302370542361,
+          "samples": 1350
+        },
+        "elapsed_s": 24.53930528400815,
+        "truth_inputs": false,
+        "limitation": "family-held-out E40/E42, which occur in earlier training; closed-loop development and independent tests remain necessary"
+      },
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/xz_oscillation_v5/surface_train_original_data.log"
+    },
+    {
+      "arm": "surface_data",
+      "returncode": 0,
+      "result": {
+        "arm": "surface_data",
+        "steps": 600,
+        "batch": 12,
+        "safe_replaced_slots": 3,
+        "seed": 20261129,
+        "checkpoint_sha256": "a4a4cab9396b48efef6760109703538583c40a1dff8e373ba3a3243b805b2852",
+        "initial_checkpoint_sha256": "7cfcaef5c0afbdfdd1051140e2ce9a378534eed3bdb314c1cc37589409b002e6",
+        "surface_windows_sha256": "2250a47a3726a6825837dc12b80ae924b521f4fe7f111b3968623cca857783f2",
+        "original_data_sha256": "5d17ea3a1a5ae811bba3339cab64a0ef634eed0aca147eb7dfea01fe76782496",
+        "training_code_sha256": "1efea237276a909c75020939ac058905c7a7c2d5a4ee6d9d083b4d597f34dc1b",
+        "sampler_sha256": "24389b8feb1182b98087d8a4fd2f439c3461cd3548a08da4b68524016eede6fc",
+        "surface_sampler_counts": {
+          "approaching": 28,
+          "settled": 1317,
+          "receding": 5
+        },
+        "validation_before": {
+          "normalized_mse": 0.17780486212836372,
+          "samples": 1350
+        },
+        "validation_after": {
+          "normalized_mse": 0.042088644445678336,
+          "samples": 1350
+        },
+        "elapsed_s": 24.891125866997754,
+        "truth_inputs": false,
+        "limitation": "family-held-out E40/E42, which occur in earlier training; closed-loop development and independent tests remain necessary"
+      },
+      "log": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/xz_oscillation_v5/surface_train_surface_data.log"
+    }
+  ],
+  "qualification": "Learned policy only; no closed-loop success implied"
+}

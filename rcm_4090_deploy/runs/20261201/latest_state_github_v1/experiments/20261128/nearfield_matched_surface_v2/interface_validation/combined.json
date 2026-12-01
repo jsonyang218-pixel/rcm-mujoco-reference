@@ -1,0 +1,36 @@
+{
+  "time": "2026-11-28T15:23:00.126715+08:00",
+  "result": "PASS",
+  "results": {
+    "static_forks": {
+      "result": "PASS",
+      "checks": {
+        "frozen_plan_hash": true,
+        "expected_job_count": true,
+        "ten_spatial_targets": true,
+        "two_forks_per_target": true,
+        "all_forks_pass": true,
+        "one_constructed_fork": true,
+        "nineteen_exact_replay_forks": true
+      },
+      "path": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/interface_validation/static_forks.json",
+      "sha256": "0096dc2a31c069ebd49dd468071497f5a5ed436dacb5ff87f918130bd0abc96e"
+    },
+    "dit_reference_parity": {
+      "result": "PASS",
+      "checks": {
+        "compared_row_count": true,
+        "first_v3_cycle_is_cutoff": true,
+        "first_action_and_subsequent_actions_pass": true,
+        "all_previous_action_inputs_are_the_preceding_accepted": true,
+        "all_pre_and_post_encoders_exact": true,
+        "fork_receipt_previous_action_equals_last_prefix": true,
+        "prefix_replay_exact": true,
+        "all_25_g10_inner_samples_per_tick": true
+      },
+      "path": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/interface_validation/reference_parity.json",
+      "sha256": "01235005d7de088b846d9e674f6984dd36c547829d277005ac7e54bafce57aa0"
+    }
+  },
+  "qualification": "interface compatibility only; no model outcome selection"
+}

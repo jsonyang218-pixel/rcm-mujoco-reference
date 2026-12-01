@@ -1,0 +1,205 @@
+{
+  "purpose": "Safely terminate only nearfield_matched_surface_v1 supervisor and descendants after interface invalidation.",
+  "evidence_source": "runs/20261128/nearfield_matched_surface_v2/interface_error_evidence_before_fix.json",
+  "verified_targets": [
+    {
+      "pid": 423008,
+      "ppid": 420913,
+      "pgid": 423008,
+      "sid": 423008,
+      "start_ticks": "61309404",
+      "command": ".venv/bin/python -B -u runs/20261128/nearfield_matched_surface_v1/batch.py run"
+    },
+    {
+      "pid": 424768,
+      "ppid": 423008,
+      "pgid": 424768,
+      "sid": 424768,
+      "start_ticks": "61345555",
+      "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py --method dit --job G09_s1926112702"
+    },
+    {
+      "pid": 424828,
+      "ppid": 423008,
+      "pgid": 424828,
+      "sid": 424828,
+      "start_ticks": "61345856",
+      "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py --method diffusion_policy --job G00_s1926112701"
+    },
+    {
+      "pid": 424880,
+      "ppid": 423008,
+      "pgid": 424880,
+      "sid": 424880,
+      "start_ticks": "61346459",
+      "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py --method diffusion_policy --job G00_s1926112702"
+    },
+    {
+      "pid": 424881,
+      "ppid": 423008,
+      "pgid": 424881,
+      "sid": 424881,
+      "start_ticks": "61346459",
+      "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py --method diffusion_policy --job G01_s1926112701"
+    },
+    {
+      "pid": 424913,
+      "ppid": 423008,
+      "pgid": 424913,
+      "sid": 424913,
+      "start_ticks": "61346861",
+      "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py --method diffusion_policy --job G01_s1926112702"
+    },
+    {
+      "pid": 424914,
+      "ppid": 423008,
+      "pgid": 424914,
+      "sid": 424914,
+      "start_ticks": "61346861",
+      "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py --method diffusion_policy --job G02_s1926112701"
+    },
+    {
+      "pid": 424947,
+      "ppid": 423008,
+      "pgid": 424947,
+      "sid": 424947,
+      "start_ticks": "61347063",
+      "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py --method diffusion_policy --job G03_s1926112701"
+    },
+    {
+      "pid": 425056,
+      "ppid": 423008,
+      "pgid": 425056,
+      "sid": 425056,
+      "start_ticks": "61348868",
+      "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py --method diffusion_policy --job G03_s1926112702"
+    },
+    {
+      "pid": 425282,
+      "ppid": 423008,
+      "pgid": 425282,
+      "sid": 425282,
+      "start_ticks": "61350673",
+      "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py --method diffusion_policy --job G04_s1926112701"
+    }
+  ],
+  "stop_order": [
+    {
+      "pid": 423008,
+      "signal": "SIGTERM",
+      "sent": true,
+      "time_s": 5.316734313964844e-05
+    },
+    {
+      "pid": 424768,
+      "signal": "SIGTERM",
+      "sent": true,
+      "time_s": 5.817413330078125e-05
+    },
+    {
+      "pid": 424828,
+      "signal": "SIGTERM",
+      "sent": true,
+      "time_s": 6.079673767089844e-05
+    },
+    {
+      "pid": 424880,
+      "signal": "SIGTERM",
+      "sent": true,
+      "time_s": 6.341934204101562e-05
+    },
+    {
+      "pid": 424881,
+      "signal": "SIGTERM",
+      "sent": true,
+      "time_s": 6.890296936035156e-05
+    },
+    {
+      "pid": 424913,
+      "signal": "SIGTERM",
+      "sent": true,
+      "time_s": 7.128715515136719e-05
+    },
+    {
+      "pid": 424914,
+      "signal": "SIGTERM",
+      "sent": true,
+      "time_s": 7.271766662597656e-05
+    },
+    {
+      "pid": 424947,
+      "signal": "SIGTERM",
+      "sent": true,
+      "time_s": 7.486343383789062e-05
+    },
+    {
+      "pid": 425056,
+      "signal": "SIGTERM",
+      "sent": true,
+      "time_s": 7.700920104980469e-05
+    },
+    {
+      "pid": 425282,
+      "signal": "SIGTERM",
+      "sent": true,
+      "time_s": 7.867813110351562e-05
+    }
+  ],
+  "escalation": [],
+  "all_stopped": true,
+  "final": [
+    {
+      "pid": 423008,
+      "start_ticks": "61309404",
+      "alive": false
+    },
+    {
+      "pid": 424768,
+      "start_ticks": "61345555",
+      "alive": false
+    },
+    {
+      "pid": 424828,
+      "start_ticks": "61345856",
+      "alive": false
+    },
+    {
+      "pid": 424880,
+      "start_ticks": "61346459",
+      "alive": false
+    },
+    {
+      "pid": 424881,
+      "start_ticks": "61346459",
+      "alive": false
+    },
+    {
+      "pid": 424913,
+      "start_ticks": "61346861",
+      "alive": false
+    },
+    {
+      "pid": 424914,
+      "start_ticks": "61346861",
+      "alive": false
+    },
+    {
+      "pid": 424947,
+      "start_ticks": "61347063",
+      "alive": false
+    },
+    {
+      "pid": 425056,
+      "start_ticks": "61348868",
+      "alive": false
+    },
+    {
+      "pid": 425282,
+      "start_ticks": "61350673",
+      "alive": false
+    }
+  ],
+  "old_experiment_preserved": true,
+  "old_experiment_deleted": false,
+  "generated_at": "2026-11-28T15:18:13.647285+08:00"
+}

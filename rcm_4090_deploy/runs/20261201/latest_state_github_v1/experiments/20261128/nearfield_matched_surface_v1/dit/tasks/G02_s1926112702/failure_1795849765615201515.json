@@ -1,0 +1,13 @@
+{
+  "time": "2026-11-28T15:09:25.614801+08:00",
+  "status": "failed_or_incomplete",
+  "method": "dit",
+  "job": "G02_s1926112702",
+  "probe": false,
+  "error": "AttributeError(\"'NoneType' object has no attribute 'preview'\")",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py\", line 605, in run_episode\n    fork = prepare_fork(scene, sensor, folder, method, job)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py\", line 304, in prepare_fork\n    prepared = motor.preview(\n               ^^^^^^^^^^^^^\nAttributeError: 'NoneType' object has no attribute 'preview'\n",
+  "saved_cycles": 0,
+  "expected_cycles": 240,
+  "included_in_original_denominator": true,
+  "elapsed_s": 6.992375685018487
+}

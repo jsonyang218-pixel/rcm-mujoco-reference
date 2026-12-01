@@ -1,0 +1,16 @@
+Warning: wandb not available, logging will be local only
+加载模型: /home/him1/mujoco_bc/rcm_4090_deploy/outputs/homog_label_fix_20261124_v5/homog_label_fix_20261124_v5_phase1_A/step_004000.pth
+模型加载完成 (type=dit_rectified_flow, epoch=3, train_loss=0.103753, val_loss=0.148062)
+{'step': 50, 'loss': 10.776782035827637, 'first': 10.589274406433105, 'elapsed_s': 2.1190878559999646}
+{'step': 100, 'loss': 0.9149982929229736, 'first': 0.795145571231842, 'elapsed_s': 4.066364335000003}
+{'step': 150, 'loss': 0.5554200410842896, 'first': 0.41386377811431885, 'elapsed_s': 6.012725113999977}
+{'step': 200, 'loss': 6.307282447814941, 'first': 6.063889980316162, 'elapsed_s': 7.971957621999991}
+{'step': 250, 'loss': 0.4087147116661072, 'first': 0.3429090082645416, 'elapsed_s': 9.921474051000018}
+{'step': 300, 'loss': 1.1111929416656494, 'first': 0.9584230780601501, 'elapsed_s': 11.869095345999995}
+{'step': 350, 'loss': 0.7894792556762695, 'first': 0.6210775375366211, 'elapsed_s': 13.821723241999962}
+{'step': 400, 'loss': 1.3417918682098389, 'first': 0.8263638615608215, 'elapsed_s': 15.821278514000028}
+{'step': 450, 'loss': 3.7301812171936035, 'first': 3.591810941696167, 'elapsed_s': 17.770241080000005}
+{'step': 500, 'loss': 7.232242584228516, 'first': 6.735418796539307, 'elapsed_s': 19.770775443000048}
+{'step': 550, 'loss': 0.6671813726425171, 'first': 0.41445988416671753, 'elapsed_s': 21.72696870599998}
+{'step': 600, 'loss': 1.9072637557983398, 'first': 1.7783398628234863, 'elapsed_s': 23.67945858300004}
+{"event_id": "1795867162084112875-5359-89d53ee1efb49b70", "time": "2026-11-28T19:59:22.084138+08:00", "experiment": "xz_oscillation_v1", "stage": "bounded_candidate_training_validation", "result": {"updates": 600, "seconds": 24.135418240000035, "validation_before": {"recovery": {"n": 19, "mse": 3.521487236022949, "per_axis_mse": [5.382868766784668, 5.028021335601807, 0.15357209742069244]}, "stalled_recovery": {"n": 4, "mse": 0.3648739755153656, "per_axis_mse": [0.3871578276157379, 0.3984132409095764, 0.3090508282184601]}, "new_hold": {"n": 422, "mse": 0.10867924243211746, "per_axis_mse": [0.08300735056400299, 0.06657230854034424, 0.17645807564258575]}, "retention": {"n": 83, "mse": 0.14971010386943817, "per_axis_mse": [0.19662365317344666, 0.06806093454360962, 0.18444575369358063]}}, "validation_after": {"recovery": {"n": 19, "mse": 22.032808303833008, "per_axis_mse": [24.49188804626465, 41.009033203125, 0.5975111722946167]}, "stalled_recovery": {"n": 4, "mse": 1.2001960277557373, "per_axis_mse": [2.5925869941711426, 0.44274863600730896, 0.5652525424957275]}, "new_hold": {"n": 422, "mse": 0.191883385181427, "per_axis_mse": [0.21768051385879517, 0.2861820161342621, 0.071787528693676]}, "retention": {"n": 83, "mse": 0.19310030341148376, "per_axis_mse": [0.15369093418121338, 0.10366899520158768, 0.32194095849990845]}}, "gate_passed": false, "checkpoint_sha256": "f8ee5e9e42218c9cbfa5d2ecdac0c84a4b2b269a42cf4940759c09f35562a819", "velocity_mask_training_and_inference": true, "truth_inputs": false}, "command": ["runs/20261128/xz_oscillation_v1/train_candidate.py"], "output": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/xz_oscillation_v1"}

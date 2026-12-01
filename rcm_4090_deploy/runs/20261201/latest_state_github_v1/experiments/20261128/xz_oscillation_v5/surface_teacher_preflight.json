@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "initial_outside": false,
+      "preview_outside_samples": 0,
+      "preview_feasible": true,
+      "candidate_count": 76,
+      "margin_um": 8.0,
+      "case": "E40_C-50_stationary"
+    },
+    {
+      "initial_outside": true,
+      "preview_outside_samples": 16,
+      "preview_feasible": false,
+      "candidate_count": 126,
+      "margin_um": 8.0,
+      "case": "E40_C+15_stationary"
+    }
+  ],
+  "scope": "real G10 one-step preflight, privileged teacher only; not a closed-loop success or neural policy evaluation",
+  "diagnostics": "prior revision assertion assumed 0 but reset increments revision; confirmed unchanged across preview"
+}

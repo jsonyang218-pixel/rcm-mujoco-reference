@@ -1,0 +1,30 @@
+--- runs/20261127/paper_baselines_v1/upstream/FlowPolicy-86d10c14972b4eab083abec9026749c340f8e5ed/FlowPolicy/flow_policy_3d/policy/flowpolicy.py
++++ flowpolicy_rgb.py
+@@ -151,9 +151,6 @@
+         # normalize input
+         nobs = self.normalizer.normalize(obs_dict)
+         # this_n_point_cloud = nobs['imagin_robot'][..., :3] # only use coordinate
+-        if not self.use_pc_color:
+-            nobs['point_cloud'] = nobs['point_cloud'][..., :3]
+-        this_n_point_cloud = nobs['point_cloud']
+         value = next(iter(nobs.values()))
+         B, To = value.shape[:2]
+         T = self.horizon
+@@ -249,8 +246,6 @@
+         nactions = self.normalizer['action'].normalize(batch['action'])
+         target = nactions
+ 
+-        if not self.use_pc_color:
+-            nobs['point_cloud'] = nobs['point_cloud'][..., :3]
+         batch_size = nactions.shape[0]
+         horizon = nactions.shape[1]
+         # handle different ways of passing observation
+@@ -271,8 +266,6 @@
+             else:
+                 # reshape back to B, Do
+                 global_cond = nobs_features.reshape(batch_size, -1)
+-            this_n_point_cloud = this_nobs['point_cloud'].reshape(batch_size,-1, *this_nobs['point_cloud'].shape[1:])
+-            this_n_point_cloud = this_n_point_cloud[..., :3]
+         else:
+             # reshape B, T, ... to B*T
+             this_nobs = dict_apply(nobs, lambda x: x.reshape(-1, *x.shape[2:]))

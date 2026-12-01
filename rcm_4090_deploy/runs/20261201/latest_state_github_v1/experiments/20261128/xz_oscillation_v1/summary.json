@@ -1,0 +1,57 @@
+{
+  "time": "2026-11-28T20:02:39.107623+08:00",
+  "status": "complete_negative_candidate_stopped_at_offline_gate",
+  "diagnosis_episodes": {
+    "near": 20,
+    "full_path": 20
+  },
+  "original_checkpoint_sha256": "dae7252fe5ee1af6a35d39974b395b674f9b6607175b8e6d984d5331812cd843",
+  "candidate_checkpoint_sha256": "f8ee5e9e42218c9cbfa5d2ecdac0c84a4b2b269a42cf4940759c09f35562a819",
+  "training_updates": 600,
+  "training_seconds": 24.135418240000035,
+  "candidate_offline_gate_passed": false,
+  "new_closed_loop_episodes": 0,
+  "paired_candidate_rollouts": "not run: preregistered offline gate failed; no arrival or settling improvement claim",
+  "baseline_near": {
+    "last200_20um_success": 20,
+    "stationary_last200": 1,
+    "surface_pass": 1,
+    "initial_outside": [
+      "G02_s1926112702",
+      "G09_s1926112701"
+    ],
+    "max_camera_aligned_sensor_residual_um": 0.11167922055772905
+  },
+  "baseline_full": {
+    "last200_20um_success": 19,
+    "stationary_last200": 4
+  },
+  "inputs_preserved": {
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_quantization_recovery_v3/candidate2/checkpoint.pth": true,
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_quantization_recovery_v3/relative_windows.pt": true,
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/frozen_plan.json": true,
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/evaluate.py": true,
+    "/home/him1/mujoco_bc/rcm_4090_deploy/lerobot_training/eval_policy.py": true,
+    "/home/him1/mujoco_bc/rcm_4090_deploy/rcm/motor_execution.py": true,
+    "/home/him1/mujoco_bc/rcm_4090_deploy/mujoco_model/motor_backend.py": true,
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_quantization_recovery_v3/model.py": true,
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_quantization_recovery_v3/v3.py": true
+  },
+  "source_files": {
+    "finalize.py": "e6dd9ba196d6b29e1aa5b0234075d2d30310f20a425b5d27826a423786e9fd9c",
+    "run_episode.py": "8b7b0281ae3755f728732a9494443f99b0298b045588a6eb9e29016807b06648",
+    "coordinate_audit.py": "18abc678533fe2fcacc188f8bc9a72409e954a9277132409fb673668a2a22a84",
+    "common.py": "7dce4380935166c7b07ed5ce94377bc639a7f484c5cdb04442ed212f24810b7f",
+    "prepare_candidate.py": "98d03fe2e8ae46d79779ec8bc8c2ec6e652a94a79b4f8f4337fdd63122496fb7",
+    "policy_probe.py": "6e772a5235c9bd1f1ac65c38809efdeaa307d5ee70c3447afb13010dffce064c",
+    "analyze.py": "0c3fc4e10c65326dd5730fbc916a6a87424ee16bb1af20d4af8e0f06772bbac1",
+    "candidate_policy.py": "c70e50738e8aa2b5679cd4ddc6e61c17de628b3e34837347c13854f7a0950ebc",
+    "report.py": "2d62d8021171468c02a778fba0790180da73332ff0286408343ac66d682b5537",
+    "batch_pair.py": "e450e8b9020d22ced13040356a690a0c2b30c81438f2fbf7c03121f64a71b37d",
+    "train_candidate.py": "d7261c79a59b30a4bba6b0b880e3914cb6412f345cceb683049e3bdcfba4e4df"
+  },
+  "prior_log_events_readback_verified": 8,
+  "no_deployment": true,
+  "parent_acceptance_pending": false,
+  "decision": "Retain original checkpoint; candidate rejected; no second training run or expanded campaign"
+}

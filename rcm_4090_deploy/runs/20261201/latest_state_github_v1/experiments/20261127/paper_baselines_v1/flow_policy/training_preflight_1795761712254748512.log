@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/train.py", line 77, in <module>
+    run(a.method,a.resume,a.preflight)
+  File "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/train.py", line 19, in run
+    model=make(method);fit_normalizer(model,data);model=model.cuda();model.train();horizon=model.horizon
+          ^^^^^^^^^^^^
+  File "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/policy_adapter.py", line 34, in make
+    policy=flow.FlowPolicy(shape_meta=META,horizon=4,n_action_steps=1,n_obs_steps=2,diffusion_step_embed_dim=128,down_dims=(512,1024,2048),encoder_output_dim=64,pointnet_type='mlp',pointcloud_encoder_cfg=OmegaConf.create(dict(in_channels=3,out_channels=64,use_layernorm=True,final_norm='layernorm',normal_channel=False)),Conditional_ConsistencyFM=dict(eps=.01,num_segments=2,boundary=1,delta=.01,alpha=1e-5,num_inference_step=1))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/flowpolicy_rgb.py", line 62, in __init__
+    obs_dict = dict_apply(obs_shape_meta, lambda x: x['shape'])
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/upstream/FlowPolicy-86d10c14972b4eab083abec9026749c340f8e5ed/FlowPolicy/flow_policy_3d/common/pytorch_util.py", line 13, in dict_apply
+    result[key] = dict_apply(value, func)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/upstream/FlowPolicy-86d10c14972b4eab083abec9026749c340f8e5ed/FlowPolicy/flow_policy_3d/common/pytorch_util.py", line 15, in dict_apply
+    result[key] = func(value)
+                  ^^^^^^^^^^^
+  File "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/flowpolicy_rgb.py", line 62, in <lambda>
+    obs_dict = dict_apply(obs_shape_meta, lambda x: x['shape'])
+                                                    ~^^^^^^^^^
+TypeError: list indices must be integers or slices, not str

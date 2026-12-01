@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/acceptance.py", line 57, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/acceptance.py", line 33, in main
+    obs=json.loads((Path(folder)/'observations.jsonl').read_text().splitlines()[0]);t=obs['target_id'];assert t in targets and t in ('E40','E42');assert obs['target_world_mm']==targets[t]['target_world_mm'];audit.append(dict(source=folder,target_id=t,target_world_mm=obs['target_world_mm']))
+                                                                                      ~~~^^^^^^^^^^^^^
+KeyError: 'target_id'

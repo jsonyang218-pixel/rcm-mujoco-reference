@@ -1,0 +1,957 @@
+{
+  "created_at": "2026-11-28T15:17:55.511327+08:00",
+  "purpose": "Read-only pre-fix evidence. v1 results are invalid for scientific comparison because the deterministic history interface did not match v3.",
+  "v1": "runs/20261128/nearfield_matched_surface_v1",
+  "v1_test_log_sha256": "c7171824a1b0ef6ec9a62c996bdb145f1da86a114d9aafd78242f01d5e84951a",
+  "v1_parity_sha256": "c3050be79955aae65aa36d774f40c41dd5e74f9a1d14d10b7c08853c233f80b5",
+  "v1_frozen_plan_sha256": "23cf536f7def579188a15d5066865cc8fd3bbc529a63ed17681e9daa099566f9",
+  "code": {
+    "evaluate_py_sha256": "4096154857f5294cff8c824e135572c55178eee17207a4b22a93869c579c7875",
+    "prepare_py_sha256": "a45d4c1e834d075ea59f14c4fcbcf02e21be73522f4f893004128c2ee0f1680a"
+  },
+  "process_tree_before_stop": [
+    {
+      "pid": 423008,
+      "ppid": 420913,
+      "pgid": 423008,
+      "sid": 423008,
+      "start_ticks": "61309404",
+      "command": ".venv/bin/python -B -u runs/20261128/nearfield_matched_surface_v1/batch.py run"
+    },
+    {
+      "pid": 424768,
+      "ppid": 423008,
+      "pgid": 424768,
+      "sid": 424768,
+      "start_ticks": "61345555",
+      "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py --method dit --job G09_s1926112702"
+    },
+    {
+      "pid": 424828,
+      "ppid": 423008,
+      "pgid": 424828,
+      "sid": 424828,
+      "start_ticks": "61345856",
+      "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py --method diffusion_policy --job G00_s1926112701"
+    },
+    {
+      "pid": 424880,
+      "ppid": 423008,
+      "pgid": 424880,
+      "sid": 424880,
+      "start_ticks": "61346459",
+      "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py --method diffusion_policy --job G00_s1926112702"
+    },
+    {
+      "pid": 424881,
+      "ppid": 423008,
+      "pgid": 424881,
+      "sid": 424881,
+      "start_ticks": "61346459",
+      "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py --method diffusion_policy --job G01_s1926112701"
+    },
+    {
+      "pid": 424913,
+      "ppid": 423008,
+      "pgid": 424913,
+      "sid": 424913,
+      "start_ticks": "61346861",
+      "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py --method diffusion_policy --job G01_s1926112702"
+    },
+    {
+      "pid": 424914,
+      "ppid": 423008,
+      "pgid": 424914,
+      "sid": 424914,
+      "start_ticks": "61346861",
+      "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py --method diffusion_policy --job G02_s1926112701"
+    },
+    {
+      "pid": 424947,
+      "ppid": 423008,
+      "pgid": 424947,
+      "sid": 424947,
+      "start_ticks": "61347063",
+      "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py --method diffusion_policy --job G03_s1926112701"
+    },
+    {
+      "pid": 425056,
+      "ppid": 423008,
+      "pgid": 425056,
+      "sid": 425056,
+      "start_ticks": "61348868",
+      "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py --method diffusion_policy --job G03_s1926112702"
+    },
+    {
+      "pid": 425282,
+      "ppid": 423008,
+      "pgid": 425282,
+      "sid": 425282,
+      "start_ticks": "61350673",
+      "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py --method diffusion_policy --job G04_s1926112701"
+    }
+  ],
+  "exact_forks": [
+    {
+      "job_id": "G00_s1926112701",
+      "mode": "exact_replay_recorded_raw_robot_targets",
+      "cutoff_cycle": 661,
+      "last_prefix_cycle": 660,
+      "last_prefix_accepted_deg_deg_mm": [
+        0.0008931049960665405,
+        -0.0018078471766784787,
+        0.013132899068295956
+      ],
+      "correct_current_pre_previous_accepted_deg_deg_mm": [
+        0.0008931049960665405,
+        -0.0018078471766784787,
+        0.013132899068295956
+      ],
+      "v1_injected_previous_accepted_deg_deg_mm": [
+        0.003092339262366295,
+        -0.0190367940813303,
+        0.004376611206680536
+      ],
+      "wrong_source_cycle": 659,
+      "wrong_source_pre_previous_accepted_deg_deg_mm": [
+        0.003092339262366295,
+        -0.0190367940813303,
+        0.004376611206680536
+      ],
+      "checks": {
+        "correct_equals_last_prefix_accepted": true,
+        "v1_equals_wrong_cutoff_minus_2_record": true,
+        "current_pre_encoder_equals_motor_actual_before": true,
+        "current_pre_state_equals_motor_actual_before_task": false,
+        "cutoff_post_encoder_equals_motor_actual_after": true
+      },
+      "source_trajectory": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_v3_generalization_v1/tasks/G00_s1926112701/cycles.jsonl",
+      "source_trajectory_sha256": "2576e92056613dba01cdeb025f177af72a3f863ce40a2edf4dbfb017858b2afc",
+      "source_sensor_symlink": "tasks/G00_s1926112701/sensors/0660.npz"
+    },
+    {
+      "job_id": "G00_s1926112702",
+      "mode": "exact_replay_recorded_raw_robot_targets",
+      "cutoff_cycle": 811,
+      "last_prefix_cycle": 810,
+      "last_prefix_accepted_deg_deg_mm": [
+        0.0011159263085573912,
+        0.00022572703892365098,
+        0.023698577657341957
+      ],
+      "correct_current_pre_previous_accepted_deg_deg_mm": [
+        0.0011159263085573912,
+        0.00022572703892365098,
+        0.023698577657341957
+      ],
+      "v1_injected_previous_accepted_deg_deg_mm": [
+        0.0002825576812028885,
+        0.0013551816809922457,
+        0.02037668041884899
+      ],
+      "wrong_source_cycle": 809,
+      "wrong_source_pre_previous_accepted_deg_deg_mm": [
+        0.0002825576812028885,
+        0.0013551816809922457,
+        0.02037668041884899
+      ],
+      "checks": {
+        "correct_equals_last_prefix_accepted": true,
+        "v1_equals_wrong_cutoff_minus_2_record": true,
+        "current_pre_encoder_equals_motor_actual_before": true,
+        "current_pre_state_equals_motor_actual_before_task": false,
+        "cutoff_post_encoder_equals_motor_actual_after": true
+      },
+      "source_trajectory": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_v3_generalization_v1/tasks/G00_s1926112702/cycles.jsonl",
+      "source_trajectory_sha256": "6f54ad26750d3a59c02a707fb26d7bee18f443140c02672e4deb8d56e76f6df1",
+      "source_sensor_symlink": "tasks/G00_s1926112702/sensors/0810.npz"
+    },
+    {
+      "job_id": "G01_s1926112701",
+      "mode": "exact_replay_recorded_raw_robot_targets",
+      "cutoff_cycle": 694,
+      "last_prefix_cycle": 693,
+      "last_prefix_accepted_deg_deg_mm": [
+        -0.0014197938144207,
+        0.0017480691894888878,
+        0.030186619609594345
+      ],
+      "correct_current_pre_previous_accepted_deg_deg_mm": [
+        -0.0014197938144207,
+        0.0017480691894888878,
+        0.030186619609594345
+      ],
+      "v1_injected_previous_accepted_deg_deg_mm": [
+        0.0011073724599555135,
+        0.0002920815604738891,
+        0.02723408304154873
+      ],
+      "wrong_source_cycle": 692,
+      "wrong_source_pre_previous_accepted_deg_deg_mm": [
+        0.0011073724599555135,
+        0.0002920815604738891,
+        0.02723408304154873
+      ],
+      "checks": {
+        "correct_equals_last_prefix_accepted": true,
+        "v1_equals_wrong_cutoff_minus_2_record": true,
+        "current_pre_encoder_equals_motor_actual_before": true,
+        "current_pre_state_equals_motor_actual_before_task": false,
+        "cutoff_post_encoder_equals_motor_actual_after": true
+      },
+      "source_trajectory": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_v3_generalization_v1/tasks/G01_s1926112701/cycles.jsonl",
+      "source_trajectory_sha256": "ae4d31b45b8959756cedcf4ede27c95f5c6c1317cb2d4ef7a4a4a4d3ae079fe2",
+      "source_sensor_symlink": "tasks/G01_s1926112701/sensors/0693.npz"
+    },
+    {
+      "job_id": "G01_s1926112702",
+      "mode": "exact_replay_recorded_raw_robot_targets",
+      "cutoff_cycle": 1270,
+      "last_prefix_cycle": 1269,
+      "last_prefix_accepted_deg_deg_mm": [
+        0.0012906247284263372,
+        -0.00043882441241294146,
+        0.015390709973871708
+      ],
+      "correct_current_pre_previous_accepted_deg_deg_mm": [
+        0.0012906247284263372,
+        -0.00043882441241294146,
+        0.015390709973871708
+      ],
+      "v1_injected_previous_accepted_deg_deg_mm": [
+        -0.0031559308990836143,
+        0.0028961729258298874,
+        0.013020802289247513
+      ],
+      "wrong_source_cycle": 1268,
+      "wrong_source_pre_previous_accepted_deg_deg_mm": [
+        -0.0031559308990836143,
+        0.0028961729258298874,
+        0.013020802289247513
+      ],
+      "checks": {
+        "correct_equals_last_prefix_accepted": true,
+        "v1_equals_wrong_cutoff_minus_2_record": true,
+        "current_pre_encoder_equals_motor_actual_before": true,
+        "current_pre_state_equals_motor_actual_before_task": false,
+        "cutoff_post_encoder_equals_motor_actual_after": true
+      },
+      "source_trajectory": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_v3_generalization_v1/tasks/G01_s1926112702/cycles.jsonl",
+      "source_trajectory_sha256": "79d08d45fca0d75036a08effdc7ff751a52d9cdd2ab3383ec337bdb0596d1584",
+      "source_sensor_symlink": "tasks/G01_s1926112702/sensors/1269.npz"
+    },
+    {
+      "job_id": "G02_s1926112701",
+      "mode": "exact_replay_recorded_raw_robot_targets",
+      "cutoff_cycle": 658,
+      "last_prefix_cycle": 657,
+      "last_prefix_accepted_deg_deg_mm": [
+        0.036812711507081985,
+        0.09600067138671875,
+        0.0038140611723065376
+      ],
+      "correct_current_pre_previous_accepted_deg_deg_mm": [
+        0.036812711507081985,
+        0.09600067138671875,
+        0.0038140611723065376
+      ],
+      "v1_injected_previous_accepted_deg_deg_mm": [
+        -0.0004487504775170237,
+        0.014864076860249043,
+        0.006942958105355501
+      ],
+      "wrong_source_cycle": 656,
+      "wrong_source_pre_previous_accepted_deg_deg_mm": [
+        -0.0004487504775170237,
+        0.014864076860249043,
+        0.006942958105355501
+      ],
+      "checks": {
+        "correct_equals_last_prefix_accepted": true,
+        "v1_equals_wrong_cutoff_minus_2_record": true,
+        "current_pre_encoder_equals_motor_actual_before": true,
+        "current_pre_state_equals_motor_actual_before_task": false,
+        "cutoff_post_encoder_equals_motor_actual_after": true
+      },
+      "source_trajectory": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_v3_generalization_v1/tasks/G02_s1926112701/cycles.jsonl",
+      "source_trajectory_sha256": "7168d729bf05d489b1f2350766cc63f8387b3cfbb6009ff4fca176ed02fab896",
+      "source_sensor_symlink": "tasks/G02_s1926112701/sensors/0657.npz"
+    },
+    {
+      "job_id": "G02_s1926112702",
+      "mode": "constructed_existing_four_state_prefix",
+      "prefix_action_count": 2,
+      "first_prefix_action_deg_deg_mm": [
+        0.0,
+        0.0,
+        -0.003
+      ],
+      "last_prefix_action_deg_deg_mm": [
+        0.0,
+        0.0,
+        -0.003
+      ],
+      "v1_code_selected_action_deg_deg_mm": [
+        0.0,
+        0.0,
+        -0.003
+      ],
+      "correct_current_pre_previous_accepted_deg_deg_mm": [
+        0.0,
+        0.0,
+        -0.003
+      ],
+      "checks": {
+        "v1_selected_last_accepted": true,
+        "numerical_difference_hidden_by_identical_actions": true
+      }
+    },
+    {
+      "job_id": "G03_s1926112701",
+      "mode": "exact_replay_recorded_raw_robot_targets",
+      "cutoff_cycle": 670,
+      "last_prefix_cycle": 669,
+      "last_prefix_accepted_deg_deg_mm": [
+        -0.002166035817936063,
+        0.0022002453915774822,
+        0.0317283533513546
+      ],
+      "correct_current_pre_previous_accepted_deg_deg_mm": [
+        -0.002166035817936063,
+        0.0022002453915774822,
+        0.0317283533513546
+      ],
+      "v1_injected_previous_accepted_deg_deg_mm": [
+        -0.0020036858040839434,
+        0.004072099924087524,
+        0.02948562242090702
+      ],
+      "wrong_source_cycle": 668,
+      "wrong_source_pre_previous_accepted_deg_deg_mm": [
+        -0.0020036858040839434,
+        0.004072099924087524,
+        0.02948562242090702
+      ],
+      "checks": {
+        "correct_equals_last_prefix_accepted": true,
+        "v1_equals_wrong_cutoff_minus_2_record": true,
+        "current_pre_encoder_equals_motor_actual_before": true,
+        "current_pre_state_equals_motor_actual_before_task": false,
+        "cutoff_post_encoder_equals_motor_actual_after": true
+      },
+      "source_trajectory": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_v3_generalization_v1/tasks/G03_s1926112701/cycles.jsonl",
+      "source_trajectory_sha256": "a50214e4237301f2f385325105294a5e63ea8803fbb6b844ec2fe7a19b499eca",
+      "source_sensor_symlink": "tasks/G03_s1926112701/sensors/0669.npz"
+    },
+    {
+      "job_id": "G03_s1926112702",
+      "mode": "exact_replay_recorded_raw_robot_targets",
+      "cutoff_cycle": 675,
+      "last_prefix_cycle": 674,
+      "last_prefix_accepted_deg_deg_mm": [
+        0.0010599744273349643,
+        -0.00041122702532447875,
+        0.019475489854812622
+      ],
+      "correct_current_pre_previous_accepted_deg_deg_mm": [
+        0.0010599744273349643,
+        -0.00041122702532447875,
+        0.019475489854812622
+      ],
+      "v1_injected_previous_accepted_deg_deg_mm": [
+        0.0019922105129808187,
+        -0.0007429065299220383,
+        0.019887102767825127
+      ],
+      "wrong_source_cycle": 673,
+      "wrong_source_pre_previous_accepted_deg_deg_mm": [
+        0.0019922105129808187,
+        -0.0007429065299220383,
+        0.019887102767825127
+      ],
+      "checks": {
+        "correct_equals_last_prefix_accepted": true,
+        "v1_equals_wrong_cutoff_minus_2_record": true,
+        "current_pre_encoder_equals_motor_actual_before": true,
+        "current_pre_state_equals_motor_actual_before_task": false,
+        "cutoff_post_encoder_equals_motor_actual_after": true
+      },
+      "source_trajectory": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_v3_generalization_v1/tasks/G03_s1926112702/cycles.jsonl",
+      "source_trajectory_sha256": "f3d323d8d894af427c96051bdfaa7d04c1a92b16a13b777abc08c74751be6b75",
+      "source_sensor_symlink": "tasks/G03_s1926112702/sensors/0674.npz"
+    },
+    {
+      "job_id": "G04_s1926112701",
+      "mode": "exact_replay_recorded_raw_robot_targets",
+      "cutoff_cycle": 658,
+      "last_prefix_cycle": 657,
+      "last_prefix_accepted_deg_deg_mm": [
+        -0.001073155552148819,
+        0.0029381359927356243,
+        0.03229110315442085
+      ],
+      "correct_current_pre_previous_accepted_deg_deg_mm": [
+        -0.001073155552148819,
+        0.0029381359927356243,
+        0.03229110315442085
+      ],
+      "v1_injected_previous_accepted_deg_deg_mm": [
+        -0.01358777191489935,
+        0.006849500350654125,
+        0.030308695510029793
+      ],
+      "wrong_source_cycle": 656,
+      "wrong_source_pre_previous_accepted_deg_deg_mm": [
+        -0.01358777191489935,
+        0.006849500350654125,
+        0.030308695510029793
+      ],
+      "checks": {
+        "correct_equals_last_prefix_accepted": true,
+        "v1_equals_wrong_cutoff_minus_2_record": true,
+        "current_pre_encoder_equals_motor_actual_before": true,
+        "current_pre_state_equals_motor_actual_before_task": false,
+        "cutoff_post_encoder_equals_motor_actual_after": true
+      },
+      "source_trajectory": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_v3_generalization_v1/tasks/G04_s1926112701/cycles.jsonl",
+      "source_trajectory_sha256": "7718dd0a7342e5356d2c5b575619d04c7c6eb04eb3509d1c679d439a495bdb20",
+      "source_sensor_symlink": "tasks/G04_s1926112701/sensors/0657.npz"
+    },
+    {
+      "job_id": "G04_s1926112702",
+      "mode": "exact_replay_recorded_raw_robot_targets",
+      "cutoff_cycle": 663,
+      "last_prefix_cycle": 662,
+      "last_prefix_accepted_deg_deg_mm": [
+        -0.06048494204878807,
+        0.01910427398979664,
+        0.005899603478610516
+      ],
+      "correct_current_pre_previous_accepted_deg_deg_mm": [
+        -0.06048494204878807,
+        0.01910427398979664,
+        0.005899603478610516
+      ],
+      "v1_injected_previous_accepted_deg_deg_mm": [
+        -0.05080558359622955,
+        0.014096174389123917,
+        0.01058912929147482
+      ],
+      "wrong_source_cycle": 661,
+      "wrong_source_pre_previous_accepted_deg_deg_mm": [
+        -0.05080558359622955,
+        0.014096174389123917,
+        0.01058912929147482
+      ],
+      "checks": {
+        "correct_equals_last_prefix_accepted": true,
+        "v1_equals_wrong_cutoff_minus_2_record": true,
+        "current_pre_encoder_equals_motor_actual_before": true,
+        "current_pre_state_equals_motor_actual_before_task": false,
+        "cutoff_post_encoder_equals_motor_actual_after": true
+      },
+      "source_trajectory": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_v3_generalization_v1/tasks/G04_s1926112702/cycles.jsonl",
+      "source_trajectory_sha256": "1e31d8739636c9b721ac5d0409db4c23d5215947806e86d239f2656e3a865733",
+      "source_sensor_symlink": "tasks/G04_s1926112702/sensors/0662.npz"
+    },
+    {
+      "job_id": "G05_s1926112701",
+      "mode": "exact_replay_recorded_raw_robot_targets",
+      "cutoff_cycle": 657,
+      "last_prefix_cycle": 656,
+      "last_prefix_accepted_deg_deg_mm": [
+        -0.00023223305470310152,
+        0.0025145006366074085,
+        0.03274526447057724
+      ],
+      "correct_current_pre_previous_accepted_deg_deg_mm": [
+        -0.00023223305470310152,
+        0.0025145006366074085,
+        0.03274526447057724
+      ],
+      "v1_injected_previous_accepted_deg_deg_mm": [
+        -0.01175128947943449,
+        0.007966713048517704,
+        0.03508780524134636
+      ],
+      "wrong_source_cycle": 655,
+      "wrong_source_pre_previous_accepted_deg_deg_mm": [
+        -0.01175128947943449,
+        0.007966713048517704,
+        0.03508780524134636
+      ],
+      "checks": {
+        "correct_equals_last_prefix_accepted": true,
+        "v1_equals_wrong_cutoff_minus_2_record": true,
+        "current_pre_encoder_equals_motor_actual_before": true,
+        "current_pre_state_equals_motor_actual_before_task": false,
+        "cutoff_post_encoder_equals_motor_actual_after": true
+      },
+      "source_trajectory": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_v3_generalization_v1/tasks/G05_s1926112701/cycles.jsonl",
+      "source_trajectory_sha256": "e4b94db5104da8aa0efeb0d0c3033ff560f95a1da72e5e37b40adb00ad0e3080",
+      "source_sensor_symlink": "tasks/G05_s1926112701/sensors/0656.npz"
+    },
+    {
+      "job_id": "G05_s1926112702",
+      "mode": "exact_replay_recorded_raw_robot_targets",
+      "cutoff_cycle": 661,
+      "last_prefix_cycle": 660,
+      "last_prefix_accepted_deg_deg_mm": [
+        -0.00015657463518436998,
+        0.0025199560914188623,
+        0.03121357411146164
+      ],
+      "correct_current_pre_previous_accepted_deg_deg_mm": [
+        -0.00015657463518436998,
+        0.0025199560914188623,
+        0.03121357411146164
+      ],
+      "v1_injected_previous_accepted_deg_deg_mm": [
+        -0.0008910791948437691,
+        0.0028646632563322783,
+        0.03364023193717003
+      ],
+      "wrong_source_cycle": 659,
+      "wrong_source_pre_previous_accepted_deg_deg_mm": [
+        -0.0008910791948437691,
+        0.0028646632563322783,
+        0.03364023193717003
+      ],
+      "checks": {
+        "correct_equals_last_prefix_accepted": true,
+        "v1_equals_wrong_cutoff_minus_2_record": true,
+        "current_pre_encoder_equals_motor_actual_before": true,
+        "current_pre_state_equals_motor_actual_before_task": false,
+        "cutoff_post_encoder_equals_motor_actual_after": true
+      },
+      "source_trajectory": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_v3_generalization_v1/tasks/G05_s1926112702/cycles.jsonl",
+      "source_trajectory_sha256": "7b9a1eeac4ab220a1477139107de7951f33eb7687d99137c9b4a2126a821f40c",
+      "source_sensor_symlink": "tasks/G05_s1926112702/sensors/0660.npz"
+    },
+    {
+      "job_id": "G06_s1926112701",
+      "mode": "exact_replay_recorded_raw_robot_targets",
+      "cutoff_cycle": 666,
+      "last_prefix_cycle": 665,
+      "last_prefix_accepted_deg_deg_mm": [
+        -0.0026120529510080814,
+        -0.0016280179843306541,
+        0.031047772616147995
+      ],
+      "correct_current_pre_previous_accepted_deg_deg_mm": [
+        -0.0026120529510080814,
+        -0.0016280179843306541,
+        0.031047772616147995
+      ],
+      "v1_injected_previous_accepted_deg_deg_mm": [
+        0.0006234169122762978,
+        -0.0006966815562918782,
+        0.0337493009865284
+      ],
+      "wrong_source_cycle": 664,
+      "wrong_source_pre_previous_accepted_deg_deg_mm": [
+        0.0006234169122762978,
+        -0.0006966815562918782,
+        0.0337493009865284
+      ],
+      "checks": {
+        "correct_equals_last_prefix_accepted": true,
+        "v1_equals_wrong_cutoff_minus_2_record": true,
+        "current_pre_encoder_equals_motor_actual_before": true,
+        "current_pre_state_equals_motor_actual_before_task": false,
+        "cutoff_post_encoder_equals_motor_actual_after": true
+      },
+      "source_trajectory": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_v3_generalization_v1/tasks/G06_s1926112701/cycles.jsonl",
+      "source_trajectory_sha256": "2336b28c3e7b1a7622510e89911ed8f96629ebf9bc899874d9489e4b2c3a1b34",
+      "source_sensor_symlink": "tasks/G06_s1926112701/sensors/0665.npz"
+    },
+    {
+      "job_id": "G06_s1926112702",
+      "mode": "exact_replay_recorded_raw_robot_targets",
+      "cutoff_cycle": 669,
+      "last_prefix_cycle": 668,
+      "last_prefix_accepted_deg_deg_mm": [
+        0.002434410620480776,
+        -0.002596633741632104,
+        0.015521195717155933
+      ],
+      "correct_current_pre_previous_accepted_deg_deg_mm": [
+        0.002434410620480776,
+        -0.002596633741632104,
+        0.015521195717155933
+      ],
+      "v1_injected_previous_accepted_deg_deg_mm": [
+        -0.026451334357261658,
+        -0.0061449455097317696,
+        0.0172520000487566
+      ],
+      "wrong_source_cycle": 667,
+      "wrong_source_pre_previous_accepted_deg_deg_mm": [
+        -0.026451334357261658,
+        -0.0061449455097317696,
+        0.0172520000487566
+      ],
+      "checks": {
+        "correct_equals_last_prefix_accepted": true,
+        "v1_equals_wrong_cutoff_minus_2_record": true,
+        "current_pre_encoder_equals_motor_actual_before": true,
+        "current_pre_state_equals_motor_actual_before_task": false,
+        "cutoff_post_encoder_equals_motor_actual_after": true
+      },
+      "source_trajectory": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_v3_generalization_v1/tasks/G06_s1926112702/cycles.jsonl",
+      "source_trajectory_sha256": "97c50da442d583aa8ee359d8c98384b611165023b49a5586191c3132e50ae2c8",
+      "source_sensor_symlink": "tasks/G06_s1926112702/sensors/0668.npz"
+    },
+    {
+      "job_id": "G07_s1926112701",
+      "mode": "exact_replay_recorded_raw_robot_targets",
+      "cutoff_cycle": 685,
+      "last_prefix_cycle": 684,
+      "last_prefix_accepted_deg_deg_mm": [
+        0.0017182379961013794,
+        -0.0016698992112651467,
+        0.007128017954528332
+      ],
+      "correct_current_pre_previous_accepted_deg_deg_mm": [
+        0.0017182379961013794,
+        -0.0016698992112651467,
+        0.007128017954528332
+      ],
+      "v1_injected_previous_accepted_deg_deg_mm": [
+        0.001019787508994341,
+        -0.0015173478750512004,
+        0.007702425122261047
+      ],
+      "wrong_source_cycle": 683,
+      "wrong_source_pre_previous_accepted_deg_deg_mm": [
+        0.001019787508994341,
+        -0.0015173478750512004,
+        0.007702425122261047
+      ],
+      "checks": {
+        "correct_equals_last_prefix_accepted": true,
+        "v1_equals_wrong_cutoff_minus_2_record": true,
+        "current_pre_encoder_equals_motor_actual_before": true,
+        "current_pre_state_equals_motor_actual_before_task": false,
+        "cutoff_post_encoder_equals_motor_actual_after": true
+      },
+      "source_trajectory": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_v3_generalization_v1/tasks/G07_s1926112701/cycles.jsonl",
+      "source_trajectory_sha256": "7fda922ba09cfcc4d5469ab9a33370e52008f2e4679e8c9bb218d154b870d264",
+      "source_sensor_symlink": "tasks/G07_s1926112701/sensors/0684.npz"
+    },
+    {
+      "job_id": "G07_s1926112702",
+      "mode": "exact_replay_recorded_raw_robot_targets",
+      "cutoff_cycle": 678,
+      "last_prefix_cycle": 677,
+      "last_prefix_accepted_deg_deg_mm": [
+        4.126951898797415e-05,
+        0.0012637884356081486,
+        0.021014632657170296
+      ],
+      "correct_current_pre_previous_accepted_deg_deg_mm": [
+        4.126951898797415e-05,
+        0.0012637884356081486,
+        0.021014632657170296
+      ],
+      "v1_injected_previous_accepted_deg_deg_mm": [
+        -0.0016636902000755072,
+        -0.0012691962765529752,
+        0.01602288894355297
+      ],
+      "wrong_source_cycle": 676,
+      "wrong_source_pre_previous_accepted_deg_deg_mm": [
+        -0.0016636902000755072,
+        -0.0012691962765529752,
+        0.01602288894355297
+      ],
+      "checks": {
+        "correct_equals_last_prefix_accepted": true,
+        "v1_equals_wrong_cutoff_minus_2_record": true,
+        "current_pre_encoder_equals_motor_actual_before": true,
+        "current_pre_state_equals_motor_actual_before_task": false,
+        "cutoff_post_encoder_equals_motor_actual_after": true
+      },
+      "source_trajectory": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_v3_generalization_v1/tasks/G07_s1926112702/cycles.jsonl",
+      "source_trajectory_sha256": "0f6657499b91e23bafa323323c5b526e19e0d460e2e95dcd465d3224a624016d",
+      "source_sensor_symlink": "tasks/G07_s1926112702/sensors/0677.npz"
+    },
+    {
+      "job_id": "G08_s1926112701",
+      "mode": "exact_replay_recorded_raw_robot_targets",
+      "cutoff_cycle": 676,
+      "last_prefix_cycle": 675,
+      "last_prefix_accepted_deg_deg_mm": [
+        0.0018501303857192397,
+        -0.0009207743569277227,
+        0.015348347835242748
+      ],
+      "correct_current_pre_previous_accepted_deg_deg_mm": [
+        0.0018501303857192397,
+        -0.0009207743569277227,
+        0.015348347835242748
+      ],
+      "v1_injected_previous_accepted_deg_deg_mm": [
+        0.0013070176355540752,
+        -0.0017799283377826214,
+        0.014842147938907146
+      ],
+      "wrong_source_cycle": 674,
+      "wrong_source_pre_previous_accepted_deg_deg_mm": [
+        0.0013070176355540752,
+        -0.0017799283377826214,
+        0.014842147938907146
+      ],
+      "checks": {
+        "correct_equals_last_prefix_accepted": true,
+        "v1_equals_wrong_cutoff_minus_2_record": true,
+        "current_pre_encoder_equals_motor_actual_before": true,
+        "current_pre_state_equals_motor_actual_before_task": false,
+        "cutoff_post_encoder_equals_motor_actual_after": true
+      },
+      "source_trajectory": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_v3_generalization_v1/tasks/G08_s1926112701/cycles.jsonl",
+      "source_trajectory_sha256": "bf1bcf24d6c3aa4ebaa6887f597467ead50b106baf48cef2d32297d91f0e7de4",
+      "source_sensor_symlink": "tasks/G08_s1926112701/sensors/0675.npz"
+    },
+    {
+      "job_id": "G08_s1926112702",
+      "mode": "exact_replay_recorded_raw_robot_targets",
+      "cutoff_cycle": 675,
+      "last_prefix_cycle": 674,
+      "last_prefix_accepted_deg_deg_mm": [
+        0.0014879523077979684,
+        -0.00027256060275249183,
+        0.017787469550967216
+      ],
+      "correct_current_pre_previous_accepted_deg_deg_mm": [
+        0.0014879523077979684,
+        -0.00027256060275249183,
+        0.017787469550967216
+      ],
+      "v1_injected_previous_accepted_deg_deg_mm": [
+        0.0017647388158366084,
+        0.0017137170070782304,
+        0.019076857715845108
+      ],
+      "wrong_source_cycle": 673,
+      "wrong_source_pre_previous_accepted_deg_deg_mm": [
+        0.0017647388158366084,
+        0.0017137170070782304,
+        0.019076857715845108
+      ],
+      "checks": {
+        "correct_equals_last_prefix_accepted": true,
+        "v1_equals_wrong_cutoff_minus_2_record": true,
+        "current_pre_encoder_equals_motor_actual_before": true,
+        "current_pre_state_equals_motor_actual_before_task": false,
+        "cutoff_post_encoder_equals_motor_actual_after": true
+      },
+      "source_trajectory": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_v3_generalization_v1/tasks/G08_s1926112702/cycles.jsonl",
+      "source_trajectory_sha256": "c5ed822f075f8a9a5a4065e3d1cea30d771543817037a1900365fee63eb8db8b",
+      "source_sensor_symlink": "tasks/G08_s1926112702/sensors/0674.npz"
+    },
+    {
+      "job_id": "G09_s1926112701",
+      "mode": "exact_replay_recorded_raw_robot_targets",
+      "cutoff_cycle": 922,
+      "last_prefix_cycle": 921,
+      "last_prefix_accepted_deg_deg_mm": [
+        -0.19398699700832367,
+        -0.015960482880473137,
+        -0.003470677649602294
+      ],
+      "correct_current_pre_previous_accepted_deg_deg_mm": [
+        -0.19398699700832367,
+        -0.015960482880473137,
+        -0.003470677649602294
+      ],
+      "v1_injected_previous_accepted_deg_deg_mm": [
+        -0.011990654282271862,
+        -0.005427800118923187,
+        0.0017632171511650085
+      ],
+      "wrong_source_cycle": 920,
+      "wrong_source_pre_previous_accepted_deg_deg_mm": [
+        -0.011990654282271862,
+        -0.005427800118923187,
+        0.0017632171511650085
+      ],
+      "checks": {
+        "correct_equals_last_prefix_accepted": true,
+        "v1_equals_wrong_cutoff_minus_2_record": true,
+        "current_pre_encoder_equals_motor_actual_before": true,
+        "current_pre_state_equals_motor_actual_before_task": false,
+        "cutoff_post_encoder_equals_motor_actual_after": true
+      },
+      "source_trajectory": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_v3_generalization_v1/tasks/G09_s1926112701/cycles.jsonl",
+      "source_trajectory_sha256": "224731159880486ce4b969fc866a72a248020d6d2fcb7cae3fdf70a5ee291209",
+      "source_sensor_symlink": "tasks/G09_s1926112701/sensors/0921.npz"
+    },
+    {
+      "job_id": "G09_s1926112702",
+      "mode": "exact_replay_recorded_raw_robot_targets",
+      "cutoff_cycle": 668,
+      "last_prefix_cycle": 667,
+      "last_prefix_accepted_deg_deg_mm": [
+        0.0013706397730857134,
+        -0.003141161287203431,
+        0.014895682223141193
+      ],
+      "correct_current_pre_previous_accepted_deg_deg_mm": [
+        0.0013706397730857134,
+        -0.003141161287203431,
+        0.014895682223141193
+      ],
+      "v1_injected_previous_accepted_deg_deg_mm": [
+        0.004719968885183334,
+        -0.018769241869449615,
+        0.0032489746809005737
+      ],
+      "wrong_source_cycle": 666,
+      "wrong_source_pre_previous_accepted_deg_deg_mm": [
+        0.004719968885183334,
+        -0.018769241869449615,
+        0.0032489746809005737
+      ],
+      "checks": {
+        "correct_equals_last_prefix_accepted": true,
+        "v1_equals_wrong_cutoff_minus_2_record": true,
+        "current_pre_encoder_equals_motor_actual_before": true,
+        "current_pre_state_equals_motor_actual_before_task": false,
+        "cutoff_post_encoder_equals_motor_actual_after": true
+      },
+      "source_trajectory": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_v3_generalization_v1/tasks/G09_s1926112702/cycles.jsonl",
+      "source_trajectory_sha256": "fdc6b7d236af69ea41a0d4d9799654268b359ada41d388eaa42b2bf9e65800d0",
+      "source_sensor_symlink": "tasks/G09_s1926112702/sensors/0667.npz"
+    }
+  ],
+  "shared_three_method_inputs": {
+    "fields": {
+      "target_id": true,
+      "seed": true,
+      "state_deg_deg_mm": true,
+      "actual_velocity_deg_deg_mm_s": true,
+      "previous_accepted_deg_deg_mm": true,
+      "previous_rgb_sha256": true,
+      "previous_OCT_sha256": true,
+      "current_rgb_sha256": true,
+      "current_OCT_sha256": true
+    },
+    "all_shared": true,
+    "input_signature_sha256": {
+      "dit": "bee354d9df19478b3569aba752deda0b045881aadfa73cdb5026f1d2d99377ee",
+      "diffusion_policy": "bee354d9df19478b3569aba752deda0b045881aadfa73cdb5026f1d2d99377ee",
+      "flow_policy": "bee354d9df19478b3569aba752deda0b045881aadfa73cdb5026f1d2d99377ee"
+    },
+    "interpretation": "Internal method parity passed because all three methods consumed the same incorrect previous-action and pre-encoder records; this does not establish agreement with the real v3 history."
+  },
+  "g00_first_tick": {
+    "cutoff_cycle": 661,
+    "v3_cycle_660_accepted_deg_deg_mm": [
+      0.0008931049960665405,
+      -0.0018078471766784787,
+      0.013132899068295956
+    ],
+    "expected_current_pre_previous_accepted_deg_deg_mm": [
+      0.0008931049960665405,
+      -0.0018078471766784787,
+      0.013132899068295956
+    ],
+    "v1_injected_previous_accepted_deg_deg_mm": [
+      0.003092339262366295,
+      -0.0190367940813303,
+      0.004376611206680536
+    ],
+    "previous_action_abs_error_deg_deg_mm": [
+      0.0021992342662997544,
+      0.01722894690465182,
+      0.00875628786161542
+    ],
+    "previous_action_hash": {
+      "expected": "a09c2cf1343dc341917efeb1bf7ca5c66929213302810077f09175dd6661c840",
+      "v1_injected": "dbad414683b8b205c6c28c42ed0c7216e359a82de674d256a1f7ded8c978ee35"
+    },
+    "encoder": {
+      "expected_v3_cycle_661_pre": [
+        1108,
+        604087,
+        2134527,
+        0
+      ],
+      "v1_recorded_pre": [
+        1102,
+        602839,
+        2134592,
+        0
+      ],
+      "motor_actual_before": [
+        1108,
+        604087,
+        2134527,
+        0
+      ],
+      "motor_actual_after": [
+        1102,
+        602839,
+        2134592,
+        0
+      ],
+      "v1_pre_equals_motor_after": true,
+      "v1_pre_equals_motor_before": false,
+      "expected_pre_equals_motor_before": true
+    },
+    "sensor": {
+      "current_rgb_exact": true,
+      "current_OCT_exact": true,
+      "previous_rgb_sha256": "86f1deb6dd5fe1e3636910dd00061e0eaf72044a36943b56b499fb4f03e73c7f",
+      "previous_OCT_sha256": "3ae6f6fe82268e1edf67e30098bb64fe0b448011992bdbf9c1aa6b31d1335107"
+    },
+    "state_and_velocity_exact": {
+      "state": true,
+      "velocity": true
+    },
+    "dit_action": {
+      "current_v1_raw_deg_deg_mm": [
+        -0.01746288314461708,
+        -0.020759232342243195,
+        0.001341533730737865
+      ],
+      "recorded_v3_cycle_661_raw_deg_deg_mm": [
+        0.00042626855429261923,
+        0.0005170105141587555,
+        0.009719469584524632
+      ],
+      "signed_difference_deg_deg_mm": [
+        -0.0178891516989097,
+        -0.02127624285640195,
+        -0.008377935853786767
+      ],
+      "max_abs_difference_deg_deg_mm": 0.02127624285640195,
+      "status": "not compared as a pass; v1 history was invalid"
+    },
+    "state_and_velocity_observation_exact": true,
+    "current_OCT_norm_mm": 0.04508175754069678,
+    "initialization_error": {
+      "state_deg_deg_mm": 0.0,
+      "velocity_deg_deg_mm_s": 0.0,
+      "encoder_counts": 0,
+      "needle_xyz_mm": 0.0
+    },
+    "prefix_replay": {
+      "cycles": 660,
+      "max_abs_state_deg_deg_mm": 0.0,
+      "max_abs_velocity_deg_deg_mm_s": 0.0,
+      "max_abs_encoder_counts": 0,
+      "max_abs_needle_xyz_mm": 0.0,
+      "max_abs_post_state_deg_deg_mm": 0.0,
+      "max_abs_post_needle_xyz_mm": 0.0,
+      "first_mismatch_cycle": null,
+      "exact_zero": true
+    }
+  },
+  "conclusion": {
+    "v1_scientifically_valid": false,
+    "reason": "previous_action was selected from the prehistory record instead of the current pre-tick record, and per-cycle encoder_ABCE was snapshotted after motor commit. Although all methods shared these inputs, they did not share the correct v3 history.",
+    "invalid_run_must_be_preserved": true
+  }
+}

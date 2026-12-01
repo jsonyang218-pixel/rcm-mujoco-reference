@@ -1,0 +1,108 @@
+{"time": "2026-11-27T14:50:07.758653+08:00", "experiment": "paper_baselines_v1", "stage": "launch_handoff_verified", "result": {"time": "2026-11-27T14:50:07.757225+08:00", "status": "launched_not_complete", "output": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1", "GNOME_evidence": [{"path": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/gnome_receipt_geometry_1795761506637430404.json", "returncode": 0, "actual_start": {"time": "2026-11-27T14:38:26.636560+08:00", "pid": 391120, "ppid": 391116, "methods": ["geometry"], "resume": true}}, {"path": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/gnome_receipt_raw_v5_geometry_1795761254789010833.json", "returncode": 0, "actual_start": {"time": "2026-11-27T14:34:14.788360+08:00", "pid": 390284, "ppid": 390277, "methods": ["raw_v5", "geometry"], "resume": false}}, {"path": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/gnome_training_receipt_1795761725075021960.json", "returncode": 0, "first_optimizer_update": {"stage": "first_optimizer_update", "method": "diffusion_policy", "pid": 391452, "step": 1, "time": "2026-11-27T14:42:05.074733+08:00", "loss": 1.1944602727890015, "parameter_count": 288840983}}, {"path": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/gnome_training_receipt_1795761887547314806.json", "returncode": 0, "first_optimizer_update": {"stage": "first_optimizer_update", "method": "flow_policy", "pid": 391693, "step": 1, "time": "2026-11-27T14:44:47.546950+08:00", "loss": 0.00010627631490933709, "parameter_count": 289368856}}], "active_processes": [{"pid": 390560, "start_ticks": "52468573", "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/evaluate.py --method raw_v5 --job G00_s1926112701 ", "rss_kib": 2743792}, {"pid": 390561, "start_ticks": "52468573", "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/evaluate.py --method raw_v5 --job G00_s1926112702 ", "rss_kib": 2762684}, {"pid": 390562, "start_ticks": "52468573", "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/evaluate.py --method raw_v5 --job G01_s1926112701 ", "rss_kib": 2751580}, {"pid": 390563, "start_ticks": "52468574", "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/evaluate.py --method raw_v5 --job G01_s1926112702 ", "rss_kib": 2755304}, {"pid": 391202, "start_ticks": "52489124", "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/evaluate.py --method geometry --job G00_s1926112701 --resume ", "rss_kib": 1982444}, {"pid": 391203, "start_ticks": "52489124", "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/evaluate.py --method geometry --job G00_s1926112702 --resume ", "rss_kib": 1984184}, {"pid": 391204, "start_ticks": "52489125", "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/evaluate.py --method geometry --job G01_s1926112701 --resume ", "rss_kib": 2000700}, {"pid": 391452, "start_ticks": "52505904", "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/train.py --method diffusion_policy ", "rss_kib": 2238100}, {"pid": 391693, "start_ticks": "52522077", "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/train.py --method flow_policy ", "rss_kib": 1991868}], "active_experiment_workers": 9, "max_workers": 12, "stable_memory_probes": {"raw_v5": {"status": "completed", "rss_max_kib": 2765976, "cuda_peak_reserved_bytes": 350224384, "elapsed_s": 44.86662986990996}, "geometry": {"status": "completed", "rss_max_kib": 1989544, "cuda_peak_reserved_bytes": 0, "elapsed_s": 43.20270301506389}}, "old_v3_plan_sha256": "3e9c646c4e8d0f3b1ac7bd47252472d9c190a470ae534c9add73990ffbeb8678", "data": {"status": "passed", "time": "2026-11-27T14:40:24.471232+08:00", "training_windows": 5941, "unique_rgb_frames": 6071, "episodes": 130, "training_targets": ["E40", "E42"], "source_sha256": "5d17ea3a1a5ae811bba3339cab64a0ef634eed0aca147eb7dfea01fe76782496", "data_sha256": "b467d250b72f53a6114e107d211507230d6adcca5eda877cbec3b80ae703cddd", "images_sha256": "eeb7bd52dada68518082ff63ee21d758a16eca1d65ef7f8c4ee55d35aa4bebf5", "manifest_sha256": "3e1c96e536abb39d6b302aa540e9f0d5011d9eb3f0d7a24d1e11c2166cedb1c1", "elapsed_s": 158.6566225689603, "scope": "same exact v3 window selection; subset is near-target continuous recovery/hold, not full standard-start coverage"}, "numeric_target_isolation": {"E40": 687.4060120172794, "E42": 2540.037404186704}, "log_receipts_checked": 59, "log_spans_read_back": 157, "training_completion_not_claimed": true, "closed_loop_completion_not_claimed": true, "automatic_follow_on": "each successful fixed-final checkpoint freezes hash then launches its20 G episodes; no G improvement gate or choice among checkpoints", "status_sources": ["raw_v5/tasks/*/progress.json", "geometry/tasks/*/progress.json", "diffusion_policy/training_progress.json", "flow_policy/training_progress.json", "*/pipeline_status.json", "processes.jsonl", "summary.json"]}, "command": ["runs/20261127/paper_baselines_v1/acceptance.py"], "output": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1"}
+{
+  "path": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/launch_handoff.json",
+  "status": "launched_not_complete",
+  "workers": 9,
+  "processes": [
+    {
+      "pid": 390560,
+      "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/evaluate.py --method raw_v5 --job G00_s1926112701 ",
+      "rss_kib": 2743792
+    },
+    {
+      "pid": 390561,
+      "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/evaluate.py --method raw_v5 --job G00_s1926112702 ",
+      "rss_kib": 2762684
+    },
+    {
+      "pid": 390562,
+      "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/evaluate.py --method raw_v5 --job G01_s1926112701 ",
+      "rss_kib": 2751580
+    },
+    {
+      "pid": 390563,
+      "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/evaluate.py --method raw_v5 --job G01_s1926112702 ",
+      "rss_kib": 2755304
+    },
+    {
+      "pid": 391202,
+      "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/evaluate.py --method geometry --job G00_s1926112701 --resume ",
+      "rss_kib": 1982444
+    },
+    {
+      "pid": 391203,
+      "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/evaluate.py --method geometry --job G00_s1926112702 --resume ",
+      "rss_kib": 1984184
+    },
+    {
+      "pid": 391204,
+      "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/evaluate.py --method geometry --job G01_s1926112701 --resume ",
+      "rss_kib": 2000700
+    },
+    {
+      "pid": 391452,
+      "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/train.py --method diffusion_policy ",
+      "rss_kib": 2238100
+    },
+    {
+      "pid": 391693,
+      "command": "/home/him1/mujoco_bc/rcm_4090_deploy/.venv/bin/python -E -B -u /home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/train.py --method flow_policy ",
+      "rss_kib": 1991868
+    }
+  ],
+  "GNOME_evidence": [
+    {
+      "path": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/gnome_receipt_geometry_1795761506637430404.json",
+      "returncode": 0,
+      "actual_start": {
+        "time": "2026-11-27T14:38:26.636560+08:00",
+        "pid": 391120,
+        "ppid": 391116,
+        "methods": [
+          "geometry"
+        ],
+        "resume": true
+      }
+    },
+    {
+      "path": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/gnome_receipt_raw_v5_geometry_1795761254789010833.json",
+      "returncode": 0,
+      "actual_start": {
+        "time": "2026-11-27T14:34:14.788360+08:00",
+        "pid": 390284,
+        "ppid": 390277,
+        "methods": [
+          "raw_v5",
+          "geometry"
+        ],
+        "resume": false
+      }
+    },
+    {
+      "path": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/gnome_training_receipt_1795761725075021960.json",
+      "returncode": 0,
+      "first_optimizer_update": {
+        "stage": "first_optimizer_update",
+        "method": "diffusion_policy",
+        "pid": 391452,
+        "step": 1,
+        "time": "2026-11-27T14:42:05.074733+08:00",
+        "loss": 1.1944602727890015,
+        "parameter_count": 288840983
+      }
+    },
+    {
+      "path": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/gnome_training_receipt_1795761887547314806.json",
+      "returncode": 0,
+      "first_optimizer_update": {
+        "stage": "first_optimizer_update",
+        "method": "flow_policy",
+        "pid": 391693,
+        "step": 1,
+        "time": "2026-11-27T14:44:47.546950+08:00",
+        "loss": 0.00010627631490933709,
+        "parameter_count": 289368856
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "time": "2026-11-28T19:57:51.576725+08:00",
+  "hypothesis": "Redundant finite-difference velocity conditioning drives excessive alternating C requests in a first-order position servo. Train a velocity-input ablation; temporal OCT and previous accepted action remain.",
+  "diagnostic_basis": [
+    "policy_probe.json",
+    "coordinate_audit.json",
+    "all_metrics.json"
+  ],
+  "candidate_change": "zero velocity branch input inside learned conditioner in training and inference; no external action filter",
+  "init_checkpoint": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_quantization_recovery_v3/candidate2/checkpoint.pth",
+  "init_sha256": "dae7252fe5ee1af6a35d39974b395b674f9b6607175b8e6d984d5331812cd843",
+  "training_data": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_quantization_recovery_v3/relative_windows.pt",
+  "training_data_sha256": "5d17ea3a1a5ae811bba3339cab64a0ef634eed0aca147eb7dfea01fe76782496",
+  "training_targets": [
+    "E40",
+    "E42"
+  ],
+  "excluded_training_targets": "all G targets and E41",
+  "split_note": "Branch-disjoint diagnostic fine-tune holdout; warm-start already saw these branches, so not blind validation",
+  "budget": {
+    "updates": 600,
+    "batch": 12,
+    "lr": 1e-05,
+    "seed": 20261128,
+    "seconds": 240,
+    "training_runs": 1,
+    "retries": 0,
+    "maximum_closed_loop_episodes": 12,
+    "max_parallel": 12
+  },
+  "protocol": {
+    "jobs": [
+      "G00_s1926112701",
+      "G00_s1926112702",
+      "G06_s1926112701",
+      "G06_s1926112702",
+      "G07_s1926112701",
+      "G07_s1926112702"
+    ],
+    "cycles": 240,
+    "control_period_s": 0.05,
+    "baseline": "exact original candidate2 checkpoint with original velocity input",
+    "matched_forks": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/frozen_plan.json",
+    "baseline_rerun": true
+  },
+  "offline_gate": "all finite; completed 600 updates; per-pool holdout normalized first-action MSE <= 1.5 * original + 0.01",
+  "closed_loop_acceptance": "all 6 last200 <=20um; each endpoint no worse than original by >1um; aggregate last200 mean step and X/Z ranges each improve >=25%; no increase in proxy out fraction per episode; report failures and no second candidate",
+  "inputs": "two signed measured optical OCT observations, previous accepted action; finite-difference velocity masked; state and RGB already masked by original near policy; no truth input",
+  "status": "frozen_before_training"
+}

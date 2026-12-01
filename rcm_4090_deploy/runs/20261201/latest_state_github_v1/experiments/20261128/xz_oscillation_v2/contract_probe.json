@@ -1,0 +1,66 @@
+{
+  "status": "passed",
+  "same_observation_teacher_actions": [
+    {
+      "previous_velocity_si": [
+        0.0,
+        0.0,
+        -0.0003
+      ],
+      "action": [
+        -0.000164618471941529,
+        -7.160932814100007e-05,
+        -0.014932721154603071
+      ]
+    },
+    {
+      "previous_velocity_si": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "action": [
+        -0.000164618471941529,
+        -7.160932814100007e-05,
+        -0.014932721154603071
+      ]
+    },
+    {
+      "previous_velocity_si": [
+        0.0,
+        0.0,
+        0.0003
+      ],
+      "action": [
+        -0.000164618471941529,
+        -7.160932814100007e-05,
+        -0.014932721154603071
+      ]
+    }
+  ],
+  "same_backend_preview_actual_encoders": [
+    [
+      589,
+      1902115,
+      2163210,
+      0
+    ],
+    [
+      589,
+      1902115,
+      2163210,
+      0
+    ],
+    [
+      589,
+      1902115,
+      2163210,
+      0
+    ]
+  ],
+  "teacher_action_velocity_invariant_at_this_probe": true,
+  "motor_bookkeeping_velocity_does_not_affect_preview": true,
+  "committed_motor_ticks": 0,
+  "classification": "counterfactual interface test, not executed teacher behavior, not training data, not a physical braking claim",
+  "source_reason": "MotorBackend.step uses native position and target only; recorded velocity is computed after a tick. Sub-encoder native position and session anchor are still relevant hidden state."
+}

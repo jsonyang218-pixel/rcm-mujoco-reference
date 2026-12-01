@@ -1,0 +1,76 @@
+{
+  "time": "2026-11-28T15:21:50.472527+08:00",
+  "status": "completed",
+  "method": "diffusion_policy",
+  "job": {
+    "id": "G00_s1926112701",
+    "target_id": "G00",
+    "seed": 1926112701,
+    "target_robot_mm": [
+      0.7415391200557743,
+      9.76135568897007,
+      21.352435116274208
+    ],
+    "target_world_mm": [
+      351.589078738119,
+      -10.51921285530643,
+      375.66949332320536
+    ],
+    "goal_state_si": [
+      0.03471459882618393,
+      -0.1883325512801762,
+      0.019489581319126602
+    ],
+    "fork": {
+      "mode": "exact_replay_recorded_raw_robot_targets",
+      "source_trajectory": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_v3_generalization_v1/tasks/G00_s1926112701/cycles.jsonl",
+      "source_trajectory_sha256": "2576e92056613dba01cdeb025f177af72a3f863ce40a2edf4dbfb017858b2afc",
+      "cutoff_cycle": 661,
+      "cutoff_time_s": 33.00000000000026,
+      "selection_rule": "chronological first recorded pre-tick with valid measured OCT norm <= 0.050 mm",
+      "measured_OCT_norm_mm": 0.04508175754069678,
+      "actual_XYZ_error_um": 44.99787528267641,
+      "prefix_cycles": 660,
+      "prefix_path": "forks/G00_s1926112701/prefix.json",
+      "prefix_sha256": "7f1b72fec8207c6a6aade095e462d0fdcd287e30a3448a7f2ed1e5c469c1499b",
+      "history_source": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_v3_generalization_v1/tasks/G00_s1926112701/sensors/0660.npz",
+      "previous_history_source": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_v3_generalization_v1/tasks/G00_s1926112701/sensors/0659.npz"
+    }
+  },
+  "probe": true,
+  "reference_parity_cycles": null,
+  "metrics": {
+    "completed_cycles": 1,
+    "expected_cycles": 1,
+    "endpoint_um": 43.98404016787082,
+    "last200_max_post_error_um": 43.98404016787082,
+    "last200_includes_final_post": true,
+    "target_success": false,
+    "surface_success": true,
+    "joint_success": false,
+    "initial_was_outside_posterior_proxy": false,
+    "post_outside_posterior_proxy_cycles": 0,
+    "post_outside_posterior_proxy_max_depth_um": 0.0,
+    "post_minimum_inside_clearance_lower_bound_mm": 0.041162032048767894,
+    "inner_2ms_samples": 25,
+    "inner_2ms_outside_posterior_proxy_samples": 0,
+    "inner_2ms_outside_posterior_proxy_max_depth_um": 0.0,
+    "inference_wall_ms_median": 1323.4105448937044,
+    "inference_wall_ms_p95": 1323.4105448937044,
+    "inference_wall_ms_max": 1323.4105448937044,
+    "inference_over_50ms_fraction": 1.0,
+    "actual_tip_xyz_match_max_mm": 2.510205376893282e-10,
+    "elapsed_s": 7.911083873012103,
+    "rss_max_kib": 3101952
+  },
+  "model_path": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/diffusion_policy/checkpoint.pth",
+  "model_checkpoint_sha256": "c5c5961a77cca57aa72b08157ff208b0e8a677ea76e1f4b671d6f67600c39f58",
+  "eval_updates": 0,
+  "truth_setup_and_offline_scoring_only": true,
+  "simulation_only": true,
+  "geometry_or_teacher_control_calls": 0,
+  "cycles_file": "diffusion_policy/minimal_validation/G00_s1926112701/cycles.jsonl",
+  "sensor_file_pattern": "diffusion_policy/minimal_validation/G00_s1926112701/sensors/*.npz",
+  "inner_steps_file": "diffusion_policy/minimal_validation/G00_s1926112701/g10_inner_25_steps.npz",
+  "surface_score_file": "diffusion_policy/minimal_validation/G00_s1926112701/surface_score.json"
+}

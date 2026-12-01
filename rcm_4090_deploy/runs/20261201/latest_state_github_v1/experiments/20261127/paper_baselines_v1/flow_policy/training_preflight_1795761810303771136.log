@@ -1,0 +1,21 @@
+[FlowUnetHybridPointcloudPolicy] use_pc_color: False
+[FlowUnetHybridPointcloudPolicy] pointnet_type: mlp
+----------------------------------
+Class name: FlowPolicy
+  Number of parameters: 289.3688M
+   _dummy_variable: 0.0000M (0.00%)
+   obs_encoder: 11.1765M (3.86%)
+   model: 278.1923M (96.14%)
+   mask_generator: 0.0000M (0.00%)
+----------------------------------
+{"time": "2026-11-27T14:43:35.326779+08:00", "experiment": "paper_baselines_v1", "stage": "training_model_initialized", "result": {"time": "2026-11-27T14:43:35.325174+08:00", "method": "flow_policy", "parameter_count": 289368856, "trainable_parameters": 289368772, "data_windows": 5941, "training_targets": ["E40", "E42"], "training_initialization": "random from seed; no original or near v3 weights loaded", "horizon": 4, "config_sha256": "98c6f6e8c431533cd65ef69ed4a3a1818bba0d33325631c48e3dcf4f8aec7a4a", "data_ready": {"status": "passed", "time": "2026-11-27T14:40:24.471232+08:00", "training_windows": 5941, "unique_rgb_frames": 6071, "episodes": 130, "training_targets": ["E40", "E42"], "source_sha256": "5d17ea3a1a5ae811bba3339cab64a0ef634eed0aca147eb7dfea01fe76782496", "data_sha256": "b467d250b72f53a6114e107d211507230d6adcca5eda877cbec3b80ae703cddd", "images_sha256": "eeb7bd52dada68518082ff63ee21d758a16eca1d65ef7f8c4ee55d35aa4bebf5", "manifest_sha256": "3e1c96e536abb39d6b302aa540e9f0d5011d9eb3f0d7a24d1e11c2166cedb1c1", "elapsed_s": 158.6566225689603, "scope": "same exact v3 window selection; subset is near-target continuous recovery/hold, not full standard-start coverage"}, "seed": 2026112703, "source_sha256": {"/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/train.py": "1ac21f5ee89b672ceef8892a5233734d7c79c31be2f67fce0c8f9d289e5244e4", "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/policy_adapter.py": "24a1aab9921067ed7f8b5be9f3afeebf7477fc9e7493efe4c104463af6219b1e", "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/flowpolicy_rgb.py": "acc2c617fb6fe327a3b52387bb4db3faa6afeb8d64c520d034657336a3718a95"}}, "command": ["/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/train.py", "--method", "flow_policy", "--preflight"], "output": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1"}
+Traceback (most recent call last):
+  File "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/train.py", line 77, in <module>
+    run(a.method,a.resume,a.preflight)
+  File "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/train.py", line 26, in run
+    with torch.amp.autocast('cuda',dtype=torch.float16):loss=model.compute_loss(b);loss=loss[0] if isinstance(loss,tuple) else loss
+                                                             ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/flowpolicy_rgb.py", line 315, in compute_loss
+    vt[condition_mask] = cond_data[condition_mask]
+    ~~^^^^^^^^^^^^^^^^
+RuntimeError: Index put requires the source and destination dtypes match, got Half for the destination and Float for the source.

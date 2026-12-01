@@ -1,0 +1,20 @@
+{"event_id": "1795849622909266286-422305-a65fc5ef7d857a14", "time": "2026-11-28T15:07:02.909290+08:00", "experiment": "nearfield_matched_surface_v1", "stage": "episode_failed_or_interrupted", "result": {"time": "2026-11-28T15:07:02.907845+08:00", "status": "failed_or_incomplete", "method": "flow_policy", "job": "G00_s1926112701", "probe": true, "error": "TypeError(\"make.<locals>.FlowEncoder.__init__() got an unexpected keyword argument 'observation_space'\")", "traceback": "Traceback (most recent call last):\n  File \"/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py\", line 601, in run_episode\n    evaluator, agent = make_policy(method, job[\"seed\"])\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py\", line 470, in make_policy\n    agent = Inference(method, checkpoint)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/paper_adapter.py\", line 129, in __init__\n    self.policy = make(method)\n                  ^^^^^^^^^^^^\n  File \"/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/paper_adapter.py\", line 94, in make\n    return flow.FlowPolicy(\n           ^^^^^^^^^^^^^^^^\n  File \"/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/flowpolicy_rgb.py\", line 65, in __init__\n    obs_encoder = FlowPolicyEncoder(observation_space=obs_dict,\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: make.<locals>.FlowEncoder.__init__() got an unexpected keyword argument 'observation_space'\n", "saved_cycles": 0, "expected_cycles": 1, "included_in_original_denominator": true, "elapsed_s": 1.9817545249825343}, "command": ["/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py", "--method", "flow_policy", "--job", "G00_s1926112701", "--probe"], "output": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1"}
+Traceback (most recent call last):
+  File "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py", line 842, in <module>
+    run_episode(arguments.method, arguments.job, arguments.probe)
+  File "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py", line 601, in run_episode
+    evaluator, agent = make_policy(method, job["seed"])
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py", line 470, in make_policy
+    agent = Inference(method, checkpoint)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/paper_adapter.py", line 129, in __init__
+    self.policy = make(method)
+                  ^^^^^^^^^^^^
+  File "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/paper_adapter.py", line 94, in make
+    return flow.FlowPolicy(
+           ^^^^^^^^^^^^^^^^
+  File "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/flowpolicy_rgb.py", line 65, in __init__
+    obs_encoder = FlowPolicyEncoder(observation_space=obs_dict,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: make.<locals>.FlowEncoder.__init__() got an unexpected keyword argument 'observation_space'

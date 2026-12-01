@@ -1,0 +1,193 @@
+{
+  "result": "FAIL_ON_POST_FIRST_SUBSET",
+  "first_cycle_exact": true,
+  "first_subsequent_mismatch_cycle": 662,
+  "diagnosis": "The local previous_action was updated after each accepted action, but PolicyEvaluator.previous_action was not. DiT therefore consumed the cutoff previous action again at v3 cycle 662 instead of the action accepted at cycle 661. Observation, vehicle velocity, OCT, and encoder inputs were exact.",
+  "stale_evaluator_previous_at_cycle_662": [
+    0.00042626855429261923,
+    0.0005170105141587555,
+    0.009719469584524632
+  ],
+  "correct_previous_at_cycle_662": [
+    0.00042626855429261923,
+    0.0005170105141587555,
+    0.009719469584524632
+  ],
+  "v3_cycle_662_previous_input": [
+    0.00042626855429261923,
+    0.0005170105141587555,
+    0.009719469584524632
+  ],
+  "rows": [
+    {
+      "v3_cycle": 661,
+      "new_cycle": 1,
+      "raw_action_max_abs_error": 0.0,
+      "pre_state_max_abs_error": 0.0,
+      "pre_velocity_max_abs_error": 0.0,
+      "pre_OCT_max_abs_error": 0.0,
+      "post_state_max_abs_error": 0.0,
+      "pre_encoder_exact": true,
+      "post_encoder_exact": true,
+      "new_previous_action": [
+        0.0008931049960665405,
+        -0.0018078471766784787,
+        0.013132899068295956
+      ],
+      "v3_previous_action": [
+        0.0008931049960665405,
+        -0.0018078471766784787,
+        0.013132899068295956
+      ]
+    },
+    {
+      "v3_cycle": 662,
+      "new_cycle": 2,
+      "raw_action_max_abs_error": 0.0018136808648705482,
+      "pre_state_max_abs_error": 0.0,
+      "pre_velocity_max_abs_error": 0.0,
+      "pre_OCT_max_abs_error": 0.0,
+      "post_state_max_abs_error": 0.0008460937473664387,
+      "pre_encoder_exact": true,
+      "post_encoder_exact": false,
+      "new_previous_action": [
+        0.00042626855429261923,
+        0.0005170105141587555,
+        0.009719469584524632
+      ],
+      "v3_previous_action": [
+        0.00042626855429261923,
+        0.0005170105141587555,
+        0.009719469584524632
+      ]
+    },
+    {
+      "v3_cycle": 663,
+      "new_cycle": 3,
+      "raw_action_max_abs_error": 0.00040475529385730624,
+      "pre_state_max_abs_error": 0.0008460937473664387,
+      "pre_velocity_max_abs_error": 0.016921874947326,
+      "pre_OCT_max_abs_error": 0.0008359625935554504,
+      "post_state_max_abs_error": 0.0010811197882993895,
+      "pre_encoder_exact": false,
+      "post_encoder_exact": false,
+      "new_previous_action": [
+        0.00023051003518048674,
+        -2.4117562134051695e-05,
+        0.007564916275441647
+      ],
+      "v3_previous_action": [
+        0.00035325431963428855,
+        -5.438420339487493e-05,
+        0.005751235410571098
+      ]
+    },
+    {
+      "v3_cycle": 664,
+      "new_cycle": 4,
+      "raw_action_max_abs_error": 0.0008376399055123329,
+      "pre_state_max_abs_error": 0.0010811197882993895,
+      "pre_velocity_max_abs_error": 0.0047005208186901015,
+      "pre_OCT_max_abs_error": 0.001100810244679451,
+      "post_state_max_abs_error": 0.001989887146585545,
+      "pre_encoder_exact": false,
+      "post_encoder_exact": false,
+      "new_previous_action": [
+        0.00016718613915145397,
+        -0.000233182028750889,
+        0.006440837401896715
+      ],
+      "v3_previous_action": [
+        0.0005719414330087602,
+        0.00010449761612107977,
+        0.006748390384018421
+      ]
+    },
+    {
+      "v3_cycle": 665,
+      "new_cycle": 5,
+      "raw_action_max_abs_error": 0.00026766868904815055,
+      "pre_state_max_abs_error": 0.001989887146585545,
+      "pre_velocity_max_abs_error": 0.018175347165708122,
+      "pre_OCT_max_abs_error": 0.0019569210708141327,
+      "post_state_max_abs_error": 0.0014101562456119154,
+      "pre_encoder_exact": false,
+      "post_encoder_exact": false,
+      "new_previous_action": [
+        0.00037817671545781195,
+        -0.0002739558112807572,
+        0.005113019607961178
+      ],
+      "v3_previous_action": [
+        0.00020924535056110471,
+        -0.00010208700405200943,
+        0.004275379702448845
+      ]
+    },
+    {
+      "v3_cycle": 666,
+      "new_cycle": 6,
+      "raw_action_max_abs_error": 0.001667193602770567,
+      "pre_state_max_abs_error": 0.0014101562456119154,
+      "pre_velocity_max_abs_error": 0.011594618019514225,
+      "pre_OCT_max_abs_error": 0.0013520903885364532,
+      "post_state_max_abs_error": 0.0029143229075998534,
+      "pre_encoder_exact": false,
+      "post_encoder_exact": false,
+      "new_previous_action": [
+        0.0003714516351465136,
+        -0.00028359523275867105,
+        0.0045025101862847805
+      ],
+      "v3_previous_action": [
+        0.0003792349307332188,
+        -1.592654371052049e-05,
+        0.0042535546235740185
+      ]
+    },
+    {
+      "v3_cycle": 667,
+      "new_cycle": 7,
+      "raw_action_max_abs_error": 0.00047587882727384567,
+      "pre_state_max_abs_error": 0.0029143229075998534,
+      "pre_velocity_max_abs_error": 0.030083333239783183,
+      "pre_OCT_max_abs_error": 0.0028481557965278625,
+      "post_state_max_abs_error": 0.003353038184013002,
+      "pre_encoder_exact": false,
+      "post_encoder_exact": false,
+      "new_previous_action": [
+        0.0005299701588228345,
+        -0.000459000380942598,
+        0.004352161195129156
+      ],
+      "v3_previous_action": [
+        0.00035681205918081105,
+        -3.1139202292251866e-06,
+        0.002684967592358589
+      ]
+    },
+    {
+      "v3_cycle": 668,
+      "new_cycle": 8,
+      "raw_action_max_abs_error": 0.0010655885562300682,
+      "pre_state_max_abs_error": 0.003353038184013002,
+      "pre_velocity_max_abs_error": 0.00877430552825853,
+      "pre_OCT_max_abs_error": 0.0032931752502918243,
+      "post_state_max_abs_error": 0.004324479153211769,
+      "pre_encoder_exact": false,
+      "post_encoder_exact": false,
+      "new_previous_action": [
+        0.0003740681568160653,
+        -0.0002950750640593469,
+        0.0034077796153724194
+      ],
+      "v3_previous_action": [
+        0.0003767898306250572,
+        4.569385782815516e-05,
+        0.0029319007880985737
+      ]
+    }
+  ],
+  "source_cycles": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/interface_validation/dit_reference_parity/cycles.jsonl",
+  "preserved_attempt": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/interface_validation/dit_reference_parity_attempt1_stale_evaluator"
+}

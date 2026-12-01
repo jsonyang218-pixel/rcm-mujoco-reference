@@ -1,0 +1,49 @@
+{
+  "status": "unused_no_training",
+  "assignment": "deterministic SHA256 xzv2-family prefix, first2/8 families validation",
+  "training_families": [
+    "E42_C+15",
+    "E42_C-50",
+    "E42_C-15",
+    "E40_C+15",
+    "E40_C-50",
+    "E40_C+50"
+  ],
+  "validation_families": [
+    "E40_C-15",
+    "E42_C+50"
+  ],
+  "training_branches": [
+    "E40_C-50_approaching",
+    "E40_C-50_receding",
+    "E40_C-50_stationary",
+    "E40_C+15_approaching",
+    "E40_C+15_receding",
+    "E40_C+15_stationary",
+    "E40_C+50_approaching",
+    "E40_C+50_receding",
+    "E40_C+50_stationary",
+    "E42_C-15_approaching",
+    "E42_C-15_receding",
+    "E42_C-15_stationary",
+    "E42_C-50_approaching",
+    "E42_C-50_receding",
+    "E42_C-50_stationary",
+    "E42_C+15_approaching",
+    "E42_C+15_receding",
+    "E42_C+15_stationary"
+  ],
+  "validation_branches": [
+    "E40_C-15_approaching",
+    "E40_C-15_receding",
+    "E40_C-15_stationary",
+    "E42_C+50_approaching",
+    "E42_C+50_receding",
+    "E42_C+50_stationary"
+  ],
+  "observations_or_future_labels_cross_split": false,
+  "G_targets_excluded": true,
+  "E41_excluded": true,
+  "warmstart_old_branches": "all previously seen, diagnostic only",
+  "limitation": "All new families were examined as training-side teacher diagnostics; this unused split is not blind evaluation. No optimizer or validation score was produced."
+}

@@ -1,0 +1,14 @@
+Warning: wandb not available, logging will be local only
+加载模型: /home/him1/mujoco_bc/rcm_4090_deploy/outputs/homog_label_fix_20261124_v5/homog_label_fix_20261124_v5_phase1_A/step_004000.pth
+模型加载完成 (type=dit_rectified_flow, epoch=3, train_loss=0.103753, val_loss=0.148062)
+{"event_id": "1795849625556833363-422303-b572a5565f1e3cec", "time": "2026-11-28T15:07:05.556852+08:00", "experiment": "nearfield_matched_surface_v1", "stage": "episode_failed_or_interrupted", "result": {"time": "2026-11-28T15:07:05.555425+08:00", "status": "failed_or_incomplete", "method": "dit", "job": "G00_s1926112701", "probe": true, "error": "AttributeError(\"'NoneType' object has no attribute 'actual_velocity'\")", "traceback": "Traceback (most recent call last):\n  File \"/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py\", line 605, in run_episode\n    fork = prepare_fork(scene, sensor, folder, method, job)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py\", line 364, in prepare_fork\n    actual_velocity = (np.asarray(motor.actual_velocity) * units).copy()\n                                  ^^^^^^^^^^^^^^^^^^^^^\nAttributeError: 'NoneType' object has no attribute 'actual_velocity'\n", "saved_cycles": 0, "expected_cycles": 1, "included_in_original_denominator": true, "elapsed_s": 5.020258922013454}, "command": ["/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py", "--method", "dit", "--job", "G00_s1926112701", "--probe"], "output": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1"}
+Traceback (most recent call last):
+  File "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py", line 842, in <module>
+    run_episode(arguments.method, arguments.job, arguments.probe)
+  File "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py", line 605, in run_episode
+    fork = prepare_fork(scene, sensor, folder, method, job)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py", line 364, in prepare_fork
+    actual_velocity = (np.asarray(motor.actual_velocity) * units).copy()
+                                  ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'actual_velocity'

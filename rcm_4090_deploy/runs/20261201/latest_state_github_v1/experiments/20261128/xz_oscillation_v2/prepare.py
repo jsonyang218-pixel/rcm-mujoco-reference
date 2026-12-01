@@ -1,0 +1,29 @@
+"""Freeze teacher-validity criteria before any new teacher rollout or fit."""
+import sys, itertools
+from pathlib import Path
+from common import *
+OLD=ROOT/'runs/20261127/dit_quantization_recovery_v3'
+sys.path.insert(0,str(ROOT/'mujoco_model'))
+os.environ.update(RUNTIME)
+from motor_backend import MotorBackend
+old=read(OLD/'experiment_card.json')
+specs=[]
+for target,side,level,motion in itertools.product(('E40','E42'),(-1,1),(15,50),('approaching','receding','stationary')):
+    direction=0 if motion=='stationary' else -side if motion=='approaching' else side
+    obs=read(OLD/'data'/f'{target}_axial+20'/'summary.json')
+    first=__import__('json').loads((OLD/'data'/f'{target}_axial+20'/'observations.jsonl').read_text().splitlines()[0])
+    backend=MotorBackend(initial_robot=tuple(first['encoder_ABCE']),needle_profile='legacy')
+    initial=backend.robot[2]; speed=direction*225/backend.kin.ENCODER_COUNTS_PER_MM
+    for tick in range(2):
+        desired=list(backend.robot);desired[2]+=direction*225
+        backend.consume(backend.command_for_robot_target(tuple(desired)),tick*.05)
+        for j in range(25):backend.step(.002,tick*.05+(j+1)*.002)
+    compensation=(backend.robot[2]-initial)/backend.kin.ENCODER_COUNTS_PER_MM*.001
+    family=f'{target}_C{side*level:+d}'
+    specs.append(dict(id=f'{family}_{motion}',family=family,target=target,role='training_diagnostic_only',side='above' if side>0 else 'below',level_um=level,requested_incoming=motion,initial_C_offset_m=side*level*1e-6-compensation,initial_AB_offset_rad=[0.,0.],prefix_actions_deg_deg_mm=[[0.,0.,speed]]*2,teacher_steps=240,setup_compensation_m=compensation,teacher='unchanged_v3_quantized',history='continuous_two_prefix_plus_240_teacher'))
+card=dict(time=now(),status='frozen_before_new_teacher_execution',hypothesis='Mixed legacy retention labels may teach near-target cycles; audit executed outcomes and matched actual velocities before any policy change.',init_checkpoint=str(OLD/'candidate2/checkpoint.pth'),init_sha256=sha(OLD/'candidate2/checkpoint.pth'),rejected_mask=str(ROOT/'runs/20261128/xz_oscillation_v1/trained/checkpoint.pth'),rejected_mask_used=False,targets=old['targets'],teacher_specs=specs,teacher_execution=dict(episodes=24,cycles=240,prefix_cycles=2,period_s=.05,inner_steps=25,tau_s=.04,parallel=4,per_episode_timeout_s=600,truth='offline diagnostics only; actions use existing measured geometry teacher, never a candidate inference path'),matching=dict(error_vector_max_um=1.,sign_deadband_um=.25,moving_radial_min_um_s=1.,stationary_step_max_um=1e-6,groups='same target and signed C offset; all three measured incoming motion classes; paired whole families never split across training and validation'),teacher_label_validity=dict(reach='all 24 complete 240 ticks and last200 max 3D error <=5um',settle='all 24 last200 max displacement <=0.35um and last3 encoder transitions stationary',matching='all 8 families satisfy signed error and actual incoming motion criteria',reason='Braking/settling supervision must execute into a stable terminal neighborhood for every prespecified motion family. Smaller persistent cycles remain documented feasible behavior, not silently called settled.',scope='gate for this complete matched-label proposal, not proof no valid subset exists'),conditional_candidate=dict(change='training sampling only: remove legacy v2 axial-retention labels; retain v3 recovery and sample validated new matched teacher sequences; preserve velocity and all existing history',condition='teacher_label_validity passes in full; otherwise no speculative fit',updates=600,batch=12,lr=1e-5,seed=20261128,optimizer='AdamW weight_decay1e-4 grad_clip1',loss='first +0.02 sequence +0.002 RF, frozen original scales',inference='unchanged original 6-block DiT, 4 RF steps, fixed noise, current/previous OCT, actual velocity and previous action; no stopping/filtering/geometry/truth',offline_gate='finite complete 600 updates and unchanged inference/input checks only; pool MSE diagnostic, not a post-hoc veto',validation='new whole families disjoint from fitting; original branches diagnostic only because warm start saw them',training_runs=1,retries=0),protocol=dict(jobs=[f'{t}_s{s}' for t in ('G00','G06','G07') for s in (1926112701,1926112702)],cycles=240,baseline_rerun=True,matched_forks=str(ROOT/'runs/20261128/nearfield_matched_surface_v2/frozen_plan.json')),closed_loop_acceptance=dict(last200='all six max 3D <=20um',endpoint='each <=baseline+1um',approach='each sustained <=20um no more than5 cycles later than baseline',oscillation='aggregate last200 mean displacement and X/Z ranges improve >=25%',surface='separate descriptive proxy, not an additional rejection gate',strict_success='report endpoint<=0.35um and3 stationary ticks separately'),no_training_evaluation_overlap='No G or E41 observations, labels, scales or forks used for data diagnosis/fitting. G starts reserved for paired evaluation. New diagnostic families are all training-side; any later offline holdout is family-disjoint and not a blind target generalization test.')
+save(OUT/'experiment_card.json',card)
+files=[OLD/'candidate2/checkpoint.pth',ROOT/'runs/20261128/xz_oscillation_v1/trained/checkpoint.pth',OLD/'relative_windows.pt',OLD/'relative_window_manifest.json',OLD/'teacher.py',OLD/'collection_helper.py',OLD/'model.py',ROOT/'rcm/motor_execution.py',ROOT/'mujoco_model/motor_backend.py',ROOT/'runs/20261128/nearfield_matched_surface_v2/frozen_plan.json']
+save(OUT/'input_fingerprints.json',{str(p):sha(p) for p in files})
+save(OUT/'task_status.json',dict(status='training_label_audit',training_updates=0,candidate_accepted=False))
+record('preregistered_label_audit_and_conditional_candidate',dict(card_sha256=sha(OUT/'experiment_card.json'),matched_teacher_episodes=24,training_updates=0,baseline_sha256=card['init_sha256']))

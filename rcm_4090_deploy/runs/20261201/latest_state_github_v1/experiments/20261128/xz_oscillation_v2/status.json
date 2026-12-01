@@ -1,0 +1,25 @@
+{
+  "time": "2026-11-28T20:23:17.238300+08:00",
+  "status": "complete_training_label_diagnosis_no_policy_fit",
+  "workflow_complete": true,
+  "teacher_episodes": 24,
+  "teacher_cycles": 5760,
+  "training_updates": 0,
+  "candidate_created": false,
+  "candidate_accepted": false,
+  "learned_reach_and_settle_improved": false,
+  "teacher_label_proposal_valid": false,
+  "teacher_gates": {
+    "matched_all8": true,
+    "reach_all24": true,
+    "settle_all24": false
+  },
+  "conditional_stages_not_executed": [
+    "600_update_policy_candidate",
+    "six_original_and_six_candidate_G_rollouts"
+  ],
+  "reason": "Complete matched-label proposal fails preregistered settling condition; blanket legacy removal additionally not justified by corrected evidence.",
+  "baseline_preserved": true,
+  "rejected_velocity_mask_preserved_and_unused": true,
+  "report": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/xz_oscillation_v2/report.md"
+}

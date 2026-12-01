@@ -1,0 +1,26 @@
+{
+  "experiment": "paper_baselines_v1",
+  "created_at": "2026-11-27",
+  "output": "runs/20261127/paper_baselines_v1",
+  "inherited_plan": "runs/20261127/dit_v3_generalization_v1/frozen_plan.json",
+  "plan_sha256": "3e9c646c4e8d0f3b1ac7bd47252472d9c190a470ae534c9add73990ffbeb8678",
+  "raw_v5": {
+    "status": "prepared_for_GNOME_launch",
+    "scope": "G00-G09 x seeds 1926112701,1926112702; 1600 x 50ms; standard zero ABC; G10; same target/seed pairing",
+    "model": "original far-field v5 checkpoint from v3 frozen card; force far-field route for all cycles; K=1, exec=1",
+    "training_updates": 0,
+    "truth_for_control": false,
+    "implementation": "task-local copy of v3 evaluator with only the near-model switch disabled"
+  },
+  "other_methods": {
+    "geometry": "not yet launched; must use StrictRGBDSensor physical-tip/target fits and calibrated mechanism only; target truth is prohibited",
+    "diffusion_policy": "official source HEAD 5ba07ac6661db573af695b419a7947ecb704690f not installed; local training implementation exists but provenance is not upstream",
+    "flow_policy": "official source HEAD 86d10c14972b4eab083abec9026749c340f8e5ed not installed; local DiT-RF is not represented as official FlowPolicy"
+  },
+  "resource_snapshot": {
+    "gpu": "RTX 4090, 49140 MiB total, 426 MiB in use before run",
+    "host_memory_available_gib": 27,
+    "worker_concurrency": 12,
+    "remaining_work": "geometry, DP/Flow policy adaptations and training plus their 20-episode evaluations"
+  }
+}

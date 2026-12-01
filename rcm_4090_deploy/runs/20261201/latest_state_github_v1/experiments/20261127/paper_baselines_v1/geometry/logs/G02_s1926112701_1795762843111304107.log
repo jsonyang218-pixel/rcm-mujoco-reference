@@ -1,0 +1,23 @@
+Warning: wandb not available, logging will be local only
+  closed-loop step 1/1600, error=19516.634 um
+  closed-loop step 80/1600, error=18826.186 um
+  closed-loop step 160/1600, error=18132.755 um
+  closed-loop step 240/1600, error=17462.689 um
+  closed-loop step 320/1600, error=16797.547 um
+  closed-loop step 400/1600, error=16138.706 um
+  closed-loop step 480/1600, error=15480.633 um
+  closed-loop step 560/1600, error=14822.560 um
+  closed-loop step 640/1600, error=14164.487 um
+  closed-loop step 720/1600, error=13506.414 um
+  closed-loop step 800/1600, error=12848.341 um
+  closed-loop step 880/1600, error=12190.268 um
+  closed-loop step 960/1600, error=11532.195 um
+  closed-loop step 1040/1600, error=10874.123 um
+  closed-loop step 1120/1600, error=10216.050 um
+  closed-loop step 1200/1600, error=9557.977 um
+  closed-loop step 1280/1600, error=8899.904 um
+  closed-loop step 1360/1600, error=8241.831 um
+  closed-loop step 1440/1600, error=7583.758 um
+  closed-loop step 1520/1600, error=6925.685 um
+  closed-loop step 1600/1600, error=6267.613 um
+{"time": "2026-11-27T15:23:36.341871+08:00", "experiment": "paper_baselines_v1", "stage": "episode_completed", "result": {"time": "2026-11-27T15:23:36.337656+08:00", "status": "completed", "method": "geometry", "job": {"id": "G02_s1926112701", "target_id": "G02", "target_robot_mm": [3.754675237099205, 8.6408992608693, 21.4258751265023], "seed": 1926112701}, "metrics": {"completed_cycles": 1600, "expected_cycles": 1600, "endpoint_um": 6259.386672729765, "last200_max_post_error_um": 7896.3428219943235, "strict20um_pass": false, "endpoint_le20um": false, "first_enter20_post_cycle": null, "first_enter20_s": null, "terminal_hold_s": 0.0, "longest_hold_s": 0.0, "ten_second_hold": false, "last200_includes_final_post": true, "terminal_le20_cycles": 0, "longest_le20_cycles": 0, "path_length_mm": 13.447510730160719, "net_displacement_mm": 13.265898606102859, "actual_tip_speed_mm_s_mean": 0.16809388412700899, "actual_tip_speed_mm_s_max": 0.2015449107353836, "last200_actual_tip_speed_mm_s_max": 0.16451822865566282, "actual_ABC_velocity_abs_max": [1.224000000000025, 0.4503061515437414, 0.16451822865484744], "inference_ms_median": 0.4131565219722688, "inference_ms_p95": 0.6662229308858514, "inference_exceeds50ms_fraction": 0.0}, "model_checkpoint_sha256": null, "model_path": null, "geometry_invalid_cycles": 0, "expected_cycles": 1600, "probe": false, "elapsed_s": 1371.3351864441065, "eval_updates": 0, "simulation_only": true, "truth_setup_scoring_only": true, "seed_qualification": "paired target/environment seeds do not imply equal internal policy random draws", "rss_max_kib": 1982444, "cuda_peak_reserved_bytes": 0}, "command": ["/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/evaluate.py", "--method", "geometry", "--job", "G02_s1926112701", "--resume"], "output": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1"}

@@ -1,0 +1,346 @@
+{
+  "job": {
+    "id": "G02_s1926112702",
+    "target_id": "G02",
+    "seed": 1926112702,
+    "target_robot_mm": [
+      3.754675237099205,
+      8.6408992608693,
+      21.4258751265023
+    ],
+    "target_world_mm": [
+      350.571306104368,
+      -7.506076738262999,
+      375.19519920732137
+    ],
+    "goal_state_si": [
+      0.17347874633668126,
+      -0.1378972536771309,
+      0.019405786701349036
+    ],
+    "fork": {
+      "mode": "constructed_existing_four_state_prefix",
+      "recorded_origin": "runs/20261127/dit_quantization_recovery_v3/candidate2/near/above_approaching",
+      "construction": "G02 x seed2 never reached <=50 um in its recorded far trajectory; set the G02 scene to the E41 above_approaching pre-prefix state offset relative to E41's goal, initialize a fresh G10 session there, then execute the exact two-action setup prefix from E41 above_approaching",
+      "start_task_si": [
+        0.17348904525995842,
+        -0.13789715677315684,
+        0.019460189685568913
+      ],
+      "source_e41_goal_state_si": [
+        -0.05954347970880375,
+        -0.0385895223852399,
+        0.019939183976147298
+      ],
+      "source_pre_state_deg_deg_mm": [
+        -3.411,
+        -2.211011213911128,
+        19.993586960367175
+      ],
+      "target_relative_start_offset_state": [
+        0.0005900848373108182,
+        5.552188731701196e-06,
+        0.05440298421987774
+      ],
+      "prefix_actions": [
+        {
+          "cycle": 1,
+          "accepted_action_deg_deg_mm": [
+            0.0,
+            0.0,
+            -0.003
+          ],
+          "requested_robot_ABCE": null,
+          "source": "same real G10 action prefix as E41 above_approaching"
+        },
+        {
+          "cycle": 2,
+          "accepted_action_deg_deg_mm": [
+            0.0,
+            0.0,
+            -0.003
+          ],
+          "requested_robot_ABCE": null,
+          "source": "same real G10 action prefix as E41 above_approaching"
+        }
+      ],
+      "prefix_sha256": "6aa449b21eb978fe6f66b6f173ce0a320f6298b805015e288382f5a62d5c7186",
+      "sensor_history_source": "fresh real StrictRGBD observations after prefix actions",
+      "selection_rule": "fixed before evaluation; not chosen using method outcome"
+    }
+  },
+  "source": {
+    "mode": "constructed_existing_four_state_prefix",
+    "source": "runs/20261127/dit_quantization_recovery_v3/candidate2/near/above_approaching",
+    "construction": "G02 x seed2 never reached <=50 um in its recorded far trajectory; set the G02 scene to the E41 above_approaching pre-prefix state offset relative to E41's goal, initialize a fresh G10 session there, then execute the exact two-action setup prefix from E41 above_approaching",
+    "prefix_actions": [
+      {
+        "cycle": 1,
+        "accepted_action_deg_deg_mm": [
+          0.0,
+          0.0,
+          -0.003
+        ],
+        "requested_robot_ABCE": null,
+        "source": "same real G10 action prefix as E41 above_approaching"
+      },
+      {
+        "cycle": 2,
+        "accepted_action_deg_deg_mm": [
+          0.0,
+          0.0,
+          -0.003
+        ],
+        "requested_robot_ABCE": null,
+        "source": "same real G10 action prefix as E41 above_approaching"
+      }
+    ],
+    "construct_receipt": [
+      {
+        "time_s": 0.05,
+        "accepted_action": [
+          0.0,
+          0.0,
+          -0.003
+        ],
+        "prior_state_deg_deg_mm": [
+          9.9396,
+          -7.900930642330813,
+          19.46018752626275
+        ],
+        "prior_rgb_sha256": "90dc454b0d33c3588625f847e9f6f018bbe25e62e59a66b9e250428ce850cde6",
+        "prior_OCT_sha256": "909fe4122cb6702d7bbb9bba06e70f8dc665da4ba5452b3dbc505817d88f43c5",
+        "post_state_deg_deg_mm": [
+          9.9396,
+          -7.900930642330813,
+          19.457664913423375
+        ],
+        "post_needle_world_mm": [
+          350.60635909362276,
+          -7.497754636118165,
+          375.15787139070085
+        ]
+      },
+      {
+        "time_s": 0.1,
+        "accepted_action": [
+          0.0,
+          0.0,
+          -0.003
+        ],
+        "prior_state_deg_deg_mm": [
+          9.9396,
+          -7.900930642330813,
+          19.457664913423375
+        ],
+        "prior_rgb_sha256": "4baef5633af74102787ada5fb8bdcce1537cf2812c8ce3c731cc89cc53d2e1a6",
+        "prior_OCT_sha256": "843f13b92e8203c921852e214db989044f8f0e49dfc2f42a89a6ffd959edeaab",
+        "post_state_deg_deg_mm": [
+          9.9396,
+          -7.900930642330813,
+          19.455267647805837
+        ],
+        "post_needle_world_mm": [
+          350.60473930885803,
+          -7.4981391971656315,
+          375.15959629433803
+        ]
+      }
+    ]
+  },
+  "prefix_replay": {
+    "cycles": 2,
+    "exact_zero": null,
+    "qualification": "constructed state; fresh G10 execution after deterministic offset setup, not a recorded G02 path"
+  },
+  "initialization_error": {
+    "state_deg_deg_mm": null,
+    "velocity_deg_deg_mm_s": null,
+    "encoder_counts": null,
+    "needle_xyz_mm": null
+  },
+  "frozen_state_sha256": "75a90319c85f7e1f376e98b7984b6ba4c343bd76cd5d9478e342b3d8b8ee5f00",
+  "frozen_backend": {
+    "fields": {
+      "initial_robot": [
+        5522,
+        820776,
+        2135520,
+        0
+      ],
+      "initial_handles": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "needle_profile": "legacy",
+      "offset_sign": 1.0,
+      "tip_offset_mm": 4.0,
+      "tau_s": 0.04,
+      "timeout_s": 0.5,
+      "speed_limits": [
+        10.0,
+        10.0,
+        2.0
+      ],
+      "robot": [
+        5522,
+        820776,
+        2135206,
+        0
+      ],
+      "handles": [
+        0,
+        0,
+        -5,
+        0
+      ],
+      "target": [
+        5522,
+        820776,
+        2135145,
+        0
+      ],
+      "_native": [
+        9.9396,
+        46.33507460811523,
+        33.45527448744311
+      ],
+      "_target_native": [
+        9.9396,
+        46.33507460811523,
+        33.454311744878254
+      ],
+      "_anchor_robot": [
+        5522,
+        820776,
+        2135520,
+        0
+      ],
+      "_anchor_handles": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "last_command_s": 0.05,
+      "now_s": 0.1,
+      "fault": null,
+      "status": "moving",
+      "accepted_commands": 2
+    },
+    "history_records": 3,
+    "time_s": 0.1,
+    "actual_velocity_rad_rad_m_per_s": [
+      0.0,
+      0.0,
+      -4.794531235079169e-05
+    ],
+    "revision": 3,
+    "epoch": 1,
+    "control_period_s": 0.05,
+    "integration_step_s": 0.002,
+    "driver": {
+      "variant": "g10",
+      "control_gear": 10,
+      "kinematics_path": "/home/him1/mujoco_bc/rcm_4090_deploy/mujoco_model/vendor/simulation_driver/ros_msg/src/robot_control/kinematics.py",
+      "kinematics_sha256": "e48eb4a909208e8d1caa3ee2a7aff157de91c808730282dd17ccb17a46591530"
+    }
+  },
+  "sensor_match": {
+    "previous_rgb_sha256": "4baef5633af74102787ada5fb8bdcce1537cf2812c8ce3c731cc89cc53d2e1a6",
+    "previous_OCT_sha256": "843f13b92e8203c921852e214db989044f8f0e49dfc2f42a89a6ffd959edeaab",
+    "previous_sensor_file": "fork_history_previous.npz",
+    "current_rgb_sha256": "98fb5c539ede053ac766e0a0576f087ed4a29dd27ab80cedfe7cc6ef1f3996cf",
+    "current_OCT_sha256": "1f3a9fae7f535f197b231901ca4f9059f7eb3c35e032e95ce30a143d6484cf90",
+    "current_OCT_norm_mm": 0.04944506660103798
+  },
+  "input_signature": {
+    "target_id": "G02",
+    "seed": 1926112702,
+    "state_deg_deg_mm": [
+      9.9396,
+      -7.900930642330813,
+      19.455267647805837
+    ],
+    "actual_velocity_deg_deg_mm_s": [
+      0.0,
+      0.0,
+      -0.04794531235079169
+    ],
+    "previous_accepted_deg_deg_mm": [
+      0.0,
+      0.0,
+      -0.003
+    ],
+    "previous_rgb_sha256": "4baef5633af74102787ada5fb8bdcce1537cf2812c8ce3c731cc89cc53d2e1a6",
+    "previous_OCT_sha256": "843f13b92e8203c921852e214db989044f8f0e49dfc2f42a89a6ffd959edeaab",
+    "current_rgb_sha256": "98fb5c539ede053ac766e0a0576f087ed4a29dd27ab80cedfe7cc6ef1f3996cf",
+    "current_OCT_sha256": "1f3a9fae7f535f197b231901ca4f9059f7eb3c35e032e95ce30a143d6484cf90"
+  },
+  "input_signature_sha256": "f032c19693ab0177dc5c0b05e769d988f7ae3e5d771e20922fe26302d3492ba0",
+  "target_world_mm": [
+    350.571306104368,
+    -7.506076738262999,
+    375.19519920732137
+  ],
+  "initial_true_error_um": 49.4808158183051,
+  "current_sensor_path": "sensors/0002.npz",
+  "eye_reference": {
+    "center_mm": [
+      341.639398138278,
+      -11.2607519753622,
+      382.20653166679705
+    ],
+    "rotation": [
+      [
+        -2.7755575615628914e-17,
+        0.8191520442889921,
+        0.5735764363510466
+      ],
+      [
+        1.0000000000000004,
+        -2.7755575615628914e-17,
+        0.0
+      ],
+      [
+        0.0,
+        0.5735764363510466,
+        -0.819152044288992
+      ]
+    ],
+    "radii_mm": [
+      12.0,
+      11.5,
+      12.0
+    ]
+  },
+  "initial_surface": {
+    "world_xyz_mm": [
+      350.60473930885803,
+      -7.4981391971656315,
+      375.15959629433803
+    ],
+    "eye_local_mm": [
+      3.7626127781965706,
+      3.302021469497709,
+      10.91481995561482
+    ],
+    "normalized_xyz": [
+      0.31355106484971423,
+      0.28713230169545295,
+      0.9095683296345684
+    ],
+    "ellipsoid_value": 1.008073775219537,
+    "normalized_radius": 1.0040287721074217,
+    "signed_radial_surface_offset_mm": 0.048183681610996704,
+    "signed_radial_surface_offset_um": 48.1836816109967,
+    "inside_ellipsoid": false,
+    "posterior_cap": true,
+    "outside_posterior_proxy": true,
+    "inside_clearance_lower_bound_mm": 0.0,
+    "outside_depth_mm": 0.048183681610996704
+  },
+  "exact_recorded_state_verified": null
+}

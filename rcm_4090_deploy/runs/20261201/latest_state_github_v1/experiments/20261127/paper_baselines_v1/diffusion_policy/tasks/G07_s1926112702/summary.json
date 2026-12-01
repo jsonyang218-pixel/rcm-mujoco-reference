@@ -1,0 +1,56 @@
+{
+  "time": "2026-11-28T02:59:40.525757+08:00",
+  "status": "completed",
+  "method": "diffusion_policy",
+  "job": {
+    "id": "G07_s1926112702",
+    "target_id": "G07",
+    "target_robot_mm": [
+      0.8146491462629204,
+      5.767955344028558,
+      23.26795324595435
+    ],
+    "seed": 1926112702
+  },
+  "metrics": {
+    "completed_cycles": 1600,
+    "expected_cycles": 1600,
+    "endpoint_um": 51.456700018903966,
+    "last200_max_post_error_um": 75.96218656452112,
+    "strict20um_pass": false,
+    "endpoint_le20um": false,
+    "first_enter20_post_cycle": null,
+    "first_enter20_s": null,
+    "terminal_hold_s": 0.0,
+    "longest_hold_s": 0.0,
+    "ten_second_hold": false,
+    "last200_includes_final_post": true,
+    "terminal_le20_cycles": 0,
+    "longest_le20_cycles": 0,
+    "path_length_mm": 22.44966303149333,
+    "net_displacement_mm": 19.992101959944048,
+    "actual_tip_speed_mm_s_mean": 0.28062078789366657,
+    "actual_tip_speed_mm_s_max": 0.8994747323298494,
+    "last200_actual_tip_speed_mm_s_max": 0.13445668691476992,
+    "actual_ABC_velocity_abs_max": [
+      2.7360000000000055,
+      1.3979789972805186,
+      0.4358949639216601
+    ],
+    "inference_ms_median": 1101.7751210019924,
+    "inference_ms_p95": 1103.5199164238293,
+    "inference_exceeds50ms_fraction": 0.999375
+  },
+  "model_checkpoint_sha256": "c5c5961a77cca57aa72b08157ff208b0e8a677ea76e1f4b671d6f67600c39f58",
+  "model_path": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/diffusion_policy/checkpoint.pth",
+  "geometry_invalid_cycles": 0,
+  "expected_cycles": 1600,
+  "probe": false,
+  "elapsed_s": 2574.7403960919473,
+  "eval_updates": 0,
+  "simulation_only": true,
+  "truth_setup_scoring_only": true,
+  "seed_qualification": "paired target/environment seeds do not imply equal internal policy random draws",
+  "rss_max_kib": 3226760,
+  "cuda_peak_reserved_bytes": 1241513984
+}

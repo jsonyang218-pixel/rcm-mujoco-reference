@@ -1,0 +1,25 @@
+Warning: wandb not available, logging will be local only
+加载模型: /home/him1/mujoco_bc/rcm_4090_deploy/outputs/homog_label_fix_20261124_v5/homog_label_fix_20261124_v5_phase1_A/step_004000.pth
+模型加载完成 (type=dit_rectified_flow, epoch=3, train_loss=0.103753, val_loss=0.148062)
+  closed-loop step 1/1600, error=19516.634 um
+  closed-loop step 80/1600, error=17192.334 um
+  closed-loop step 160/1600, error=14794.138 um
+  closed-loop step 240/1600, error=12386.352 um
+  closed-loop step 320/1600, error=9992.084 um
+  closed-loop step 400/1600, error=7598.734 um
+  closed-loop step 480/1600, error=5196.404 um
+  closed-loop step 560/1600, error=2809.799 um
+  closed-loop step 640/1600, error=441.995 um
+  closed-loop step 720/1600, error=189.952 um
+  closed-loop step 800/1600, error=187.517 um
+  closed-loop step 880/1600, error=204.778 um
+  closed-loop step 960/1600, error=228.544 um
+  closed-loop step 1040/1600, error=196.996 um
+  closed-loop step 1120/1600, error=191.436 um
+  closed-loop step 1200/1600, error=155.479 um
+  closed-loop step 1280/1600, error=129.312 um
+  closed-loop step 1360/1600, error=151.354 um
+  closed-loop step 1440/1600, error=155.822 um
+  closed-loop step 1520/1600, error=188.503 um
+  closed-loop step 1600/1600, error=215.136 um
+{"time": "2026-11-27T15:20:14.116922+08:00", "experiment": "paper_baselines_v1", "stage": "episode_completed", "result": {"time": "2026-11-27T15:20:14.005913+08:00", "status": "completed", "method": "raw_v5", "job": {"id": "G02_s1926112702", "target_id": "G02", "target_robot_mm": [3.754675237099205, 8.6408992608693, 21.4258751265023], "seed": 1926112702}, "metrics": {"completed_cycles": 1600, "expected_cycles": 1600, "endpoint_um": 217.02185245771577, "last200_max_post_error_um": 223.75166547711572, "strict20um_pass": false, "endpoint_le20um": false, "first_enter20_post_cycle": null, "first_enter20_s": null, "terminal_hold_s": 0.0, "longest_hold_s": 0.0, "ten_second_hold": false, "last200_includes_final_post": true, "terminal_le20_cycles": 0, "longest_le20_cycles": 0, "path_length_mm": 22.064420955698147, "net_displacement_mm": 19.320207938739223, "actual_tip_speed_mm_s_mean": 0.2758052619462268, "actual_tip_speed_mm_s_max": 0.7412304416010715, "last200_actual_tip_speed_mm_s_max": 0.11952230124417683, "actual_ABC_velocity_abs_max": [4.248000000000002, 2.1002479924881365, 0.6176484355784745], "inference_ms_median": 37.60525299003348, "inference_ms_p95": 64.12751508760266, "inference_exceeds50ms_fraction": 0.245}, "model_checkpoint_sha256": "6cc389df3786f1f34c43cf65d6dc17fe910ab342fae8d84c8e37cea6a7db6c11", "model_path": "/home/him1/mujoco_bc/rcm_4090_deploy/outputs/homog_label_fix_20261124_v5/homog_label_fix_20261124_v5_phase1_A/step_004000.pth", "geometry_invalid_cycles": 0, "expected_cycles": 1600, "probe": false, "elapsed_s": 1385.087790880003, "eval_updates": 0, "simulation_only": true, "truth_setup_scoring_only": true, "seed_qualification": "paired target/environment seeds do not imply equal internal policy random draws", "rss_max_kib": 2758580, "cuda_peak_reserved_bytes": 350224384}, "command": ["/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/evaluate.py", "--method", "raw_v5", "--job", "G02_s1926112702"], "output": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1"}

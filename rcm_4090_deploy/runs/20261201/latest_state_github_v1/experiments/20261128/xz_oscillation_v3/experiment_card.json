@@ -1,0 +1,873 @@
+{
+  "time": "2026-11-28T20:07:45.427641+08:00",
+  "status": "frozen_before_new_teacher_execution",
+  "hypothesis": "Mixed legacy retention labels may teach near-target cycles; audit executed outcomes and matched actual velocities before any policy change.",
+  "init_checkpoint": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_quantization_recovery_v3/candidate2/checkpoint.pth",
+  "init_sha256": "dae7252fe5ee1af6a35d39974b395b674f9b6607175b8e6d984d5331812cd843",
+  "rejected_mask": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/xz_oscillation_v1/trained/checkpoint.pth",
+  "rejected_mask_used": false,
+  "targets": [
+    {
+      "task": {
+        "id": "E40",
+        "episode_index": 40,
+        "seed": 1040,
+        "regime": "T3",
+        "target_robot_mm": [
+          0.4367277917467681,
+          3.652696250194051,
+          23.605009145695448
+        ],
+        "target_world_mm": [
+          346.7111251543748,
+          -10.824024183615435,
+          371.35725739137047
+        ],
+        "initial_state_si": [
+          0.018810705738879198,
+          0.08616229754890467,
+          0.019858072541690124
+        ],
+        "goal_state_si": [
+          0.01849937731040504,
+          0.08672813134099054,
+          0.019889943026902168
+        ],
+        "initial_error_um": 35.423806823122376,
+        "abc_offset_sign": [
+          1,
+          -1,
+          -1
+        ],
+        "min_development_distance_um": 416.7194413864799
+      },
+      "role": "training_only"
+    },
+    {
+      "task": {
+        "id": "E42",
+        "episode_index": 42,
+        "seed": 1042,
+        "regime": "T3",
+        "target_robot_mm": [
+          -2.9397154279549578,
+          8.360724108675214,
+          21.867631686235832
+        ],
+        "target_world_mm": [
+          350.47016467398396,
+          -14.20046740331716,
+          374.6819571737403
+        ],
+        "initial_state_si": [
+          -0.13439579508167637,
+          -0.12136996120087193,
+          0.01961773289038897
+        ],
+        "goal_state_si": [
+          -0.13363112045378228,
+          -0.12198000789850152,
+          0.0195952738908368
+        ],
+        "initial_error_um": 31.591609979501445,
+        "abc_offset_sign": [
+          -1,
+          1,
+          1
+        ],
+        "min_development_distance_um": 997.4996301375694
+      },
+      "role": "training_only"
+    }
+  ],
+  "teacher_specs": [
+    {
+      "id": "E40_C-15_approaching",
+      "family": "E40_C-15",
+      "target": "E40",
+      "role": "training_diagnostic_only",
+      "side": "below",
+      "level_um": 15,
+      "requested_incoming": "approaching",
+      "initial_C_offset_m": -1.9919878456915933e-05,
+      "initial_AB_offset_rad": [
+        0.0,
+        0.0
+      ],
+      "prefix_actions_deg_deg_mm": [
+        [
+          0.0,
+          0.0,
+          0.0035253906140321183
+        ],
+        [
+          0.0,
+          0.0,
+          0.0035253906140321183
+        ]
+      ],
+      "teacher_steps": 240,
+      "setup_compensation_m": 4.919878456915934e-06,
+      "teacher": "unchanged_v3_quantized",
+      "history": "continuous_two_prefix_plus_240_teacher"
+    },
+    {
+      "id": "E40_C-15_receding",
+      "family": "E40_C-15",
+      "target": "E40",
+      "role": "training_diagnostic_only",
+      "side": "below",
+      "level_um": 15,
+      "requested_incoming": "receding",
+      "initial_C_offset_m": -1.0080121543084064e-05,
+      "initial_AB_offset_rad": [
+        0.0,
+        0.0
+      ],
+      "prefix_actions_deg_deg_mm": [
+        [
+          0.0,
+          0.0,
+          -0.0035253906140321183
+        ],
+        [
+          0.0,
+          0.0,
+          -0.0035253906140321183
+        ]
+      ],
+      "teacher_steps": 240,
+      "setup_compensation_m": -4.919878456915934e-06,
+      "teacher": "unchanged_v3_quantized",
+      "history": "continuous_two_prefix_plus_240_teacher"
+    },
+    {
+      "id": "E40_C-15_stationary",
+      "family": "E40_C-15",
+      "target": "E40",
+      "role": "training_diagnostic_only",
+      "side": "below",
+      "level_um": 15,
+      "requested_incoming": "stationary",
+      "initial_C_offset_m": -1.4999999999999999e-05,
+      "initial_AB_offset_rad": [
+        0.0,
+        0.0
+      ],
+      "prefix_actions_deg_deg_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "teacher_steps": 240,
+      "setup_compensation_m": 0.0,
+      "teacher": "unchanged_v3_quantized",
+      "history": "continuous_two_prefix_plus_240_teacher"
+    },
+    {
+      "id": "E40_C-50_approaching",
+      "family": "E40_C-50",
+      "target": "E40",
+      "role": "training_diagnostic_only",
+      "side": "below",
+      "level_um": 50,
+      "requested_incoming": "approaching",
+      "initial_C_offset_m": -5.491987845691593e-05,
+      "initial_AB_offset_rad": [
+        0.0,
+        0.0
+      ],
+      "prefix_actions_deg_deg_mm": [
+        [
+          0.0,
+          0.0,
+          0.0035253906140321183
+        ],
+        [
+          0.0,
+          0.0,
+          0.0035253906140321183
+        ]
+      ],
+      "teacher_steps": 240,
+      "setup_compensation_m": 4.919878456915934e-06,
+      "teacher": "unchanged_v3_quantized",
+      "history": "continuous_two_prefix_plus_240_teacher"
+    },
+    {
+      "id": "E40_C-50_receding",
+      "family": "E40_C-50",
+      "target": "E40",
+      "role": "training_diagnostic_only",
+      "side": "below",
+      "level_um": 50,
+      "requested_incoming": "receding",
+      "initial_C_offset_m": -4.5080121543084064e-05,
+      "initial_AB_offset_rad": [
+        0.0,
+        0.0
+      ],
+      "prefix_actions_deg_deg_mm": [
+        [
+          0.0,
+          0.0,
+          -0.0035253906140321183
+        ],
+        [
+          0.0,
+          0.0,
+          -0.0035253906140321183
+        ]
+      ],
+      "teacher_steps": 240,
+      "setup_compensation_m": -4.919878456915934e-06,
+      "teacher": "unchanged_v3_quantized",
+      "history": "continuous_two_prefix_plus_240_teacher"
+    },
+    {
+      "id": "E40_C-50_stationary",
+      "family": "E40_C-50",
+      "target": "E40",
+      "role": "training_diagnostic_only",
+      "side": "below",
+      "level_um": 50,
+      "requested_incoming": "stationary",
+      "initial_C_offset_m": -4.9999999999999996e-05,
+      "initial_AB_offset_rad": [
+        0.0,
+        0.0
+      ],
+      "prefix_actions_deg_deg_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "teacher_steps": 240,
+      "setup_compensation_m": 0.0,
+      "teacher": "unchanged_v3_quantized",
+      "history": "continuous_two_prefix_plus_240_teacher"
+    },
+    {
+      "id": "E40_C+15_approaching",
+      "family": "E40_C+15",
+      "target": "E40",
+      "role": "training_diagnostic_only",
+      "side": "above",
+      "level_um": 15,
+      "requested_incoming": "approaching",
+      "initial_C_offset_m": 1.9919878456915933e-05,
+      "initial_AB_offset_rad": [
+        0.0,
+        0.0
+      ],
+      "prefix_actions_deg_deg_mm": [
+        [
+          0.0,
+          0.0,
+          -0.0035253906140321183
+        ],
+        [
+          0.0,
+          0.0,
+          -0.0035253906140321183
+        ]
+      ],
+      "teacher_steps": 240,
+      "setup_compensation_m": -4.919878456915934e-06,
+      "teacher": "unchanged_v3_quantized",
+      "history": "continuous_two_prefix_plus_240_teacher"
+    },
+    {
+      "id": "E40_C+15_receding",
+      "family": "E40_C+15",
+      "target": "E40",
+      "role": "training_diagnostic_only",
+      "side": "above",
+      "level_um": 15,
+      "requested_incoming": "receding",
+      "initial_C_offset_m": 1.0080121543084064e-05,
+      "initial_AB_offset_rad": [
+        0.0,
+        0.0
+      ],
+      "prefix_actions_deg_deg_mm": [
+        [
+          0.0,
+          0.0,
+          0.0035253906140321183
+        ],
+        [
+          0.0,
+          0.0,
+          0.0035253906140321183
+        ]
+      ],
+      "teacher_steps": 240,
+      "setup_compensation_m": 4.919878456915934e-06,
+      "teacher": "unchanged_v3_quantized",
+      "history": "continuous_two_prefix_plus_240_teacher"
+    },
+    {
+      "id": "E40_C+15_stationary",
+      "family": "E40_C+15",
+      "target": "E40",
+      "role": "training_diagnostic_only",
+      "side": "above",
+      "level_um": 15,
+      "requested_incoming": "stationary",
+      "initial_C_offset_m": 1.4999999999999999e-05,
+      "initial_AB_offset_rad": [
+        0.0,
+        0.0
+      ],
+      "prefix_actions_deg_deg_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "teacher_steps": 240,
+      "setup_compensation_m": 0.0,
+      "teacher": "unchanged_v3_quantized",
+      "history": "continuous_two_prefix_plus_240_teacher"
+    },
+    {
+      "id": "E40_C+50_approaching",
+      "family": "E40_C+50",
+      "target": "E40",
+      "role": "training_diagnostic_only",
+      "side": "above",
+      "level_um": 50,
+      "requested_incoming": "approaching",
+      "initial_C_offset_m": 5.491987845691593e-05,
+      "initial_AB_offset_rad": [
+        0.0,
+        0.0
+      ],
+      "prefix_actions_deg_deg_mm": [
+        [
+          0.0,
+          0.0,
+          -0.0035253906140321183
+        ],
+        [
+          0.0,
+          0.0,
+          -0.0035253906140321183
+        ]
+      ],
+      "teacher_steps": 240,
+      "setup_compensation_m": -4.919878456915934e-06,
+      "teacher": "unchanged_v3_quantized",
+      "history": "continuous_two_prefix_plus_240_teacher"
+    },
+    {
+      "id": "E40_C+50_receding",
+      "family": "E40_C+50",
+      "target": "E40",
+      "role": "training_diagnostic_only",
+      "side": "above",
+      "level_um": 50,
+      "requested_incoming": "receding",
+      "initial_C_offset_m": 4.5080121543084064e-05,
+      "initial_AB_offset_rad": [
+        0.0,
+        0.0
+      ],
+      "prefix_actions_deg_deg_mm": [
+        [
+          0.0,
+          0.0,
+          0.0035253906140321183
+        ],
+        [
+          0.0,
+          0.0,
+          0.0035253906140321183
+        ]
+      ],
+      "teacher_steps": 240,
+      "setup_compensation_m": 4.919878456915934e-06,
+      "teacher": "unchanged_v3_quantized",
+      "history": "continuous_two_prefix_plus_240_teacher"
+    },
+    {
+      "id": "E40_C+50_stationary",
+      "family": "E40_C+50",
+      "target": "E40",
+      "role": "training_diagnostic_only",
+      "side": "above",
+      "level_um": 50,
+      "requested_incoming": "stationary",
+      "initial_C_offset_m": 4.9999999999999996e-05,
+      "initial_AB_offset_rad": [
+        0.0,
+        0.0
+      ],
+      "prefix_actions_deg_deg_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "teacher_steps": 240,
+      "setup_compensation_m": 0.0,
+      "teacher": "unchanged_v3_quantized",
+      "history": "continuous_two_prefix_plus_240_teacher"
+    },
+    {
+      "id": "E42_C-15_approaching",
+      "family": "E42_C-15",
+      "target": "E42",
+      "role": "training_diagnostic_only",
+      "side": "below",
+      "level_um": 15,
+      "requested_incoming": "approaching",
+      "initial_C_offset_m": -1.9919878456915933e-05,
+      "initial_AB_offset_rad": [
+        0.0,
+        0.0
+      ],
+      "prefix_actions_deg_deg_mm": [
+        [
+          0.0,
+          0.0,
+          0.0035253906140321183
+        ],
+        [
+          0.0,
+          0.0,
+          0.0035253906140321183
+        ]
+      ],
+      "teacher_steps": 240,
+      "setup_compensation_m": 4.919878456915934e-06,
+      "teacher": "unchanged_v3_quantized",
+      "history": "continuous_two_prefix_plus_240_teacher"
+    },
+    {
+      "id": "E42_C-15_receding",
+      "family": "E42_C-15",
+      "target": "E42",
+      "role": "training_diagnostic_only",
+      "side": "below",
+      "level_um": 15,
+      "requested_incoming": "receding",
+      "initial_C_offset_m": -1.0080121543084064e-05,
+      "initial_AB_offset_rad": [
+        0.0,
+        0.0
+      ],
+      "prefix_actions_deg_deg_mm": [
+        [
+          0.0,
+          0.0,
+          -0.0035253906140321183
+        ],
+        [
+          0.0,
+          0.0,
+          -0.0035253906140321183
+        ]
+      ],
+      "teacher_steps": 240,
+      "setup_compensation_m": -4.919878456915934e-06,
+      "teacher": "unchanged_v3_quantized",
+      "history": "continuous_two_prefix_plus_240_teacher"
+    },
+    {
+      "id": "E42_C-15_stationary",
+      "family": "E42_C-15",
+      "target": "E42",
+      "role": "training_diagnostic_only",
+      "side": "below",
+      "level_um": 15,
+      "requested_incoming": "stationary",
+      "initial_C_offset_m": -1.4999999999999999e-05,
+      "initial_AB_offset_rad": [
+        0.0,
+        0.0
+      ],
+      "prefix_actions_deg_deg_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "teacher_steps": 240,
+      "setup_compensation_m": 0.0,
+      "teacher": "unchanged_v3_quantized",
+      "history": "continuous_two_prefix_plus_240_teacher"
+    },
+    {
+      "id": "E42_C-50_approaching",
+      "family": "E42_C-50",
+      "target": "E42",
+      "role": "training_diagnostic_only",
+      "side": "below",
+      "level_um": 50,
+      "requested_incoming": "approaching",
+      "initial_C_offset_m": -5.491987845691593e-05,
+      "initial_AB_offset_rad": [
+        0.0,
+        0.0
+      ],
+      "prefix_actions_deg_deg_mm": [
+        [
+          0.0,
+          0.0,
+          0.0035253906140321183
+        ],
+        [
+          0.0,
+          0.0,
+          0.0035253906140321183
+        ]
+      ],
+      "teacher_steps": 240,
+      "setup_compensation_m": 4.919878456915934e-06,
+      "teacher": "unchanged_v3_quantized",
+      "history": "continuous_two_prefix_plus_240_teacher"
+    },
+    {
+      "id": "E42_C-50_receding",
+      "family": "E42_C-50",
+      "target": "E42",
+      "role": "training_diagnostic_only",
+      "side": "below",
+      "level_um": 50,
+      "requested_incoming": "receding",
+      "initial_C_offset_m": -4.5080121543084064e-05,
+      "initial_AB_offset_rad": [
+        0.0,
+        0.0
+      ],
+      "prefix_actions_deg_deg_mm": [
+        [
+          0.0,
+          0.0,
+          -0.0035253906140321183
+        ],
+        [
+          0.0,
+          0.0,
+          -0.0035253906140321183
+        ]
+      ],
+      "teacher_steps": 240,
+      "setup_compensation_m": -4.919878456915934e-06,
+      "teacher": "unchanged_v3_quantized",
+      "history": "continuous_two_prefix_plus_240_teacher"
+    },
+    {
+      "id": "E42_C-50_stationary",
+      "family": "E42_C-50",
+      "target": "E42",
+      "role": "training_diagnostic_only",
+      "side": "below",
+      "level_um": 50,
+      "requested_incoming": "stationary",
+      "initial_C_offset_m": -4.9999999999999996e-05,
+      "initial_AB_offset_rad": [
+        0.0,
+        0.0
+      ],
+      "prefix_actions_deg_deg_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "teacher_steps": 240,
+      "setup_compensation_m": 0.0,
+      "teacher": "unchanged_v3_quantized",
+      "history": "continuous_two_prefix_plus_240_teacher"
+    },
+    {
+      "id": "E42_C+15_approaching",
+      "family": "E42_C+15",
+      "target": "E42",
+      "role": "training_diagnostic_only",
+      "side": "above",
+      "level_um": 15,
+      "requested_incoming": "approaching",
+      "initial_C_offset_m": 1.9919878456915933e-05,
+      "initial_AB_offset_rad": [
+        0.0,
+        0.0
+      ],
+      "prefix_actions_deg_deg_mm": [
+        [
+          0.0,
+          0.0,
+          -0.0035253906140321183
+        ],
+        [
+          0.0,
+          0.0,
+          -0.0035253906140321183
+        ]
+      ],
+      "teacher_steps": 240,
+      "setup_compensation_m": -4.919878456915934e-06,
+      "teacher": "unchanged_v3_quantized",
+      "history": "continuous_two_prefix_plus_240_teacher"
+    },
+    {
+      "id": "E42_C+15_receding",
+      "family": "E42_C+15",
+      "target": "E42",
+      "role": "training_diagnostic_only",
+      "side": "above",
+      "level_um": 15,
+      "requested_incoming": "receding",
+      "initial_C_offset_m": 1.0080121543084064e-05,
+      "initial_AB_offset_rad": [
+        0.0,
+        0.0
+      ],
+      "prefix_actions_deg_deg_mm": [
+        [
+          0.0,
+          0.0,
+          0.0035253906140321183
+        ],
+        [
+          0.0,
+          0.0,
+          0.0035253906140321183
+        ]
+      ],
+      "teacher_steps": 240,
+      "setup_compensation_m": 4.919878456915934e-06,
+      "teacher": "unchanged_v3_quantized",
+      "history": "continuous_two_prefix_plus_240_teacher"
+    },
+    {
+      "id": "E42_C+15_stationary",
+      "family": "E42_C+15",
+      "target": "E42",
+      "role": "training_diagnostic_only",
+      "side": "above",
+      "level_um": 15,
+      "requested_incoming": "stationary",
+      "initial_C_offset_m": 1.4999999999999999e-05,
+      "initial_AB_offset_rad": [
+        0.0,
+        0.0
+      ],
+      "prefix_actions_deg_deg_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "teacher_steps": 240,
+      "setup_compensation_m": 0.0,
+      "teacher": "unchanged_v3_quantized",
+      "history": "continuous_two_prefix_plus_240_teacher"
+    },
+    {
+      "id": "E42_C+50_approaching",
+      "family": "E42_C+50",
+      "target": "E42",
+      "role": "training_diagnostic_only",
+      "side": "above",
+      "level_um": 50,
+      "requested_incoming": "approaching",
+      "initial_C_offset_m": 5.491987845691593e-05,
+      "initial_AB_offset_rad": [
+        0.0,
+        0.0
+      ],
+      "prefix_actions_deg_deg_mm": [
+        [
+          0.0,
+          0.0,
+          -0.0035253906140321183
+        ],
+        [
+          0.0,
+          0.0,
+          -0.0035253906140321183
+        ]
+      ],
+      "teacher_steps": 240,
+      "setup_compensation_m": -4.919878456915934e-06,
+      "teacher": "unchanged_v3_quantized",
+      "history": "continuous_two_prefix_plus_240_teacher"
+    },
+    {
+      "id": "E42_C+50_receding",
+      "family": "E42_C+50",
+      "target": "E42",
+      "role": "training_diagnostic_only",
+      "side": "above",
+      "level_um": 50,
+      "requested_incoming": "receding",
+      "initial_C_offset_m": 4.5080121543084064e-05,
+      "initial_AB_offset_rad": [
+        0.0,
+        0.0
+      ],
+      "prefix_actions_deg_deg_mm": [
+        [
+          0.0,
+          0.0,
+          0.0035253906140321183
+        ],
+        [
+          0.0,
+          0.0,
+          0.0035253906140321183
+        ]
+      ],
+      "teacher_steps": 240,
+      "setup_compensation_m": 4.919878456915934e-06,
+      "teacher": "unchanged_v3_quantized",
+      "history": "continuous_two_prefix_plus_240_teacher"
+    },
+    {
+      "id": "E42_C+50_stationary",
+      "family": "E42_C+50",
+      "target": "E42",
+      "role": "training_diagnostic_only",
+      "side": "above",
+      "level_um": 50,
+      "requested_incoming": "stationary",
+      "initial_C_offset_m": 4.9999999999999996e-05,
+      "initial_AB_offset_rad": [
+        0.0,
+        0.0
+      ],
+      "prefix_actions_deg_deg_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "teacher_steps": 240,
+      "setup_compensation_m": 0.0,
+      "teacher": "unchanged_v3_quantized",
+      "history": "continuous_two_prefix_plus_240_teacher"
+    }
+  ],
+  "teacher_execution": {
+    "episodes": 24,
+    "cycles": 240,
+    "prefix_cycles": 2,
+    "period_s": 0.05,
+    "inner_steps": 25,
+    "tau_s": 0.04,
+    "parallel": 4,
+    "per_episode_timeout_s": 600,
+    "truth": "offline diagnostics only; actions use existing measured geometry teacher, never a candidate inference path"
+  },
+  "matching": {
+    "error_vector_max_um": 1.0,
+    "sign_deadband_um": 0.25,
+    "moving_radial_min_um_s": 1.0,
+    "stationary_step_max_um": 1e-06,
+    "groups": "same target and signed C offset; all three measured incoming motion classes; paired whole families never split across training and validation"
+  },
+  "teacher_label_validity": {
+    "reach": "all 24 complete 240 ticks and last200 max 3D error <=5um",
+    "settle": "all 24 last200 max displacement <=0.35um and last3 encoder transitions stationary",
+    "matching": "all 8 families satisfy signed error and actual incoming motion criteria",
+    "reason": "Braking/settling supervision must execute into a stable terminal neighborhood for every prespecified motion family. Smaller persistent cycles remain documented feasible behavior, not silently called settled.",
+    "scope": "gate for this complete matched-label proposal, not proof no valid subset exists"
+  },
+  "conditional_candidate": {
+    "change": "training sampling only: remove legacy v2 axial-retention labels; retain v3 recovery and sample validated new matched teacher sequences; preserve velocity and all existing history",
+    "condition": "teacher_label_validity passes in full; otherwise no speculative fit",
+    "updates": 600,
+    "batch": 12,
+    "lr": 1e-05,
+    "seed": 20261128,
+    "optimizer": "AdamW weight_decay1e-4 grad_clip1",
+    "loss": "first +0.02 sequence +0.002 RF, frozen original scales",
+    "inference": "unchanged original 6-block DiT, 4 RF steps, fixed noise, current/previous OCT, actual velocity and previous action; no stopping/filtering/geometry/truth",
+    "offline_gate": "finite complete 600 updates and unchanged inference/input checks only; pool MSE diagnostic, not a post-hoc veto",
+    "validation": "new whole families disjoint from fitting; original branches diagnostic only because warm start saw them",
+    "training_runs": 1,
+    "retries": 0
+  },
+  "protocol": {
+    "jobs": [
+      "G00_s1926112701",
+      "G00_s1926112702",
+      "G06_s1926112701",
+      "G06_s1926112702",
+      "G07_s1926112701",
+      "G07_s1926112702"
+    ],
+    "cycles": 240,
+    "baseline_rerun": true,
+    "matched_forks": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/frozen_plan.json"
+  },
+  "closed_loop_acceptance": {
+    "last200": "all six max 3D <=20um",
+    "endpoint": "each <=baseline+1um",
+    "approach": "each sustained <=20um no more than5 cycles later than baseline",
+    "oscillation": "aggregate last200 mean displacement and X/Z ranges improve >=25%",
+    "surface": "separate descriptive proxy, not an additional rejection gate",
+    "strict_success": "report endpoint<=0.35um and3 stationary ticks separately"
+  },
+  "no_training_evaluation_overlap": "No G or E41 observations, labels, scales or forks used for data diagnosis/fitting. G starts reserved for paired evaluation. New diagnostic families are all training-side; any later offline holdout is family-disjoint and not a blind target generalization test.",
+  "candidate_teacher": "one_tick_motor_preview + 0.25*step_squared",
+  "parent": "runs/20261128/xz_oscillation_v2",
+  "pilot_ids": [
+    "E40_C+50_stationary",
+    "E42_C+50_stationary"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "time": "2026-11-27T14:44:34.800066+08:00",
+  "command": [
+    "gnome-terminal",
+    "--window",
+    "--title=Paper DP and FlowPolicy official-core train then20loops",
+    "--working-directory=/home/him1/mujoco_bc/rcm_4090_deploy",
+    "--",
+    "bash",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/launch_train.sh",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/train_startup_1795761874637911678.fifo",
+    "--methods",
+    "flow_policy"
+  ],
+  "returncode": 0,
+  "stdout": "",
+  "stderr": "",
+  "events": [
+    {
+      "stage": "pipeline_actual_start",
+      "time": "2026-11-27T14:44:34.828581+08:00",
+      "pid": 391679,
+      "ppid": 391675,
+      "methods": [
+        "flow_policy"
+      ],
+      "resume": false
+    },
+    {
+      "stage": "first_optimizer_update",
+      "method": "flow_policy",
+      "pid": 391693,
+      "step": 1,
+      "time": "2026-11-27T14:44:47.546950+08:00",
+      "loss": 0.00010627631490933709,
+      "parameter_count": 289368856
+    }
+  ]
+}

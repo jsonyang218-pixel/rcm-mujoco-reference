@@ -1,0 +1,8 @@
+Warning: wandb not available, logging will be local only
+{"event_id": "1795850165998254273-424936-35465f765378acf5", "time": "2026-11-28T15:16:05.998281+08:00", "experiment": "nearfield_matched_surface_v1", "stage": "episode_failed_or_interrupted", "result": {"time": "2026-11-28T15:16:05.996493+08:00", "status": "failed_or_incomplete", "method": "diffusion_policy", "job": "G02_s1926112702", "probe": false, "error": "TimeoutError('stop requested')", "traceback": "Traceback (most recent call last):\n  File \"/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py\", line 624, in run_episode\n    raise TimeoutError(\"stop requested\")\nTimeoutError: stop requested\n", "saved_cycles": 3, "expected_cycles": 240, "included_in_original_denominator": true, "elapsed_s": 34.457908220007084}, "command": ["/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py", "--method", "diffusion_policy", "--job", "G02_s1926112702"], "output": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1"}
+Traceback (most recent call last):
+  File "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py", line 844, in <module>
+    run_episode(arguments.method, arguments.job, arguments.probe)
+  File "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v1/evaluate.py", line 624, in run_episode
+    raise TimeoutError("stop requested")
+TimeoutError: stop requested

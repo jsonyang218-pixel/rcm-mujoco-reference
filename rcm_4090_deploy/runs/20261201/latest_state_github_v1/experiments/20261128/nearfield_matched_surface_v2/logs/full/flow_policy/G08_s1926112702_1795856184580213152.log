@@ -1,0 +1,12 @@
+[FlowUnetHybridPointcloudPolicy] use_pc_color: False
+[FlowUnetHybridPointcloudPolicy] pointnet_type: mlp
+----------------------------------
+Class name: FlowPolicy
+  Number of parameters: 289.3688M
+   _dummy_variable: 0.0000M (0.00%)
+   obs_encoder: 11.1765M (3.86%)
+   model: 278.1923M (96.14%)
+   mask_generator: 0.0000M (0.00%)
+----------------------------------
+Warning: wandb not available, logging will be local only
+{"event_id": "1795856358548177366-434261-96e64358056ffcf0", "time": "2026-11-28T16:59:18.548217+08:00", "experiment": "nearfield_matched_surface_v2", "stage": "episode_completed", "result": {"method": "flow_policy", "job": "G08_s1926112702", "probe": false, "metrics": {"completed_cycles": 240, "expected_cycles": 240, "endpoint_um": 31.797435333870776, "last200_max_post_error_um": 87.13568759550472, "last200_includes_final_post": true, "target_success": false, "surface_success": false, "joint_success": false, "initial_was_outside_posterior_proxy": false, "post_outside_posterior_proxy_cycles": 105, "post_outside_posterior_proxy_max_depth_um": 32.30546213774475, "post_minimum_inside_clearance_lower_bound_mm": 0.0006858969451833397, "inner_2ms_samples": 6000, "inner_2ms_outside_posterior_proxy_samples": 2593, "inner_2ms_outside_posterior_proxy_max_depth_um": 32.30546237571781, "inference_wall_ms_median": 55.174592533148825, "inference_wall_ms_p95": 77.8601391124539, "inference_wall_ms_max": 587.4502040678635, "inference_over_50ms_fraction": 0.6625, "actual_tip_xyz_match_max_mm": 2.4868995751603507e-10, "elapsed_s": 172.49974153691437, "rss_max_kib": 3097108}}, "command": ["/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2/evaluate.py", "--method", "flow_policy", "--job", "G08_s1926112702"], "output": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/nearfield_matched_surface_v2"}

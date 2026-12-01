@@ -1,0 +1,842 @@
+[
+  {
+    "kind": "v3_quantized_teacher",
+    "target": "E40",
+    "indices": [
+      1529,
+      2,
+      1474
+    ],
+    "episodes": [
+      "E40_lateral75_A+1_B+1",
+      "E40_lateral20_A-1_B+0",
+      "E40_lateral75_A+1_B-1"
+    ],
+    "max_error_vector_gap_um": 0.2842432814466282,
+    "members": [
+      {
+        "index": 1529,
+        "source": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_quantization_recovery_v3/data/E40_lateral75_A+1_B+1",
+        "episode": "E40_lateral75_A+1_B+1",
+        "target": "E40",
+        "kind": "v3_quantized_teacher",
+        "pre_observation": 12,
+        "teacher_step": 10,
+        "motion": "stationary",
+        "metadata_motion": "settled",
+        "signed_OCT_um": [
+          -2.8501669876277447,
+          0.1810773101169616,
+          0.33319712383672595
+        ],
+        "true_error_um": 2.860961924080758,
+        "velocity_si": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "incoming_world_speed_um_s": 0.0,
+        "incoming_radial_um_s": 0.0,
+        "accepted_action": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "raw_action": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "quantized_target": [
+          585,
+          1902088,
+          2162948,
+          0
+        ],
+        "encoder_before": [
+          585,
+          1902088,
+          2162948,
+          0
+        ],
+        "encoder_after": [
+          585,
+          1902088,
+          2162948,
+          0
+        ],
+        "executed_step_xyz_um": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "executed_step_um": 0.0,
+        "post_error_um": 2.860961924080758,
+        "post_speed_um_s": 0.0,
+        "decelerated": false,
+        "future16_max_error_um": 2.860961924080758,
+        "future16_final_error_um": 2.860961924080758,
+        "near20": true
+      },
+      {
+        "index": 2,
+        "source": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_quantization_recovery_v3/data/E40_lateral20_A-1_B+0",
+        "episode": "E40_lateral20_A-1_B+0",
+        "target": "E40",
+        "kind": "v3_quantized_teacher",
+        "pre_observation": 4,
+        "teacher_step": 2,
+        "motion": "approaching",
+        "metadata_motion": "approaching",
+        "signed_OCT_um": [
+          -2.8619342483580112,
+          0.06271636084420606,
+          0.32729122904129326
+        ],
+        "true_error_um": 2.8581197167507755,
+        "velocity_si": [
+          0.003141592653589792,
+          0.0,
+          0.0
+        ],
+        "incoming_world_speed_um_s": 74.17000524410665,
+        "incoming_radial_um_s": -74.16996967105685,
+        "accepted_action": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "raw_action": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "quantized_target": [
+          587,
+          1902115,
+          2162948,
+          0
+        ],
+        "encoder_before": [
+          585,
+          1902115,
+          2162948,
+          0
+        ],
+        "encoder_after": [
+          586,
+          1902115,
+          2162948,
+          0
+        ],
+        "executed_step_xyz_um": [
+          -0.004941303075156611,
+          0.7415745832535237,
+          0.01271573324856945
+        ],
+        "executed_step_um": 0.7417000531722825,
+        "post_error_um": 2.116420231260336,
+        "post_speed_um_s": 14.83400106344565,
+        "decelerated": true,
+        "future16_max_error_um": 2.116420231260336,
+        "future16_final_error_um": 1.374721405965704,
+        "near20": true
+      },
+      {
+        "index": 1474,
+        "source": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_quantization_recovery_v3/data/E40_lateral75_A+1_B-1",
+        "episode": "E40_lateral75_A+1_B-1",
+        "target": "E40",
+        "kind": "v3_quantized_teacher",
+        "pre_observation": 6,
+        "teacher_step": 4,
+        "motion": "retreating",
+        "metadata_motion": "receding",
+        "signed_OCT_um": [
+          -2.8489886317402124,
+          0.3448535571806133,
+          0.29527160222642124
+        ],
+        "true_error_um": 2.873818459548817,
+        "velocity_si": [
+          -0.0006283185307179306,
+          0.0008936643117965493,
+          0.0
+        ],
+        "incoming_world_speed_um_s": 25.997116857047285,
+        "incoming_radial_um_s": 12.524287445775744,
+        "accepted_action": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "raw_action": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "quantized_target": [
+          585,
+          1902143,
+          2162948,
+          0
+        ],
+        "encoder_before": [
+          585,
+          1902051,
+          2162948,
+          0
+        ],
+        "encoder_after": [
+          585,
+          1902117,
+          2162948,
+          0
+        ],
+        "executed_step_xyz_um": [
+          -0.26635578137756966,
+          0.0008644906799304408,
+          -0.15396493131447642
+        ],
+        "executed_step_um": 0.3076545947845779,
+        "post_error_um": 2.8581295511913813,
+        "post_speed_um_s": 6.153091895691558,
+        "decelerated": true,
+        "future16_max_error_um": 2.8610232300554523,
+        "future16_final_error_um": 2.8610232300554523,
+        "near20": true
+      }
+    ],
+    "interpretation": "Spatially matched observational segments; different anchors/backend residuals may remain. Same action need not imply same movement. Not a causal velocity intervention."
+  },
+  {
+    "kind": "v3_quantized_teacher",
+    "target": "E42",
+    "indices": [
+      2263,
+      2599,
+      2258
+    ],
+    "episodes": [
+      "E42_lateral20_A+1_B-1",
+      "E42_lateral35_A-1_B+1",
+      "E42_lateral20_A+1_B-1"
+    ],
+    "max_error_vector_gap_um": 0.4998052036923927,
+    "members": [
+      {
+        "index": 2263,
+        "source": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_quantization_recovery_v3/data/E42_lateral20_A+1_B-1",
+        "episode": "E42_lateral20_A+1_B-1",
+        "target": "E42",
+        "kind": "v3_quantized_teacher",
+        "pre_observation": 11,
+        "teacher_step": 9,
+        "motion": "stationary",
+        "metadata_motion": "settled",
+        "signed_OCT_um": [
+          -3.0673181172460318,
+          -1.1639832518994808,
+          0.6383167346939445
+        ],
+        "true_error_um": 3.309027282031545,
+        "velocity_si": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "incoming_world_speed_um_s": 0.0,
+        "incoming_radial_um_s": 0.0,
+        "accepted_action": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "raw_action": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "quantized_target": [
+          -4258,
+          891757,
+          2144142,
+          0
+        ],
+        "encoder_before": [
+          -4258,
+          891757,
+          2144142,
+          0
+        ],
+        "encoder_after": [
+          -4258,
+          891757,
+          2144142,
+          0
+        ],
+        "executed_step_xyz_um": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "executed_step_um": 0.0,
+        "post_error_um": 3.309027282031545,
+        "post_speed_um_s": 0.0,
+        "decelerated": false,
+        "future16_max_error_um": 3.309027282031545,
+        "future16_final_error_um": 3.309027282031545,
+        "near20": true
+      },
+      {
+        "index": 2599,
+        "source": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_quantization_recovery_v3/data/E42_lateral35_A-1_B+1",
+        "episode": "E42_lateral35_A-1_B+1",
+        "target": "E42",
+        "kind": "v3_quantized_teacher",
+        "pre_observation": 4,
+        "teacher_step": 2,
+        "motion": "approaching",
+        "metadata_motion": "approaching",
+        "signed_OCT_um": [
+          -3.1266461592167616,
+          -1.4816310722380877,
+          0.5733738653361797
+        ],
+        "true_error_um": 3.4630685266828873,
+        "velocity_si": [
+          0.0025132741228717226,
+          -0.0034119206415936243,
+          0.0
+        ],
+        "incoming_world_speed_um_s": 97.75772311402754,
+        "incoming_radial_um_s": -87.1736824067577,
+        "accepted_action": [
+          0.008001393930909774,
+          -0.004066399928326478,
+          2.6055499058192104e-05
+        ],
+        "raw_action": [
+          0.008001393930909774,
+          -0.004066399928326478,
+          2.6055499058192104e-05
+        ],
+        "quantized_target": [
+          -4256,
+          891518,
+          2144142,
+          0
+        ],
+        "encoder_before": [
+          -4258,
+          891824,
+          2144142,
+          0
+        ],
+        "encoder_after": [
+          -4256,
+          891606,
+          2144142,
+          0
+        ],
+        "executed_step_xyz_um": [
+          0.9220983431532659,
+          1.4282541787533631,
+          0.5927260094154008
+        ],
+        "executed_step_um": 1.8004164728778584,
+        "post_error_um": 1.731574929698023,
+        "post_speed_um_s": 36.00832945755717,
+        "decelerated": true,
+        "future16_max_error_um": 1.731574929698023,
+        "future16_final_error_um": 1.6567467578402322,
+        "near20": true
+      },
+      {
+        "index": 2258,
+        "source": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_quantization_recovery_v3/data/E42_lateral20_A+1_B-1",
+        "episode": "E42_lateral20_A+1_B-1",
+        "target": "E42",
+        "kind": "v3_quantized_teacher",
+        "pre_observation": 6,
+        "teacher_step": 4,
+        "motion": "retreating",
+        "metadata_motion": "receding",
+        "signed_OCT_um": [
+          -3.072744468227029,
+          -0.9903046302497387,
+          0.6475235568359494
+        ],
+        "true_error_um": 3.2576025073312858,
+        "velocity_si": [
+          -0.0006283185307182082,
+          0.0002903121197928016,
+          0.0
+        ],
+        "incoming_world_speed_um_s": 15.463619432971575,
+        "incoming_radial_um_s": 15.395984092730359,
+        "accepted_action": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "raw_action": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "quantized_target": [
+          -4258,
+          891757,
+          2144142,
+          0
+        ],
+        "encoder_before": [
+          -4258,
+          891731,
+          2144142,
+          0
+        ],
+        "encoder_after": [
+          -4258,
+          891749,
+          2144142,
+          0
+        ],
+        "executed_step_xyz_um": [
+          -0.07060801402758443,
+          -0.004481622180918521,
+          -0.06316683248996924
+        ],
+        "executed_step_um": 0.09484527035708155,
+        "post_error_um": 3.292682777440241,
+        "post_speed_um_s": 1.896905407141631,
+        "decelerated": true,
+        "future16_max_error_um": 3.309027282031545,
+        "future16_final_error_um": 3.309027282031545,
+        "near20": true
+      }
+    ],
+    "interpretation": "Spatially matched observational segments; different anchors/backend residuals may remain. Same action need not imply same movement. Not a causal velocity intervention."
+  },
+  {
+    "kind": "mixed",
+    "target": "E40",
+    "indices": [
+      1529,
+      2,
+      1474
+    ],
+    "episodes": [
+      "E40_lateral75_A+1_B+1",
+      "E40_lateral20_A-1_B+0",
+      "E40_lateral75_A+1_B-1"
+    ],
+    "max_error_vector_gap_um": 0.2842432814466282,
+    "members": [
+      {
+        "index": 1529,
+        "source": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_quantization_recovery_v3/data/E40_lateral75_A+1_B+1",
+        "episode": "E40_lateral75_A+1_B+1",
+        "target": "E40",
+        "kind": "v3_quantized_teacher",
+        "pre_observation": 12,
+        "teacher_step": 10,
+        "motion": "stationary",
+        "metadata_motion": "settled",
+        "signed_OCT_um": [
+          -2.8501669876277447,
+          0.1810773101169616,
+          0.33319712383672595
+        ],
+        "true_error_um": 2.860961924080758,
+        "velocity_si": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "incoming_world_speed_um_s": 0.0,
+        "incoming_radial_um_s": 0.0,
+        "accepted_action": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "raw_action": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "quantized_target": [
+          585,
+          1902088,
+          2162948,
+          0
+        ],
+        "encoder_before": [
+          585,
+          1902088,
+          2162948,
+          0
+        ],
+        "encoder_after": [
+          585,
+          1902088,
+          2162948,
+          0
+        ],
+        "executed_step_xyz_um": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "executed_step_um": 0.0,
+        "post_error_um": 2.860961924080758,
+        "post_speed_um_s": 0.0,
+        "decelerated": false,
+        "future16_max_error_um": 2.860961924080758,
+        "future16_final_error_um": 2.860961924080758,
+        "near20": true
+      },
+      {
+        "index": 2,
+        "source": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_quantization_recovery_v3/data/E40_lateral20_A-1_B+0",
+        "episode": "E40_lateral20_A-1_B+0",
+        "target": "E40",
+        "kind": "v3_quantized_teacher",
+        "pre_observation": 4,
+        "teacher_step": 2,
+        "motion": "approaching",
+        "metadata_motion": "approaching",
+        "signed_OCT_um": [
+          -2.8619342483580112,
+          0.06271636084420606,
+          0.32729122904129326
+        ],
+        "true_error_um": 2.8581197167507755,
+        "velocity_si": [
+          0.003141592653589792,
+          0.0,
+          0.0
+        ],
+        "incoming_world_speed_um_s": 74.17000524410665,
+        "incoming_radial_um_s": -74.16996967105685,
+        "accepted_action": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "raw_action": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "quantized_target": [
+          587,
+          1902115,
+          2162948,
+          0
+        ],
+        "encoder_before": [
+          585,
+          1902115,
+          2162948,
+          0
+        ],
+        "encoder_after": [
+          586,
+          1902115,
+          2162948,
+          0
+        ],
+        "executed_step_xyz_um": [
+          -0.004941303075156611,
+          0.7415745832535237,
+          0.01271573324856945
+        ],
+        "executed_step_um": 0.7417000531722825,
+        "post_error_um": 2.116420231260336,
+        "post_speed_um_s": 14.83400106344565,
+        "decelerated": true,
+        "future16_max_error_um": 2.116420231260336,
+        "future16_final_error_um": 1.374721405965704,
+        "near20": true
+      },
+      {
+        "index": 1474,
+        "source": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_quantization_recovery_v3/data/E40_lateral75_A+1_B-1",
+        "episode": "E40_lateral75_A+1_B-1",
+        "target": "E40",
+        "kind": "v3_quantized_teacher",
+        "pre_observation": 6,
+        "teacher_step": 4,
+        "motion": "retreating",
+        "metadata_motion": "receding",
+        "signed_OCT_um": [
+          -2.8489886317402124,
+          0.3448535571806133,
+          0.29527160222642124
+        ],
+        "true_error_um": 2.873818459548817,
+        "velocity_si": [
+          -0.0006283185307179306,
+          0.0008936643117965493,
+          0.0
+        ],
+        "incoming_world_speed_um_s": 25.997116857047285,
+        "incoming_radial_um_s": 12.524287445775744,
+        "accepted_action": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "raw_action": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "quantized_target": [
+          585,
+          1902143,
+          2162948,
+          0
+        ],
+        "encoder_before": [
+          585,
+          1902051,
+          2162948,
+          0
+        ],
+        "encoder_after": [
+          585,
+          1902117,
+          2162948,
+          0
+        ],
+        "executed_step_xyz_um": [
+          -0.26635578137756966,
+          0.0008644906799304408,
+          -0.15396493131447642
+        ],
+        "executed_step_um": 0.3076545947845779,
+        "post_error_um": 2.8581295511913813,
+        "post_speed_um_s": 6.153091895691558,
+        "decelerated": true,
+        "future16_max_error_um": 2.8610232300554523,
+        "future16_final_error_um": 2.8610232300554523,
+        "near20": true
+      }
+    ],
+    "interpretation": "Spatially matched observational segments; different anchors/backend residuals may remain. Same action need not imply same movement. Not a causal velocity intervention."
+  },
+  {
+    "kind": "mixed",
+    "target": "E42",
+    "indices": [
+      2263,
+      2599,
+      2258
+    ],
+    "episodes": [
+      "E42_lateral20_A+1_B-1",
+      "E42_lateral35_A-1_B+1",
+      "E42_lateral20_A+1_B-1"
+    ],
+    "max_error_vector_gap_um": 0.4998052036923927,
+    "members": [
+      {
+        "index": 2263,
+        "source": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_quantization_recovery_v3/data/E42_lateral20_A+1_B-1",
+        "episode": "E42_lateral20_A+1_B-1",
+        "target": "E42",
+        "kind": "v3_quantized_teacher",
+        "pre_observation": 11,
+        "teacher_step": 9,
+        "motion": "stationary",
+        "metadata_motion": "settled",
+        "signed_OCT_um": [
+          -3.0673181172460318,
+          -1.1639832518994808,
+          0.6383167346939445
+        ],
+        "true_error_um": 3.309027282031545,
+        "velocity_si": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "incoming_world_speed_um_s": 0.0,
+        "incoming_radial_um_s": 0.0,
+        "accepted_action": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "raw_action": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "quantized_target": [
+          -4258,
+          891757,
+          2144142,
+          0
+        ],
+        "encoder_before": [
+          -4258,
+          891757,
+          2144142,
+          0
+        ],
+        "encoder_after": [
+          -4258,
+          891757,
+          2144142,
+          0
+        ],
+        "executed_step_xyz_um": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "executed_step_um": 0.0,
+        "post_error_um": 3.309027282031545,
+        "post_speed_um_s": 0.0,
+        "decelerated": false,
+        "future16_max_error_um": 3.309027282031545,
+        "future16_final_error_um": 3.309027282031545,
+        "near20": true
+      },
+      {
+        "index": 2599,
+        "source": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_quantization_recovery_v3/data/E42_lateral35_A-1_B+1",
+        "episode": "E42_lateral35_A-1_B+1",
+        "target": "E42",
+        "kind": "v3_quantized_teacher",
+        "pre_observation": 4,
+        "teacher_step": 2,
+        "motion": "approaching",
+        "metadata_motion": "approaching",
+        "signed_OCT_um": [
+          -3.1266461592167616,
+          -1.4816310722380877,
+          0.5733738653361797
+        ],
+        "true_error_um": 3.4630685266828873,
+        "velocity_si": [
+          0.0025132741228717226,
+          -0.0034119206415936243,
+          0.0
+        ],
+        "incoming_world_speed_um_s": 97.75772311402754,
+        "incoming_radial_um_s": -87.1736824067577,
+        "accepted_action": [
+          0.008001393930909774,
+          -0.004066399928326478,
+          2.6055499058192104e-05
+        ],
+        "raw_action": [
+          0.008001393930909774,
+          -0.004066399928326478,
+          2.6055499058192104e-05
+        ],
+        "quantized_target": [
+          -4256,
+          891518,
+          2144142,
+          0
+        ],
+        "encoder_before": [
+          -4258,
+          891824,
+          2144142,
+          0
+        ],
+        "encoder_after": [
+          -4256,
+          891606,
+          2144142,
+          0
+        ],
+        "executed_step_xyz_um": [
+          0.9220983431532659,
+          1.4282541787533631,
+          0.5927260094154008
+        ],
+        "executed_step_um": 1.8004164728778584,
+        "post_error_um": 1.731574929698023,
+        "post_speed_um_s": 36.00832945755717,
+        "decelerated": true,
+        "future16_max_error_um": 1.731574929698023,
+        "future16_final_error_um": 1.6567467578402322,
+        "near20": true
+      },
+      {
+        "index": 2258,
+        "source": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_quantization_recovery_v3/data/E42_lateral20_A+1_B-1",
+        "episode": "E42_lateral20_A+1_B-1",
+        "target": "E42",
+        "kind": "v3_quantized_teacher",
+        "pre_observation": 6,
+        "teacher_step": 4,
+        "motion": "retreating",
+        "metadata_motion": "receding",
+        "signed_OCT_um": [
+          -3.072744468227029,
+          -0.9903046302497387,
+          0.6475235568359494
+        ],
+        "true_error_um": 3.2576025073312858,
+        "velocity_si": [
+          -0.0006283185307182082,
+          0.0002903121197928016,
+          0.0
+        ],
+        "incoming_world_speed_um_s": 15.463619432971575,
+        "incoming_radial_um_s": 15.395984092730359,
+        "accepted_action": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "raw_action": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "quantized_target": [
+          -4258,
+          891757,
+          2144142,
+          0
+        ],
+        "encoder_before": [
+          -4258,
+          891731,
+          2144142,
+          0
+        ],
+        "encoder_after": [
+          -4258,
+          891749,
+          2144142,
+          0
+        ],
+        "executed_step_xyz_um": [
+          -0.07060801402758443,
+          -0.004481622180918521,
+          -0.06316683248996924
+        ],
+        "executed_step_um": 0.09484527035708155,
+        "post_error_um": 3.292682777440241,
+        "post_speed_um_s": 1.896905407141631,
+        "decelerated": true,
+        "future16_max_error_um": 3.309027282031545,
+        "future16_final_error_um": 3.309027282031545,
+        "near20": true
+      }
+    ],
+    "interpretation": "Spatially matched observational segments; different anchors/backend residuals may remain. Same action need not imply same movement. Not a causal velocity intervention."
+  }
+]

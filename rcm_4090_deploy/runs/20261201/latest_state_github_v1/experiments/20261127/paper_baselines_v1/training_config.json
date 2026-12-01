@@ -1,0 +1,61 @@
+{
+  "frozen_at": "2026-11-27",
+  "seed": 2026112703,
+  "updates": 3600,
+  "effective_batch": 12,
+  "microbatch": 4,
+  "learning_rate": 0.0001,
+  "warmup_steps": 500,
+  "optimizer": "AdamW betas[0.95,0.999] eps1e-8 weight_decay1e-6",
+  "lr_schedule": "native-style cosine with500 warmup;3600 fixed updates",
+  "EMA": "official EMAModel inv_gamma1 power0.75 max0.9999",
+  "AMP": "DP CUDA FP16 with GradScaler; Flow uses native FP32 because official indexed mask assignment rejects AMP Half velocity with Float cond_data, even empty mask. Numeric compatibility failure preserved in preflight log; core loss/sampler unchanged.",
+  "selection": "fixed final3600 EMA; do not read G or E41 for weight selection",
+  "data": "exact5941 v3 real continuous E40/E42 windows with recovered real RGB; same-tick accepted instruction labels; independent E41 is not used to fit scales or select checkpoint",
+  "observation": "real RGB84/native random crop76, signed relative OCT+valid, actual encoder-derived velocity and previous accepted instruction; no absoluteABC; same current motion context for both sensor frames",
+  "initialization": "all trainable parameters random from seed, ResNet18 weights=None; no v3 near or far checkpoint",
+  "diffusion_policy": {
+    "horizon": 16,
+    "n_obs_steps": 2,
+    "n_action_steps": 1,
+    "K": 1,
+    "exec": 1,
+    "DDPM_train_timesteps": 100,
+    "DDPM_inference_steps": 100,
+    "beta_schedule": "squaredcos_cap_v2",
+    "prediction": "epsilon",
+    "variance": "fixed_small",
+    "clip_sample": true,
+    "down_dims": [
+      512,
+      1024,
+      2048
+    ],
+    "embed_dim": 128
+  },
+  "flow_policy": {
+    "horizon": 4,
+    "n_obs_steps": 2,
+    "n_action_steps": 1,
+    "K": 1,
+    "exec": 1,
+    "down_dims": [
+      512,
+      1024,
+      2048
+    ],
+    "embed_dim": 128,
+    "eps": 0.01,
+    "num_segments": 2,
+    "boundary": 1,
+    "delta": 0.01,
+    "alpha": 1e-05,
+    "inference_steps": 1,
+    "observation_adaptation": "official point-cloud encoder replaced by same DP RGB+lowdim encoder; unused point-cloud bookkeeping removed; loss and sampler unchanged"
+  },
+  "alignment": "native past-action-slot output index1 replaced at interface by current action_pred index0 because stored labels start at current tick; no label shift",
+  "training_timeout_s": 172800,
+  "evaluation": "training success launches20 G jobs per method;1600x50ms, standard zeroABC, inherited target/environment seeds; no G success gate or checkpoint search",
+  "budget_qualification": "matched3600 updates x12 windows for these two adapters and same5941 v3 training windows; v3 used pretraining/warmstarts/masked-RGB specialized objective while adapters use native objectives and random RGB encoder. Native batch recommendations64(DP)/128(Flow) reduced to12 to match this round's v3 update exposure. Short-budget adaptation, not full native training or an entirely fair pretraining comparison. Flow trains4future labels per window, DP16; native horizon retained and token exposure differs.",
+  "precision_change_evidence": "flow_policy/training_preflight_1795761810303771136.log"
+}

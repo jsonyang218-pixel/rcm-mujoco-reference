@@ -1,0 +1,23 @@
+Warning: wandb not available, logging will be local only
+  closed-loop step 1/1600, error=19666.455 um
+  closed-loop step 80/1600, error=17999.918 um
+  closed-loop step 160/1600, error=16269.054 um
+  closed-loop step 240/1600, error=14558.117 um
+  closed-loop step 320/1600, error=12880.192 um
+  closed-loop step 400/1600, error=11298.565 um
+  closed-loop step 480/1600, error=9763.030 um
+  closed-loop step 560/1600, error=8168.154 um
+  closed-loop step 640/1600, error=6571.289 um
+  closed-loop step 720/1600, error=4856.343 um
+  closed-loop step 800/1600, error=3024.879 um
+  closed-loop step 880/1600, error=1199.670 um
+  closed-loop step 960/1600, error=241.190 um
+  closed-loop step 1040/1600, error=149.604 um
+  closed-loop step 1120/1600, error=121.041 um
+  closed-loop step 1200/1600, error=115.218 um
+  closed-loop step 1280/1600, error=100.924 um
+  closed-loop step 1360/1600, error=90.286 um
+  closed-loop step 1440/1600, error=76.188 um
+  closed-loop step 1520/1600, error=74.815 um
+  closed-loop step 1600/1600, error=73.761 um
+{"time": "2026-11-27T17:34:34.825199+08:00", "experiment": "paper_baselines_v1", "stage": "episode_completed", "result": {"time": "2026-11-27T17:34:34.295016+08:00", "status": "completed", "method": "diffusion_policy", "job": {"id": "G01_s1926112701", "target_id": "G01", "target_robot_mm": [4.357816530468215, 5.1499125918781905, 22.597533220345248], "seed": 1926112701}, "metrics": {"completed_cycles": 1600, "expected_cycles": 1600, "endpoint_um": 73.76148159387785, "last200_max_post_error_um": 87.07530989161758, "strict20um_pass": false, "endpoint_le20um": false, "first_enter20_post_cycle": null, "first_enter20_s": null, "terminal_hold_s": 0.0, "longest_hold_s": 0.0, "ten_second_hold": false, "last200_includes_final_post": true, "terminal_le20_cycles": 0, "longest_le20_cycles": 0, "path_length_mm": 22.753089825699863, "net_displacement_mm": 19.685902164469287, "actual_tip_speed_mm_s_mean": 0.28441362282124827, "actual_tip_speed_mm_s_max": 1.018132206970911, "last200_actual_tip_speed_mm_s_max": 0.11719965241320053, "actual_ABC_velocity_abs_max": [2.952, 1.404739134167557, 0.4358949639216601], "inference_ms_median": 1126.7600449500605, "inference_ms_p95": 1151.3430580031127, "inference_exceeds50ms_fraction": 0.999375}, "model_checkpoint_sha256": "c5c5961a77cca57aa72b08157ff208b0e8a677ea76e1f4b671d6f67600c39f58", "model_path": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/diffusion_policy/checkpoint.pth", "geometry_invalid_cycles": 0, "expected_cycles": 1600, "probe": false, "elapsed_s": 2696.6715779890073, "eval_updates": 0, "simulation_only": true, "truth_setup_scoring_only": true, "seed_qualification": "paired target/environment seeds do not imply equal internal policy random draws", "rss_max_kib": 3207204, "cuda_peak_reserved_bytes": 1241513984}, "command": ["/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1/evaluate.py", "--method", "diffusion_policy", "--job", "G01_s1926112701"], "output": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/paper_baselines_v1"}

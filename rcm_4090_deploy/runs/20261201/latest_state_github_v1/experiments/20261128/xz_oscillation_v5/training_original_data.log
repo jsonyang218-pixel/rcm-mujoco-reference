@@ -1,0 +1,25 @@
+Warning: wandb not available, logging will be local only
+加载模型: /home/him1/mujoco_bc/rcm_4090_deploy/outputs/homog_label_fix_20261124_v5/homog_label_fix_20261124_v5_phase1_A/step_004000.pth
+模型加载完成 (type=dit_rectified_flow, epoch=3, train_loss=0.103753, val_loss=0.148062)
+{"event_id": "1795930615389099512-34435-3edfa2c243437b3a", "time": "2026-11-29T13:36:55.389124+08:00", "experiment": "xz_oscillation_v5", "stage": "matched_budget_training", "result": {"arm": "original_data", "steps": 600, "batch": 12, "mixed_slots": 0, "seed": 20261129, "initial_checkpoint_sha256": "dae7252fe5ee1af6a35d39974b395b674f9b6607175b8e6d984d5331812cd843", "checkpoint_sha256": "7cfcaef5c0afbdfdd1051140e2ce9a378534eed3bdb314c1cc37589409b002e6", "teacher_data_sha256": "1657d12e54d9444c541ab0bd95bf6c1027fec5af0dd091799212fc5577fffca3", "validation_before": {"mse": 0.036678575318260694, "n": 1350}, "validation_after": {"mse": 0.04933956808514065, "n": 1350}, "elapsed_s": 24.312803406995954, "truth_inputs": false, "notes": "holdout families unseen in new data training but warm start has used E40/E42; not an independent test"}, "command": ["/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/xz_oscillation_v5/train_matched.py", "original_data"], "output": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/xz_oscillation_v5"}
+{
+  "arm": "original_data",
+  "steps": 600,
+  "batch": 12,
+  "mixed_slots": 0,
+  "seed": 20261129,
+  "initial_checkpoint_sha256": "dae7252fe5ee1af6a35d39974b395b674f9b6607175b8e6d984d5331812cd843",
+  "checkpoint_sha256": "7cfcaef5c0afbdfdd1051140e2ce9a378534eed3bdb314c1cc37589409b002e6",
+  "teacher_data_sha256": "1657d12e54d9444c541ab0bd95bf6c1027fec5af0dd091799212fc5577fffca3",
+  "validation_before": {
+    "mse": 0.036678575318260694,
+    "n": 1350
+  },
+  "validation_after": {
+    "mse": 0.04933956808514065,
+    "n": 1350
+  },
+  "elapsed_s": 24.312803406995954,
+  "truth_inputs": false,
+  "notes": "holdout families unseen in new data training but warm start has used E40/E42; not an independent test"
+}
