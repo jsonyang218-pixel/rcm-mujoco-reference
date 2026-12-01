@@ -1,0 +1,32 @@
+{
+  "purpose": "Plot existing ABC goal-state error",
+  "mode": "Offline visualization; no experiment launch",
+  "hypothesis": "Not applicable: descriptive visualization of recorded states",
+  "change": "Only plots and CSV derived from completed trajectories",
+  "baseline": "high_speed_original",
+  "candidate": "high_speed_candidate",
+  "dataset": "Six matched nearfield plus twenty historical full-start episodes",
+  "checkpoints": "Recorded in each summary.json, identities retained in output summary.json",
+  "tier": "Historical development evidence; no new evaluation",
+  "nearfield_seed": 1926112701,
+  "full_start_seeds": [
+    1926112701,
+    1926112702
+  ],
+  "training_steps": 0,
+  "new_closed_loop_cycles": 0,
+  "budget": "CPU NumPy/Matplotlib I/O only",
+  "output_dir": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261201/abc_error_plots_v1",
+  "goal_plan": "runs/20261127/dit_v3_generalization_v1/frozen_plan.json",
+  "goal_plan_sha256": "3e9c646c4e8d0f3b1ac7bd47252472d9c190a470ae534c9add73990ffbeb8678",
+  "definition": "eA_deg=A_actual_deg-rad2deg(A_goal); eB_deg=B_actual_deg-rad2deg(B_goal); eC_um=(C_actual_mm-1000*C_goal_m)*1000",
+  "gates": [
+    "Target IDs and robot coordinates match frozen plan",
+    "Nearfield goal SI matches frozen target",
+    "Recorded cycles complete and sequential",
+    "Finite errors and 50ms timing",
+    "Unit-conversion round trip",
+    "Source SHA256 unchanged"
+  ],
+  "limitations": "Task state relative to fixed final goal; not per-tick motor command tracking error or XYZ tip error. No new v3 closed loop exists."
+}

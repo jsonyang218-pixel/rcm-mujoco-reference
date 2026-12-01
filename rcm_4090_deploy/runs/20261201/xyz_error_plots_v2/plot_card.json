@@ -1,0 +1,29 @@
+{
+  "purpose": "Existing-trajectory XYZ error plots",
+  "mode": "offline plotting only",
+  "hypothesis": "Visualize signed per-axis errors and terminal oscillations; no model improvement hypothesis tested",
+  "change": "Plot and summarize existing samples only",
+  "datasets": "Six matched nearfield episodes and twenty existing full-start development episodes",
+  "training_budget": 0,
+  "closed_loop_budget": 0,
+  "evaluation_tier": "no new evaluation; historical development evidence",
+  "baseline": "high_speed_original; paired high_speed_candidate",
+  "checkpoints": "Taken from each immutable summary and recorded in summary.json",
+  "seed": 1926112701,
+  "full_start_seeds": [
+    1926112701,
+    1926112702
+  ],
+  "gates": [
+    "Complete episode counts",
+    "Recomputed XYZ/norm equals logged values within 1e-6 um",
+    "50ms sample timing",
+    "Summary endpoint and last200 agree",
+    "Source hashes unchanged"
+  ],
+  "budget": "CPU-only I/O and Matplotlib; no training, rendering, policy or simulation execution",
+  "definition": "error_xyz_um = (needle_site_world_mm - target_world_mm) * 1000",
+  "frame": "MuJoCo world XYZ, not ABC motor axes or OCT observation coordinates",
+  "output_dir": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261201/xyz_error_plots_v2",
+  "created_at": "2026-12-01T15:14:09.742690+08:00"
+}

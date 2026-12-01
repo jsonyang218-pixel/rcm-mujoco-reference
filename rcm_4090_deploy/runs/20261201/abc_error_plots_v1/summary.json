@@ -1,0 +1,1304 @@
+{
+  "status": "passed",
+  "definition": "eA_deg=A_actual_deg-rad2deg(A_goal); eB_deg=B_actual_deg-rad2deg(B_goal); eC_um=(C_actual_mm-1000*C_goal_m)*1000",
+  "units": [
+    "degree",
+    "degree",
+    "micrometer"
+  ],
+  "goal_plan": "runs/20261127/dit_v3_generalization_v1/frozen_plan.json",
+  "goal_plan_sha256": "3e9c646c4e8d0f3b1ac7bd47252472d9c190a470ae534c9add73990ffbeb8678",
+  "nearfield": [
+    {
+      "model": "high_speed_original",
+      "job": "G00_s1926112701",
+      "target": "G00",
+      "seed": 1926112701,
+      "goal_si": [
+        0.03471459882618393,
+        -0.1883325512801762,
+        0.019489581319126602
+      ],
+      "goal_deg_deg_mm": [
+        1.9890000002301411,
+        -10.790660333285246,
+        19.489581319126604
+      ],
+      "source": "runs/20261201/policy_braking_host_v2/nearfield/high_speed_original/dit/tasks/G00_s1926112701/cycles.jsonl",
+      "source_sha256": "647d472f874c2b812767f9cfb4f3c91f9aee761c2f455295899a2a49a9e97f3e",
+      "summary_source": "runs/20261201/policy_braking_host_v2/nearfield/high_speed_original/dit/tasks/G00_s1926112701/summary.json",
+      "summary_sha256": "194a77ca08476abc36ccb7905d80a04df26580459fa558dfdae5d5ca127739a5",
+      "units": [
+        "degree",
+        "degree",
+        "micrometer"
+      ],
+      "cycles": 240,
+      "endpoint_error_A_deg_B_deg_C_um": [
+        0.005399999769858832,
+        -0.001837497114822284,
+        -5.9225255757624495
+      ],
+      "last200_rmse_A_deg_B_deg_C_um": [
+        0.005399999769858836,
+        0.0018374971148222873,
+        5.922525575762458
+      ],
+      "last200_max_abs_A_deg_B_deg_C_um": [
+        0.005399999769858832,
+        0.001837497114822284,
+        5.9225255757624495
+      ],
+      "last200_peak_to_peak_A_deg_B_deg_C_um": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "checkpoint": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/xz_oscillation_v5/high_speed_train_original_data/checkpoint.pth",
+      "checkpoint_sha256": "1aec0c83125aef1be5c0306fdac5ac0f319b9e1d5d85539b54efca275bb75d83",
+      "far_checkpoint_sha256": null
+    },
+    {
+      "model": "high_speed_candidate",
+      "job": "G00_s1926112701",
+      "target": "G00",
+      "seed": 1926112701,
+      "goal_si": [
+        0.03471459882618393,
+        -0.1883325512801762,
+        0.019489581319126602
+      ],
+      "goal_deg_deg_mm": [
+        1.9890000002301411,
+        -10.790660333285246,
+        19.489581319126604
+      ],
+      "source": "runs/20261201/policy_braking_host_v2/nearfield/high_speed_candidate/dit/tasks/G00_s1926112701/cycles.jsonl",
+      "source_sha256": "5053b3bf3a6accbff3e98be8669374495508678c965eef46e52c770422b90971",
+      "summary_source": "runs/20261201/policy_braking_host_v2/nearfield/high_speed_candidate/dit/tasks/G00_s1926112701/summary.json",
+      "summary_sha256": "f293353797786b66d66e38d5308e7ebf0cf416c80b6b3779781b8bcf6016d5ab",
+      "units": [
+        "degree",
+        "degree",
+        "micrometer"
+      ],
+      "cycles": 240,
+      "endpoint_error_A_deg_B_deg_C_um": [
+        0.005399999769858832,
+        -0.001837497114822284,
+        -1.2220047570536963
+      ],
+      "last200_rmse_A_deg_B_deg_C_um": [
+        0.005399999769858836,
+        0.0018374971148222873,
+        1.2220047570536965
+      ],
+      "last200_max_abs_A_deg_B_deg_C_um": [
+        0.005399999769858832,
+        0.001837497114822284,
+        1.2220047570536963
+      ],
+      "last200_peak_to_peak_A_deg_B_deg_C_um": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "checkpoint": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/xz_oscillation_v5/high_speed_train_surface_data/checkpoint.pth",
+      "checkpoint_sha256": "04b08a438d7c0dc2b288cba08acbbc421f9aab4fa84d74bec08232675f5b5d07",
+      "far_checkpoint_sha256": null
+    },
+    {
+      "model": "high_speed_original",
+      "job": "G04_s1926112701",
+      "target": "G04",
+      "seed": 1926112701,
+      "goal_si": [
+        -0.18934378923057696,
+        -0.028164728105261366,
+        0.019586553063618062
+      ],
+      "goal_deg_deg_mm": [
+        -10.848599999926668,
+        -1.6137200515649681,
+        19.586553063618062
+      ],
+      "source": "runs/20261201/policy_braking_host_v2/nearfield/high_speed_original/dit/tasks/G04_s1926112701/cycles.jsonl",
+      "source_sha256": "3c6f50431ae91c63effabf4640c98e3466492b6511956f4ec6b8eb3c9ac78b2a",
+      "summary_source": "runs/20261201/policy_braking_host_v2/nearfield/high_speed_original/dit/tasks/G04_s1926112701/summary.json",
+      "summary_sha256": "4f7f49782b4365592c5be7c50ae8660c3b27034ac0a32d4c14d58c2522d854a1",
+      "units": [
+        "degree",
+        "degree",
+        "micrometer"
+      ],
+      "cycles": 240,
+      "endpoint_error_A_deg_B_deg_C_um": [
+        -0.010800000073333038,
+        0.001222105678891694,
+        3.3845056438011056
+      ],
+      "last200_rmse_A_deg_B_deg_C_um": [
+        0.01080000007333304,
+        0.0012221056788916927,
+        3.9293450017387377
+      ],
+      "last200_max_abs_A_deg_B_deg_C_um": [
+        0.010800000073333038,
+        0.001222105678891694,
+        4.684983070308846
+      ],
+      "last200_peak_to_peak_A_deg_B_deg_C_um": [
+        0.0,
+        0.0,
+        2.130902771146026
+      ],
+      "checkpoint": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/xz_oscillation_v5/high_speed_train_original_data/checkpoint.pth",
+      "checkpoint_sha256": "1aec0c83125aef1be5c0306fdac5ac0f319b9e1d5d85539b54efca275bb75d83",
+      "far_checkpoint_sha256": null
+    },
+    {
+      "model": "high_speed_candidate",
+      "job": "G04_s1926112701",
+      "target": "G04",
+      "seed": 1926112701,
+      "goal_si": [
+        -0.18934378923057696,
+        -0.028164728105261366,
+        0.019586553063618062
+      ],
+      "goal_deg_deg_mm": [
+        -10.848599999926668,
+        -1.6137200515649681,
+        19.586553063618062
+      ],
+      "source": "runs/20261201/policy_braking_host_v2/nearfield/high_speed_candidate/dit/tasks/G04_s1926112701/cycles.jsonl",
+      "source_sha256": "66bf7d416f1040a5f0e6ba687fdad0c489b05baaa9564e3faf5bc052597b1621",
+      "summary_source": "runs/20261201/policy_braking_host_v2/nearfield/high_speed_candidate/dit/tasks/G04_s1926112701/summary.json",
+      "summary_sha256": "a71adbd55bb39ce1f2d28b0886fc61275bf1fc2aeee20f5e8ce9224819a24850",
+      "units": [
+        "degree",
+        "degree",
+        "micrometer"
+      ],
+      "cycles": 240,
+      "endpoint_error_A_deg_B_deg_C_um": [
+        -0.010800000073333038,
+        0.001222105678891694,
+        1.8176653708970036
+      ],
+      "last200_rmse_A_deg_B_deg_C_um": [
+        0.01080000007333304,
+        0.0012221056788916927,
+        1.3995445354392217
+      ],
+      "last200_max_abs_A_deg_B_deg_C_um": [
+        0.010800000073333038,
+        0.001222105678891694,
+        1.8176653708970036
+      ],
+      "last200_peak_to_peak_A_deg_B_deg_C_um": [
+        0.0,
+        0.0,
+        2.6009548530154802
+      ],
+      "checkpoint": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/xz_oscillation_v5/high_speed_train_surface_data/checkpoint.pth",
+      "checkpoint_sha256": "04b08a438d7c0dc2b288cba08acbbc421f9aab4fa84d74bec08232675f5b5d07",
+      "far_checkpoint_sha256": null
+    },
+    {
+      "model": "high_speed_original",
+      "job": "G06_s1926112701",
+      "target": "G06",
+      "seed": 1926112701,
+      "goal_si": [
+        -0.0996513189696632,
+        0.09391861163190815,
+        0.01976169446934272
+      ],
+      "goal_deg_deg_mm": [
+        -5.70959999987366,
+        5.381140064236618,
+        19.76169446934272
+      ],
+      "source": "runs/20261201/policy_braking_host_v2/nearfield/high_speed_original/dit/tasks/G06_s1926112701/cycles.jsonl",
+      "source_sha256": "4b3043dc120dd1003bab94bb683960072fd6fa0a73248017670306a9a8fe7872",
+      "summary_source": "runs/20261201/policy_braking_host_v2/nearfield/high_speed_original/dit/tasks/G06_s1926112701/summary.json",
+      "summary_sha256": "688172fa31ed10e4de193004f5ec37fb16c82d82638f4eb03fd6ef10dc33511a",
+      "units": [
+        "degree",
+        "degree",
+        "micrometer"
+      ],
+      "cycles": 240,
+      "endpoint_error_A_deg_B_deg_C_um": [
+        -0.005400000126339677,
+        0.0038582981566932517,
+        0.4701827166542216
+      ],
+      "last200_rmse_A_deg_B_deg_C_um": [
+        0.005400000126339689,
+        0.00385829815669325,
+        0.4701827166542218
+      ],
+      "last200_max_abs_A_deg_B_deg_C_um": [
+        0.005400000126339677,
+        0.0038582981566932517,
+        0.4701827166542216
+      ],
+      "last200_peak_to_peak_A_deg_B_deg_C_um": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "checkpoint": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/xz_oscillation_v5/high_speed_train_original_data/checkpoint.pth",
+      "checkpoint_sha256": "1aec0c83125aef1be5c0306fdac5ac0f319b9e1d5d85539b54efca275bb75d83",
+      "far_checkpoint_sha256": null
+    },
+    {
+      "model": "high_speed_candidate",
+      "job": "G06_s1926112701",
+      "target": "G06",
+      "seed": 1926112701,
+      "goal_si": [
+        -0.0996513189696632,
+        0.09391861163190815,
+        0.01976169446934272
+      ],
+      "goal_deg_deg_mm": [
+        -5.70959999987366,
+        5.381140064236618,
+        19.76169446934272
+      ],
+      "source": "runs/20261201/policy_braking_host_v2/nearfield/high_speed_candidate/dit/tasks/G06_s1926112701/cycles.jsonl",
+      "source_sha256": "91b6dec627577f8a8f534beb032b4a242671a46ccc5ea3dc8a20e15af6adc955",
+      "summary_source": "runs/20261201/policy_braking_host_v2/nearfield/high_speed_candidate/dit/tasks/G06_s1926112701/summary.json",
+      "summary_sha256": "b0bd8ccad9c5e8f487ebd5a5ea93ea60f8ab14bfa31a24d0ec63b4945a86c5c8",
+      "units": [
+        "degree",
+        "degree",
+        "micrometer"
+      ],
+      "cycles": 240,
+      "endpoint_error_A_deg_B_deg_C_um": [
+        -0.005400000126339677,
+        -0.0036353572634979514,
+        -0.7049474880211903
+      ],
+      "last200_rmse_A_deg_B_deg_C_um": [
+        0.005400000126339689,
+        0.003635357263497954,
+        0.7049474880211892
+      ],
+      "last200_max_abs_A_deg_B_deg_C_um": [
+        0.005400000126339677,
+        0.0036353572634979514,
+        0.7049474880211903
+      ],
+      "last200_peak_to_peak_A_deg_B_deg_C_um": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "checkpoint": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/xz_oscillation_v5/high_speed_train_surface_data/checkpoint.pth",
+      "checkpoint_sha256": "04b08a438d7c0dc2b288cba08acbbc421f9aab4fa84d74bec08232675f5b5d07",
+      "far_checkpoint_sha256": null
+    }
+  ],
+  "full_start": [
+    {
+      "model": "historical_full_start",
+      "job": "G00_s1926112701",
+      "target": "G00",
+      "seed": 1926112701,
+      "goal_si": [
+        0.03471459882618393,
+        -0.1883325512801762,
+        0.019489581319126602
+      ],
+      "goal_deg_deg_mm": [
+        1.9890000002301411,
+        -10.790660333285246,
+        19.489581319126604
+      ],
+      "source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G00_s1926112701/cycles.jsonl",
+      "source_sha256": "fb41ea49350a634a19d3fe0693abb942a20b5980093660f56a3969a616cdb9dc",
+      "summary_source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G00_s1926112701/summary.json",
+      "summary_sha256": "9430d278e8bea90a4c049116878612b8b47f26cf6832812d9f893b6a2e3ceb89",
+      "units": [
+        "degree",
+        "degree",
+        "micrometer"
+      ],
+      "cycles": 1600,
+      "endpoint_error_A_deg_B_deg_C_um": [
+        -0.009000000230141136,
+        -0.009339027375894204,
+        1.7863285669186268
+      ],
+      "last200_rmse_A_deg_B_deg_C_um": [
+        0.009000000230141128,
+        0.009339027375894218,
+        1.306147303293363
+      ],
+      "last200_max_abs_A_deg_B_deg_C_um": [
+        0.009000000230141136,
+        0.009339027375894204,
+        1.7863285669186268
+      ],
+      "last200_peak_to_peak_A_deg_B_deg_C_um": [
+        0.0,
+        0.0,
+        1.3161458292394457
+      ],
+      "checkpoint": null,
+      "checkpoint_sha256": "7cfcaef5c0afbdfdd1051140e2ce9a378534eed3bdb314c1cc37589409b002e6",
+      "far_checkpoint_sha256": "6cc389df3786f1f34c43cf65d6dc17fe910ab342fae8d84c8e37cea6a7db6c11"
+    },
+    {
+      "model": "historical_full_start",
+      "job": "G00_s1926112702",
+      "target": "G00",
+      "seed": 1926112702,
+      "goal_si": [
+        0.03471459882618393,
+        -0.1883325512801762,
+        0.019489581319126602
+      ],
+      "goal_deg_deg_mm": [
+        1.9890000002301411,
+        -10.790660333285246,
+        19.489581319126604
+      ],
+      "source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G00_s1926112702/cycles.jsonl",
+      "source_sha256": "a1496e65e286d9881ce56d574e62d3de44a7d17094d23696ec50df004e2828c1",
+      "summary_source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G00_s1926112702/summary.json",
+      "summary_sha256": "10bc5ee14069689200c33df75fe9721801f05c1c692a9db6445d3e182d82ddfb",
+      "units": [
+        "degree",
+        "degree",
+        "micrometer"
+      ],
+      "cycles": 1600,
+      "endpoint_error_A_deg_B_deg_C_um": [
+        -0.009000000230141136,
+        -0.009339027375894204,
+        1.7863285669186268
+      ],
+      "last200_rmse_A_deg_B_deg_C_um": [
+        0.009000000230141128,
+        0.009339027375894218,
+        1.306147303293363
+      ],
+      "last200_max_abs_A_deg_B_deg_C_um": [
+        0.009000000230141136,
+        0.009339027375894204,
+        1.7863285669186268
+      ],
+      "last200_peak_to_peak_A_deg_B_deg_C_um": [
+        0.0,
+        0.0,
+        1.3161458292394457
+      ],
+      "checkpoint": null,
+      "checkpoint_sha256": "7cfcaef5c0afbdfdd1051140e2ce9a378534eed3bdb314c1cc37589409b002e6",
+      "far_checkpoint_sha256": "6cc389df3786f1f34c43cf65d6dc17fe910ab342fae8d84c8e37cea6a7db6c11"
+    },
+    {
+      "model": "historical_full_start",
+      "job": "G01_s1926112701",
+      "target": "G01",
+      "seed": 1926112701,
+      "goal_si": [
+        0.19050617851897572,
+        0.020079704386088797,
+        0.019583059009844642
+      ],
+      "goal_deg_deg_mm": [
+        10.915200000303132,
+        1.1504823151932158,
+        19.583059009844643
+      ],
+      "source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G01_s1926112701/cycles.jsonl",
+      "source_sha256": "b0a64f0983a47ed17dde3411641e89a9290ada39717d8615415a38779e130e66",
+      "summary_source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G01_s1926112701/summary.json",
+      "summary_sha256": "8be74963078bf2676cca8016e7ac9fa54e9103f59215bf54c54d7cbada2ebd1f",
+      "units": [
+        "degree",
+        "degree",
+        "micrometer"
+      ],
+      "cycles": 1600,
+      "endpoint_error_A_deg_B_deg_C_um": [
+        0.0053999996968681074,
+        0.012016976215981856,
+        -1.5980464591862642
+      ],
+      "last200_rmse_A_deg_B_deg_C_um": [
+        0.0053999996968681,
+        0.012016976215981872,
+        1.3166252346720293
+      ],
+      "last200_max_abs_A_deg_B_deg_C_um": [
+        0.0053999996968681074,
+        0.012016976215981856,
+        1.5980464591862642
+      ],
+      "last200_peak_to_peak_A_deg_B_deg_C_um": [
+        0.0,
+        0.0,
+        0.6424045118897936
+      ],
+      "checkpoint": null,
+      "checkpoint_sha256": "7cfcaef5c0afbdfdd1051140e2ce9a378534eed3bdb314c1cc37589409b002e6",
+      "far_checkpoint_sha256": "6cc389df3786f1f34c43cf65d6dc17fe910ab342fae8d84c8e37cea6a7db6c11"
+    },
+    {
+      "model": "historical_full_start",
+      "job": "G01_s1926112702",
+      "target": "G01",
+      "seed": 1926112702,
+      "goal_si": [
+        0.19050617851897572,
+        0.020079704386088797,
+        0.019583059009844642
+      ],
+      "goal_deg_deg_mm": [
+        10.915200000303132,
+        1.1504823151932158,
+        19.583059009844643
+      ],
+      "source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G01_s1926112702/cycles.jsonl",
+      "source_sha256": "f115e1567ad8a68cb93b5b2216e9ee2b9ddb2cc401775d6716980271338b5b74",
+      "summary_source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G01_s1926112702/summary.json",
+      "summary_sha256": "edaf5dcfdcc0183d4ad200408085e7e51971e6511a3549dd192097c79df480a8",
+      "units": [
+        "degree",
+        "degree",
+        "micrometer"
+      ],
+      "cycles": 1600,
+      "endpoint_error_A_deg_B_deg_C_um": [
+        0.0053999996968681074,
+        0.004516607655673965,
+        -1.864409305582626
+      ],
+      "last200_rmse_A_deg_B_deg_C_um": [
+        0.0053999996968681,
+        0.004516607655673973,
+        1.8644093055826227
+      ],
+      "last200_max_abs_A_deg_B_deg_C_um": [
+        0.0053999996968681074,
+        0.004516607655673965,
+        1.864409305582626
+      ],
+      "last200_peak_to_peak_A_deg_B_deg_C_um": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "checkpoint": null,
+      "checkpoint_sha256": "7cfcaef5c0afbdfdd1051140e2ce9a378534eed3bdb314c1cc37589409b002e6",
+      "far_checkpoint_sha256": "6cc389df3786f1f34c43cf65d6dc17fe910ab342fae8d84c8e37cea6a7db6c11"
+    },
+    {
+      "model": "historical_full_start",
+      "job": "G02_s1926112701",
+      "target": "G02",
+      "seed": 1926112701,
+      "goal_si": [
+        0.17347874633668126,
+        -0.1378972536771309,
+        0.019405786701349036
+      ],
+      "goal_deg_deg_mm": [
+        9.939600000312426,
+        -7.9009306421444725,
+        19.405786701349037
+      ],
+      "source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G02_s1926112701/cycles.jsonl",
+      "source_sha256": "bb443c7014dd2683c5ca328347ad3b82c51558c2c0e9306650e73b0fc2131b25",
+      "summary_source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G02_s1926112701/summary.json",
+      "summary_sha256": "46c133823e3d5226a2903c1245f9df397951a931a5248a69bf8cc0198bbd0cf7",
+      "units": [
+        "degree",
+        "degree",
+        "micrometer"
+      ],
+      "cycles": 1600,
+      "endpoint_error_A_deg_B_deg_C_um": [
+        0.0053999996875742085,
+        -0.004067103316402587,
+        2.00568618783592
+      ],
+      "last200_rmse_A_deg_B_deg_C_um": [
+        0.005399999687574212,
+        0.004067103316402595,
+        2.7438426552664406
+      ],
+      "last200_max_abs_A_deg_B_deg_C_um": [
+        0.0053999996875742085,
+        0.004067103316402587,
+        3.321832017071813
+      ],
+      "last200_peak_to_peak_A_deg_B_deg_C_um": [
+        0.0,
+        0.0,
+        1.316145829235893
+      ],
+      "checkpoint": null,
+      "checkpoint_sha256": "7cfcaef5c0afbdfdd1051140e2ce9a378534eed3bdb314c1cc37589409b002e6",
+      "far_checkpoint_sha256": "6cc389df3786f1f34c43cf65d6dc17fe910ab342fae8d84c8e37cea6a7db6c11"
+    },
+    {
+      "model": "historical_full_start",
+      "job": "G02_s1926112702",
+      "target": "G02",
+      "seed": 1926112702,
+      "goal_si": [
+        0.17347874633668126,
+        -0.1378972536771309,
+        0.019405786701349036
+      ],
+      "goal_deg_deg_mm": [
+        9.939600000312426,
+        -7.9009306421444725,
+        19.405786701349037
+      ],
+      "source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G02_s1926112702/cycles.jsonl",
+      "source_sha256": "eadfe86d2f095908c141c0717cd37cb2900c903a70ae7e196b848724af5381a1",
+      "summary_source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G02_s1926112702/summary.json",
+      "summary_sha256": "198d518a4b6ffe920aadea8cb2ee24af06ebac065144335b708839e7bc6b56b7",
+      "units": [
+        "degree",
+        "degree",
+        "micrometer"
+      ],
+      "cycles": 1600,
+      "endpoint_error_A_deg_B_deg_C_um": [
+        -0.26100000031242665,
+        -0.0034563699434650985,
+        -193.28528542681767
+      ],
+      "last200_rmse_A_deg_B_deg_C_um": [
+        0.20601155337991045,
+        0.026081790563304657,
+        161.70634413724432
+      ],
+      "last200_max_abs_A_deg_B_deg_C_um": [
+        0.26460000031242537,
+        0.04843248466174366,
+        202.6393218560507
+      ],
+      "last200_peak_to_peak_A_deg_B_deg_C_um": [
+        0.1349999999999998,
+        0.052486593584062824,
+        78.0599823960344
+      ],
+      "checkpoint": null,
+      "checkpoint_sha256": "7cfcaef5c0afbdfdd1051140e2ce9a378534eed3bdb314c1cc37589409b002e6",
+      "far_checkpoint_sha256": "6cc389df3786f1f34c43cf65d6dc17fe910ab342fae8d84c8e37cea6a7db6c11"
+    },
+    {
+      "model": "historical_full_start",
+      "job": "G03_s1926112701",
+      "target": "G03",
+      "seed": 1926112701,
+      "goal_si": [
+        -0.10376680534588546,
+        0.013268989729655681,
+        0.019875415736338914
+      ],
+      "goal_deg_deg_mm": [
+        -5.945399999874786,
+        0.7602571099117057,
+        19.875415736338915
+      ],
+      "source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G03_s1926112701/cycles.jsonl",
+      "source_sha256": "277c76abd698c97442d0a785f6d8e8168842cbcaf45497186749490310f9c18e",
+      "summary_source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G03_s1926112701/summary.json",
+      "summary_sha256": "258b51727f24d10b94b767ae77f3048196d9cd5d110995a450e25c721dba22d7",
+      "units": [
+        "degree",
+        "degree",
+        "micrometer"
+      ],
+      "cycles": 1600,
+      "endpoint_error_A_deg_B_deg_C_um": [
+        0.005399999874785344,
+        -0.0027526515801169493,
+        0.3448355059418873
+      ],
+      "last200_rmse_A_deg_B_deg_C_um": [
+        0.005399999874785351,
+        0.0027526515801169433,
+        1.6468906895489075
+      ],
+      "last200_max_abs_A_deg_B_deg_C_um": [
+        0.005399999874785344,
+        0.0027526515801169493,
+        2.3033858470711266
+      ],
+      "last200_peak_to_peak_A_deg_B_deg_C_um": [
+        0.0,
+        0.0,
+        1.9585503411292393
+      ],
+      "checkpoint": null,
+      "checkpoint_sha256": "7cfcaef5c0afbdfdd1051140e2ce9a378534eed3bdb314c1cc37589409b002e6",
+      "far_checkpoint_sha256": "6cc389df3786f1f34c43cf65d6dc17fe910ab342fae8d84c8e37cea6a7db6c11"
+    },
+    {
+      "model": "historical_full_start",
+      "job": "G03_s1926112702",
+      "target": "G03",
+      "seed": 1926112702,
+      "goal_si": [
+        -0.10376680534588546,
+        0.013268989729655681,
+        0.019875415736338914
+      ],
+      "goal_deg_deg_mm": [
+        -5.945399999874786,
+        0.7602571099117057,
+        19.875415736338915
+      ],
+      "source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G03_s1926112702/cycles.jsonl",
+      "source_sha256": "2ab84f8af747238cdaa42877df95081064e7c5ad948259083bdd1bc3abd27b1b",
+      "summary_source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G03_s1926112702/summary.json",
+      "summary_sha256": "553266db97e69cfc2acfe4dfd1d68969842536a58863f15c9a796453b175ea9a",
+      "units": [
+        "degree",
+        "degree",
+        "micrometer"
+      ],
+      "cycles": 1600,
+      "endpoint_error_A_deg_B_deg_C_um": [
+        -0.009000000125213958,
+        -0.0027526515801169493,
+        -3.305902329923782
+      ],
+      "last200_rmse_A_deg_B_deg_C_um": [
+        0.009000000125213951,
+        0.0027526515801169433,
+        4.0182284280898966
+      ],
+      "last200_max_abs_A_deg_B_deg_C_um": [
+        0.009000000125213958,
+        0.0027526515801169493,
+        4.622048159163228
+      ],
+      "last200_peak_to_peak_A_deg_B_deg_C_um": [
+        0.0,
+        0.0,
+        1.3161458292394457
+      ],
+      "checkpoint": null,
+      "checkpoint_sha256": "7cfcaef5c0afbdfdd1051140e2ce9a378534eed3bdb314c1cc37589409b002e6",
+      "far_checkpoint_sha256": "6cc389df3786f1f34c43cf65d6dc17fe910ab342fae8d84c8e37cea6a7db6c11"
+    },
+    {
+      "model": "historical_full_start",
+      "job": "G04_s1926112701",
+      "target": "G04",
+      "seed": 1926112701,
+      "goal_si": [
+        -0.18934378923057696,
+        -0.028164728105261366,
+        0.019586553063618062
+      ],
+      "goal_deg_deg_mm": [
+        -10.848599999926668,
+        -1.6137200515649681,
+        19.586553063618062
+      ],
+      "source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G04_s1926112701/cycles.jsonl",
+      "source_sha256": "c910693c083ef91b4930985be98807abbb2d898eb0fc9a424b1a5aea4b462ef8",
+      "summary_source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G04_s1926112701/summary.json",
+      "summary_sha256": "0c965993254414af3f1e87ef38e1c9a30acc2ea9a26ae2d0e25e4b9d8ecc9c8e",
+      "units": [
+        "degree",
+        "degree",
+        "micrometer"
+      ],
+      "cycles": 1600,
+      "endpoint_error_A_deg_B_deg_C_um": [
+        0.0035999999266671523,
+        0.001222105678891694,
+        -0.14088497023223567
+      ],
+      "last200_rmse_A_deg_B_deg_C_um": [
+        0.003599999926667148,
+        0.0012221056788916927,
+        0.8369846657924374
+      ],
+      "last200_max_abs_A_deg_B_deg_C_um": [
+        0.0035999999266671523,
+        0.001222105678891694,
+        1.1752608590036573
+      ],
+      "last200_peak_to_peak_A_deg_B_deg_C_um": [
+        0.0,
+        0.0,
+        1.316145829235893
+      ],
+      "checkpoint": null,
+      "checkpoint_sha256": "7cfcaef5c0afbdfdd1051140e2ce9a378534eed3bdb314c1cc37589409b002e6",
+      "far_checkpoint_sha256": "6cc389df3786f1f34c43cf65d6dc17fe910ab342fae8d84c8e37cea6a7db6c11"
+    },
+    {
+      "model": "historical_full_start",
+      "job": "G04_s1926112702",
+      "target": "G04",
+      "seed": 1926112702,
+      "goal_si": [
+        -0.18934378923057696,
+        -0.028164728105261366,
+        0.019586553063618062
+      ],
+      "goal_deg_deg_mm": [
+        -10.848599999926668,
+        -1.6137200515649681,
+        19.586553063618062
+      ],
+      "source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G04_s1926112702/cycles.jsonl",
+      "source_sha256": "202ffd062cd228d3bd8a6d47ff392d8d6988cffe7903c54a193f2b903b40e34d",
+      "summary_source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G04_s1926112702/summary.json",
+      "summary_sha256": "23ae6625e210d02c8daa71a96593e74220226bc937f9014b011620f900cc5313",
+      "units": [
+        "degree",
+        "degree",
+        "micrometer"
+      ],
+      "cycles": 1600,
+      "endpoint_error_A_deg_B_deg_C_um": [
+        -0.010800000073333038,
+        -0.00627691797843255,
+        -0.17222177569209407
+      ],
+      "last200_rmse_A_deg_B_deg_C_um": [
+        0.01080000007333304,
+        0.006276917978432557,
+        1.2454950831216633
+      ],
+      "last200_max_abs_A_deg_B_deg_C_um": [
+        0.010800000073333038,
+        0.00627691797843255,
+        1.9114144786129827
+      ],
+      "last200_peak_to_peak_A_deg_B_deg_C_um": [
+        0.0,
+        0.0,
+        2.726302074851361
+      ],
+      "checkpoint": null,
+      "checkpoint_sha256": "7cfcaef5c0afbdfdd1051140e2ce9a378534eed3bdb314c1cc37589409b002e6",
+      "far_checkpoint_sha256": "6cc389df3786f1f34c43cf65d6dc17fe910ab342fae8d84c8e37cea6a7db6c11"
+    },
+    {
+      "model": "historical_full_start",
+      "job": "G05_s1926112701",
+      "target": "G05",
+      "seed": 1926112701,
+      "goal_si": [
+        -0.19173139964735395,
+        0.06517057486338801,
+        0.01952069876695938
+      ],
+      "goal_deg_deg_mm": [
+        -10.985399999929461,
+        3.7339988881135047,
+        19.52069876695938
+      ],
+      "source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G05_s1926112701/cycles.jsonl",
+      "source_sha256": "d7f91acfa96e9f9cee734bb1c2b090c7deecb4ccdbc0865cef14ae02d88f0ede",
+      "summary_source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G05_s1926112701/summary.json",
+      "summary_sha256": "12d31f4b29a3a5fa67c37ddd15230228ddf709e26a88fa3afb0a9678ab6a1597",
+      "units": [
+        "degree",
+        "degree",
+        "micrometer"
+      ],
+      "cycles": 1600,
+      "endpoint_error_A_deg_B_deg_C_um": [
+        0.005399999929460719,
+        -0.006494236389038566,
+        1.3476132775878114
+      ],
+      "last200_rmse_A_deg_B_deg_C_um": [
+        0.0053999999294607115,
+        0.006494236389038558,
+        2.524557329477357
+      ],
+      "last200_max_abs_A_deg_B_deg_C_um": [
+        0.005399999929460719,
+        0.006494236389038566,
+        3.306163618713498
+      ],
+      "last200_peak_to_peak_A_deg_B_deg_C_um": [
+        0.0,
+        0.0,
+        1.9585503411256866
+      ],
+      "checkpoint": null,
+      "checkpoint_sha256": "7cfcaef5c0afbdfdd1051140e2ce9a378534eed3bdb314c1cc37589409b002e6",
+      "far_checkpoint_sha256": "6cc389df3786f1f34c43cf65d6dc17fe910ab342fae8d84c8e37cea6a7db6c11"
+    },
+    {
+      "model": "historical_full_start",
+      "job": "G05_s1926112702",
+      "target": "G05",
+      "seed": 1926112702,
+      "goal_si": [
+        -0.19173139964735395,
+        0.06517057486338801,
+        0.01952069876695938
+      ],
+      "goal_deg_deg_mm": [
+        -10.985399999929461,
+        3.7339988881135047,
+        19.52069876695938
+      ],
+      "source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G05_s1926112702/cycles.jsonl",
+      "source_sha256": "37952a805ad0813f5e3fd4019a5aba42156323e167852bbc1edfa5995f232152",
+      "summary_source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G05_s1926112702/summary.json",
+      "summary_sha256": "8be887387b8ac3dd646ad247a5e21f7b17241eabc38c4c2c33fc9dd8512602d9",
+      "units": [
+        "degree",
+        "degree",
+        "micrometer"
+      ],
+      "cycles": 1600,
+      "endpoint_error_A_deg_B_deg_C_um": [
+        0.005399999929460719,
+        0.008500666628435294,
+        1.5356341103363036
+      ],
+      "last200_rmse_A_deg_B_deg_C_um": [
+        0.0053999999294607115,
+        0.008500666628435283,
+        3.716308579639516
+      ],
+      "last200_max_abs_A_deg_B_deg_C_um": [
+        0.005399999929460719,
+        0.008500666628435294,
+        5.217708751658279
+      ],
+      "last200_peak_to_peak_A_deg_B_deg_C_um": [
+        0.0,
+        0.0,
+        6.361371507988878
+      ],
+      "checkpoint": null,
+      "checkpoint_sha256": "7cfcaef5c0afbdfdd1051140e2ce9a378534eed3bdb314c1cc37589409b002e6",
+      "far_checkpoint_sha256": "6cc389df3786f1f34c43cf65d6dc17fe910ab342fae8d84c8e37cea6a7db6c11"
+    },
+    {
+      "model": "historical_full_start",
+      "job": "G06_s1926112701",
+      "target": "G06",
+      "seed": 1926112701,
+      "goal_si": [
+        -0.0996513189696632,
+        0.09391861163190815,
+        0.01976169446934272
+      ],
+      "goal_deg_deg_mm": [
+        -5.70959999987366,
+        5.381140064236618,
+        19.76169446934272
+      ],
+      "source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G06_s1926112701/cycles.jsonl",
+      "source_sha256": "a03f5dc9651567010da81415e46d93a7a3407e8d008cfee9e30e5ba8ba5fb06a",
+      "summary_source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G06_s1926112701/summary.json",
+      "summary_sha256": "504788f9d31e51440f11156407213aaa8a16fb949f7eb72321646116bfbeea72",
+      "units": [
+        "degree",
+        "degree",
+        "micrometer"
+      ],
+      "cycles": 1600,
+      "endpoint_error_A_deg_B_deg_C_um": [
+        -0.005400000126339677,
+        -0.0036353572634979514,
+        -3.180555119207895
+      ],
+      "last200_rmse_A_deg_B_deg_C_um": [
+        0.005400000126339689,
+        0.003635357263497954,
+        2.2860301107909473
+      ],
+      "last200_max_abs_A_deg_B_deg_C_um": [
+        0.005400000126339677,
+        0.0036353572634979514,
+        3.180555119207895
+      ],
+      "last200_peak_to_peak_A_deg_B_deg_C_um": [
+        0.0,
+        0.0,
+        2.600954853019033
+      ],
+      "checkpoint": null,
+      "checkpoint_sha256": "7cfcaef5c0afbdfdd1051140e2ce9a378534eed3bdb314c1cc37589409b002e6",
+      "far_checkpoint_sha256": "6cc389df3786f1f34c43cf65d6dc17fe910ab342fae8d84c8e37cea6a7db6c11"
+    },
+    {
+      "model": "historical_full_start",
+      "job": "G06_s1926112702",
+      "target": "G06",
+      "seed": 1926112702,
+      "goal_si": [
+        -0.0996513189696632,
+        0.09391861163190815,
+        0.01976169446934272
+      ],
+      "goal_deg_deg_mm": [
+        -5.70959999987366,
+        5.381140064236618,
+        19.76169446934272
+      ],
+      "source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G06_s1926112702/cycles.jsonl",
+      "source_sha256": "0d303219ced9ff42e88f47a1d9360c201d9947a66d557131c4ee9e1d7fdac4c0",
+      "summary_source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G06_s1926112702/summary.json",
+      "summary_sha256": "90643e37a4c94c0642af98d2b1b6d1d0b1afb02ba9124aa35d336e556a047e85",
+      "units": [
+        "degree",
+        "degree",
+        "micrometer"
+      ],
+      "cycles": 1600,
+      "endpoint_error_A_deg_B_deg_C_um": [
+        -0.005400000126339677,
+        0.0038582981566932517,
+        -3.055207897375567
+      ],
+      "last200_rmse_A_deg_B_deg_C_um": [
+        0.005400000126339689,
+        0.00385829815669325,
+        3.05520789737556
+      ],
+      "last200_max_abs_A_deg_B_deg_C_um": [
+        0.005400000126339677,
+        0.0038582981566932517,
+        3.055207897375567
+      ],
+      "last200_peak_to_peak_A_deg_B_deg_C_um": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "checkpoint": null,
+      "checkpoint_sha256": "7cfcaef5c0afbdfdd1051140e2ce9a378534eed3bdb314c1cc37589409b002e6",
+      "far_checkpoint_sha256": "6cc389df3786f1f34c43cf65d6dc17fe910ab342fae8d84c8e37cea6a7db6c11"
+    },
+    {
+      "model": "historical_full_start",
+      "job": "G07_s1926112701",
+      "target": "G07",
+      "seed": 1926112701,
+      "goal_si": [
+        0.03499734216465323,
+        -0.002624284621911993,
+        0.019986050328016328
+      ],
+      "goal_deg_deg_mm": [
+        2.0052000002098707,
+        -0.15036043307664215,
+        19.98605032801633
+      ],
+      "source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G07_s1926112701/cycles.jsonl",
+      "source_sha256": "3a6efc80e7b4ed810c5d6011b19d387648e5087dba025ced010406cff4dc8aed",
+      "summary_source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G07_s1926112701/summary.json",
+      "summary_sha256": "8787c2dce92ad9316fa2be416dfe17a42c8c9ed9bd1281306f4e0a7aea38c5ae",
+      "units": [
+        "degree",
+        "degree",
+        "micrometer"
+      ],
+      "cycles": 1600,
+      "endpoint_error_A_deg_B_deg_C_um": [
+        -0.010800000209870708,
+        0.0003618682308470511,
+        -5.31145788696108
+      ],
+      "last200_rmse_A_deg_B_deg_C_um": [
+        0.010800000209870713,
+        0.0003618682308470504,
+        5.311457886961076
+      ],
+      "last200_max_abs_A_deg_B_deg_C_um": [
+        0.010800000209870708,
+        0.0003618682308470511,
+        5.31145788696108
+      ],
+      "last200_peak_to_peak_A_deg_B_deg_C_um": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "checkpoint": null,
+      "checkpoint_sha256": "7cfcaef5c0afbdfdd1051140e2ce9a378534eed3bdb314c1cc37589409b002e6",
+      "far_checkpoint_sha256": "6cc389df3786f1f34c43cf65d6dc17fe910ab342fae8d84c8e37cea6a7db6c11"
+    },
+    {
+      "model": "historical_full_start",
+      "job": "G07_s1926112702",
+      "target": "G07",
+      "seed": 1926112702,
+      "goal_si": [
+        0.03499734216465323,
+        -0.002624284621911993,
+        0.019986050328016328
+      ],
+      "goal_deg_deg_mm": [
+        2.0052000002098707,
+        -0.15036043307664215,
+        19.98605032801633
+      ],
+      "source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G07_s1926112702/cycles.jsonl",
+      "source_sha256": "a620833ca920618dc491b783329c17ec9588cf7994ca78d6b4e64b9be81b4ee9",
+      "summary_source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G07_s1926112702/summary.json",
+      "summary_sha256": "1f6ab7d03bc6268ff8285eb9157e65b2ba8e90bd38de6bb9c529670af04615d7",
+      "units": [
+        "degree",
+        "degree",
+        "micrometer"
+      ],
+      "cycles": 1600,
+      "endpoint_error_A_deg_B_deg_C_um": [
+        -0.010800000209870708,
+        0.007855737642813665,
+        -7.00364538169751
+      ],
+      "last200_rmse_A_deg_B_deg_C_um": [
+        0.010800000209870713,
+        0.00785573764281366,
+        7.689927646801929
+      ],
+      "last200_max_abs_A_deg_B_deg_C_um": [
+        0.010800000209870708,
+        0.007855737642813665,
+        8.319791210933403
+      ],
+      "last200_peak_to_peak_A_deg_B_deg_C_um": [
+        0.0,
+        0.0,
+        1.316145829235893
+      ],
+      "checkpoint": null,
+      "checkpoint_sha256": "7cfcaef5c0afbdfdd1051140e2ce9a378534eed3bdb314c1cc37589409b002e6",
+      "far_checkpoint_sha256": "6cc389df3786f1f34c43cf65d6dc17fe910ab342fae8d84c8e37cea6a7db6c11"
+    },
+    {
+      "model": "historical_full_start",
+      "job": "G08_s1926112701",
+      "target": "G08",
+      "seed": 1926112701,
+      "goal_si": [
+        0.036756634050619255,
+        0.10896757767218859,
+        0.019817082273001874
+      ],
+      "goal_deg_deg_mm": [
+        2.106000000207335,
+        6.24338230438039,
+        19.817082273001873
+      ],
+      "source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G08_s1926112701/cycles.jsonl",
+      "source_sha256": "1c9d72544938991bbdc9b851f1808aae96f27401d0004e3bb46c347f81e0bb88",
+      "summary_source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G08_s1926112701/summary.json",
+      "summary_sha256": "66eae57a1b068ca0ce8d332f5c6d08c2d5de201fbdc4da701b1dbc24bbbb4445",
+      "units": [
+        "degree",
+        "degree",
+        "micrometer"
+      ],
+      "cycles": 1600,
+      "endpoint_error_A_deg_B_deg_C_um": [
+        -0.005400000207334887,
+        0.011618579659135264,
+        -5.295789499651704
+      ],
+      "last200_rmse_A_deg_B_deg_C_um": [
+        0.005400000207334894,
+        0.01161857965913525,
+        4.9849462519143035
+      ],
+      "last200_max_abs_A_deg_B_deg_C_um": [
+        0.005400000207334887,
+        0.011618579659135264,
+        5.295789499651704
+      ],
+      "last200_peak_to_peak_A_deg_B_deg_C_um": [
+        0.0,
+        0.0,
+        0.6424045118897936
+      ],
+      "checkpoint": null,
+      "checkpoint_sha256": "7cfcaef5c0afbdfdd1051140e2ce9a378534eed3bdb314c1cc37589409b002e6",
+      "far_checkpoint_sha256": "6cc389df3786f1f34c43cf65d6dc17fe910ab342fae8d84c8e37cea6a7db6c11"
+    },
+    {
+      "model": "historical_full_start",
+      "job": "G08_s1926112702",
+      "target": "G08",
+      "seed": 1926112702,
+      "goal_si": [
+        0.036756634050619255,
+        0.10896757767218859,
+        0.019817082273001874
+      ],
+      "goal_deg_deg_mm": [
+        2.106000000207335,
+        6.24338230438039,
+        19.817082273001873
+      ],
+      "source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G08_s1926112702/cycles.jsonl",
+      "source_sha256": "e7315f3bc9d9521d309424f9f5b78512a64efe1e97f5b00dbaa1759200fe5cb6",
+      "summary_source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G08_s1926112702/summary.json",
+      "summary_sha256": "df67b49f5ab5d3972ded699033d5be5b1e578dc1493e3ac89bf46cc4ef070021",
+      "units": [
+        "degree",
+        "degree",
+        "micrometer"
+      ],
+      "cycles": 1600,
+      "endpoint_error_A_deg_B_deg_C_um": [
+        -0.005400000207334887,
+        0.011618579659135264,
+        -4.6533849877619105
+      ],
+      "last200_rmse_A_deg_B_deg_C_um": [
+        0.005400000207334894,
+        0.01161857965913525,
+        4.9849462519143035
+      ],
+      "last200_max_abs_A_deg_B_deg_C_um": [
+        0.005400000207334887,
+        0.011618579659135264,
+        5.295789499651704
+      ],
+      "last200_peak_to_peak_A_deg_B_deg_C_um": [
+        0.0,
+        0.0,
+        0.6424045118897936
+      ],
+      "checkpoint": null,
+      "checkpoint_sha256": "7cfcaef5c0afbdfdd1051140e2ce9a378534eed3bdb314c1cc37589409b002e6",
+      "far_checkpoint_sha256": "6cc389df3786f1f34c43cf65d6dc17fe910ab342fae8d84c8e37cea6a7db6c11"
+    },
+    {
+      "model": "historical_full_start",
+      "job": "G09_s1926112701",
+      "target": "G09",
+      "seed": 1926112701,
+      "goal_si": [
+        -0.014545573982762792,
+        -0.1502616982503136,
+        0.019680124764713376
+      ],
+      "goal_deg_deg_mm": [
+        -0.8333999998076036,
+        -8.609361132211276,
+        19.680124764713376
+      ],
+      "source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G09_s1926112701/cycles.jsonl",
+      "source_sha256": "d61717ddafe4a3316989cbe907fe7792a36357319836b753004b48b8593a17fd",
+      "summary_source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G09_s1926112701/summary.json",
+      "summary_sha256": "b8c48e80829c717e5b92cdda18fc434a800c0a4aa1da9f4997a82cbf6ee8c4b7",
+      "units": [
+        "degree",
+        "degree",
+        "micrometer"
+      ],
+      "cycles": 1600,
+      "endpoint_error_A_deg_B_deg_C_um": [
+        -0.007200000192396416,
+        0.0068671786498626375,
+        -5.5778207147447745
+      ],
+      "last200_rmse_A_deg_B_deg_C_um": [
+        0.007200000192396426,
+        0.006867178649862653,
+        4.963565087494206
+      ],
+      "last200_max_abs_A_deg_B_deg_C_um": [
+        0.007200000192396416,
+        0.0068671786498626375,
+        5.5778207147447745
+      ],
+      "last200_peak_to_peak_A_deg_B_deg_C_um": [
+        0.0,
+        0.0,
+        1.3161458292394457
+      ],
+      "checkpoint": null,
+      "checkpoint_sha256": "7cfcaef5c0afbdfdd1051140e2ce9a378534eed3bdb314c1cc37589409b002e6",
+      "far_checkpoint_sha256": "6cc389df3786f1f34c43cf65d6dc17fe910ab342fae8d84c8e37cea6a7db6c11"
+    },
+    {
+      "model": "historical_full_start",
+      "job": "G09_s1926112702",
+      "target": "G09",
+      "seed": 1926112702,
+      "goal_si": [
+        -0.014545573982762792,
+        -0.1502616982503136,
+        0.019680124764713376
+      ],
+      "goal_deg_deg_mm": [
+        -0.8333999998076036,
+        -8.609361132211276,
+        19.680124764713376
+      ],
+      "source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G09_s1926112702/cycles.jsonl",
+      "source_sha256": "06a7e359c499af1023169bbd3aa58ee9f4f2f6d88328508b0f406e479b646a59",
+      "summary_source": "runs/20261128/xz_oscillation_v5/full_start/tasks/G09_s1926112702/summary.json",
+      "summary_sha256": "8aea6a12d6246db72c1c14f9c65b59d89e6212ce8834829de7f48052b9b9f98c",
+      "units": [
+        "degree",
+        "degree",
+        "micrometer"
+      ],
+      "cycles": 1600,
+      "endpoint_error_A_deg_B_deg_C_um": [
+        -0.021600000192396385,
+        -0.0006446637639001551,
+        -8.319791192324288
+      ],
+      "last200_rmse_A_deg_B_deg_C_um": [
+        0.021600000192396367,
+        0.0006446637639001559,
+        9.707770590374528
+      ],
+      "last200_max_abs_A_deg_B_deg_C_um": [
+        0.021600000192396385,
+        0.0006446637639001551,
+        10.920746045339769
+      ],
+      "last200_peak_to_peak_A_deg_B_deg_C_um": [
+        0.0,
+        0.0,
+        2.6009548530154802
+      ],
+      "checkpoint": null,
+      "checkpoint_sha256": "7cfcaef5c0afbdfdd1051140e2ce9a378534eed3bdb314c1cc37589409b002e6",
+      "far_checkpoint_sha256": "6cc389df3786f1f34c43cf65d6dc17fe910ab342fae8d84c8e37cea6a7db6c11"
+    }
+  ],
+  "figures": [
+    "abc_error_overview.png",
+    "abc_error_overview.svg",
+    "a_axis_error.png",
+    "a_axis_error.svg",
+    "b_axis_error.png",
+    "b_axis_error.svg",
+    "c_axis_error.png",
+    "c_axis_error.svg",
+    "g04_abc_error_detail.png",
+    "g04_abc_error_detail.svg",
+    "full_start_20_abc_errors.png",
+    "full_start_20_abc_errors.svg"
+  ],
+  "scope": "Historical trajectories; no v3 learned-policy closed-loop data; final-goal state error, not command tracking error"
+}
