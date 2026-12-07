@@ -1,0 +1,229 @@
+{
+  "status": "implemented_and_minimally_verified_not_adopted",
+  "regression": {
+    "passed": true,
+    "tests": 7,
+    "failures": 0,
+    "errors": 0
+  },
+  "original_pending_cases": 24,
+  "original_zero_cancellation_witnesses": 18,
+  "teacher_cases": [
+    {
+      "kind": "offline_teacher_closed_loop_not_learned_policy",
+      "case": "E40_high_r0_z15",
+      "source_spec": "row:35",
+      "ticks": 18,
+      "substeps": 450,
+      "initial_world_error_um": 15.006434255735329,
+      "final_world_error_um": 1.8849624375634217,
+      "initial_axis_abs_Adeg_Bdeg_Cum": [
+        0.003336243506284958,
+        0.003092705088291722,
+        14.887533180116264
+      ],
+      "final_axis_abs_Adeg_Bdeg_Cum": [
+        0.003336243506284958,
+        0.003092705088291722,
+        0.018218990267826474
+      ],
+      "maximum_actual_penetration_um": 0.08847181607312302,
+      "maximum_preview_including_asym_penetration_um": 0.08847181607312302,
+      "outside_actual_substeps": 347,
+      "encoder_settled": true,
+      "stable_teacher_ticks": 10,
+      "full_axis_direction_reversals": [
+        0,
+        0,
+        0
+      ],
+      "tail250_axis_motion_counts": [
+        0,
+        0,
+        0
+      ],
+      "final_local_search_error_um": 1.8849624,
+      "global_optimality_proven": false,
+      "approach_speed_gate": "deferred",
+      "puncture_safety_verified": false,
+      "training_updates": 0,
+      "near_surface_moving_zero_checks": 6,
+      "checks": {
+        "settled": true,
+        "tail_no_motion": true,
+        "geometric_depth": true,
+        "preview_depth": true,
+        "original_world_error": true,
+        "no_error_regression": true
+      },
+      "status": "passed"
+    },
+    {
+      "kind": "offline_teacher_closed_loop_not_learned_policy",
+      "case": "E41_upper_r3_s1",
+      "source_spec": "terminal:E41_upper_r3_s1",
+      "ticks": 17,
+      "substeps": 425,
+      "initial_world_error_um": 8.485224455716404,
+      "final_world_error_um": 1.5318541252072382,
+      "initial_axis_abs_Adeg_Bdeg_Cum": [
+        0.0012099151626894992,
+        0.004032793626421982,
+        8.301963501707727
+      ],
+      "final_axis_abs_Adeg_Bdeg_Cum": [
+        0.0012099151626894992,
+        0.003472136664790375,
+        0.07605206896535432
+      ],
+      "maximum_actual_penetration_um": 0.017486601846801977,
+      "maximum_preview_including_asym_penetration_um": 0.017486601846801977,
+      "outside_actual_substeps": 308,
+      "encoder_settled": true,
+      "stable_teacher_ticks": 10,
+      "full_axis_direction_reversals": [
+        0,
+        0,
+        0
+      ],
+      "tail250_axis_motion_counts": [
+        0,
+        0,
+        0
+      ],
+      "final_local_search_error_um": 1.53185422,
+      "global_optimality_proven": false,
+      "approach_speed_gate": "deferred",
+      "puncture_safety_verified": false,
+      "training_updates": 0,
+      "near_surface_moving_zero_checks": 6,
+      "checks": {
+        "settled": true,
+        "tail_no_motion": true,
+        "geometric_depth": true,
+        "preview_depth": true,
+        "original_world_error": true,
+        "no_error_regression": true
+      },
+      "status": "passed"
+    },
+    {
+      "kind": "offline_teacher_closed_loop_not_learned_policy",
+      "case": "reuse_E40_supplement1_AB1_near_recede_0011",
+      "source_spec": "row:0",
+      "ticks": 17,
+      "substeps": 425,
+      "initial_world_error_um": 9.247503708566738,
+      "final_world_error_um": 2.75687909020434,
+      "initial_axis_abs_Adeg_Bdeg_Cum": [
+        0.008736243506284916,
+        0.0039951784401358855,
+        8.35380924210996
+      ],
+      "final_axis_abs_Adeg_Bdeg_Cum": [
+        0.005663756493715039,
+        0.0035063414725439988,
+        0.12789780936758866
+      ],
+      "maximum_actual_penetration_um": 0.06330008859925589,
+      "maximum_preview_including_asym_penetration_um": 0.06330008859925589,
+      "outside_actual_substeps": 325,
+      "encoder_settled": true,
+      "stable_teacher_ticks": 10,
+      "full_axis_direction_reversals": [
+        0,
+        0,
+        0
+      ],
+      "tail250_axis_motion_counts": [
+        0,
+        0,
+        0
+      ],
+      "final_local_search_error_um": 2.75687894,
+      "global_optimality_proven": false,
+      "approach_speed_gate": "deferred",
+      "puncture_safety_verified": false,
+      "training_updates": 0,
+      "near_surface_moving_zero_checks": 6,
+      "checks": {
+        "settled": true,
+        "tail_no_motion": true,
+        "geometric_depth": true,
+        "preview_depth": true,
+        "original_world_error": true,
+        "no_error_regression": true
+      },
+      "status": "passed"
+    },
+    {
+      "kind": "offline_teacher_closed_loop_not_learned_policy",
+      "case": "reuse_E40_targeted_AB12_recede_0016",
+      "source_spec": "row:16",
+      "ticks": 17,
+      "substeps": 425,
+      "initial_world_error_um": 10.617130069249534,
+      "final_world_error_um": 1.7282877733839643,
+      "initial_axis_abs_Adeg_Bdeg_Cum": [
+        0.010536243506284836,
+        0.006175269648480691,
+        9.340918614042515
+      ],
+      "final_axis_abs_Adeg_Bdeg_Cum": [
+        0.003863756493715119,
+        0.0014940461863796799,
+        0.25324503120233155
+      ],
+      "maximum_actual_penetration_um": 0.0,
+      "maximum_preview_including_asym_penetration_um": 0.0,
+      "outside_actual_substeps": 0,
+      "encoder_settled": true,
+      "stable_teacher_ticks": 10,
+      "full_axis_direction_reversals": [
+        0,
+        0,
+        0
+      ],
+      "tail250_axis_motion_counts": [
+        0,
+        0,
+        0
+      ],
+      "final_local_search_error_um": 1.72828761,
+      "global_optimality_proven": false,
+      "approach_speed_gate": "deferred",
+      "puncture_safety_verified": false,
+      "training_updates": 0,
+      "near_surface_moving_zero_checks": 6,
+      "checks": {
+        "settled": true,
+        "tail_no_motion": true,
+        "geometric_depth": true,
+        "preview_depth": true,
+        "original_world_error": true,
+        "no_error_regression": true
+      },
+      "status": "passed"
+    }
+  ],
+  "frozen_files_verified": 2014,
+  "frozen_files_unchanged": true,
+  "dual_logs": {
+    "events": 41,
+    "copies": 82,
+    "independently_reopened": true
+  },
+  "training_updates": 0,
+  "new_checkpoints": 0,
+  "new_training_labels": 0,
+  "full14_new_policy_validation": false,
+  "current_model_unchanged": true,
+  "approach_speed_gate": "deferred",
+  "puncture_safety_verified": false,
+  "limitations": [
+    "finite local teacher search; no global optimality proof",
+    "initial depth>2um rejected; no dedicated recovery controller",
+    "typed handle teacher is not an admitted neural-policy training recipe",
+    "old labels need re-execution and provenance/coverage audit before training"
+  ]
+}

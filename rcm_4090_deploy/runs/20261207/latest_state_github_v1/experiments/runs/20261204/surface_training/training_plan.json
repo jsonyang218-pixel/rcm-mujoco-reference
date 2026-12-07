@@ -1,0 +1,118 @@
+{
+  "schema": "surface-training-plan/v1",
+  "recipe": "terminal-surface-oct20-fixed1200/v1",
+  "purpose": "physical_training",
+  "input_contract": {
+    "history": 2,
+    "image": "constant-zero-tokens",
+    "state": "masked-zero",
+    "oct": "xyz=0-if-valid<=0.5;valid=bool;divide=[.02,.02,.02,1]",
+    "velocity": "broadcast-history-if-needed;divide=.1",
+    "previous": "broadcast-history-if-needed;divide=.005",
+    "dtype": "float32",
+    "local_oct": false,
+    "oct_symlog": false,
+    "rf_steps": 4,
+    "predicted_steps": 16,
+    "executed_steps": 1
+  },
+  "surface_contract": {
+    "schema": "surface-target-contract/v2",
+    "teacher": "surface-lattice-preview/v2",
+    "execution": "surface-zero-axis-preserve-pending/v1",
+    "target": "original-world-surface-point/v1",
+    "target_offset_um": 0.0,
+    "target_surface_representation_tolerance_um": 0.05,
+    "maximum_penetration_um": 2.0,
+    "oct_scale_um": 20.0,
+    "world_error_limit_um": 12.5,
+    "approach_speed_gate": "deferred",
+    "stop_rule": "unchanged-best-local-target-and-encoder-settled/v1"
+  },
+  "implementation": {
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/prepare_sources.py": "12f21ca237ed9452fbcfa54bdea330822a1e19ddb5e8bb1cdc7f73e96ff2a2cf",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/generate_labels.py": "8ef2e302612b32c5da30947f2366ba374d5b92f820cf3d2068e55234020d2761",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/pack_dataset.py": "e5d74627fdee2c54149bf72f3c0467641a3005a2af88ed83434e5fb683137db4",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/surface_contract.py": "24276c30dc2d6b4325ac30830ae38028c278f436bfa2e8b36972d06f59449e11",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/surface_execution.py": "53b5fe3722c707979fc2f1150588c4903d90b0c790ef6b45aafb531074305fd5",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/surface_teacher.py": "b5a2583e4134f6cbe49ea835193ad589a306097bdb8cb9fff078060d12b8e0e9",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/surface_admission.py": "382cad87a1a2810c0c7fdfbb72119207bd61d497d6490e94209f97925df10ae3",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/guarded_surface_entry.py": "7b9b70ae375674e718e51326445b4cfc5ee23a4774475bff8091838f675dbdb9",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/surface_train.py": "a289f0ed5966870c3aec7592ab1d33a1876b047018fd6832fa8ec5f86cae1b2a",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/surface_runtime.py": "d469ed1202e09cb2819a821b5dd639a13fc29c4562362286ae10a26e1d3cebb4",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/build_plan.py": "a9968f110be410d1329851d0c559dae7516e16731d076a3fd50a0b80059961ca",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/implementation/scripts/__init__.py": "93151b59b79ba6137bf730c9d26d888b1bf73d4020dbe0ebc07cde7483f26706",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/implementation/scripts/research/__init__.py": "fcdd3ea03d50048460baacf976bbc2ebf86d17b486d8a741ebff50ec83b62d30",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/implementation/scripts/research/train_terminal_policy_guarded.py": "7b9b70ae375674e718e51326445b4cfc5ee23a4774475bff8091838f675dbdb9",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/lerobot_training/dit_rectified_flow.py": "9b73bf96d7a04107f5f8365f74703f7d00388e62b0466b16da66377675829b38",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/lerobot_training/dit_state_attention.py": "006a675fdede216d1e4832d19f279f851fa365a0518fd846944584bf8bf5133f",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/lerobot_training/eval_policy.py": "416448b00b77a71ae57decf3fa2896c87e241697e3d5b3f9bc00cf8e0489846a",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/lerobot_training/label_integrity.py": "320384e7dc3279d6c057fdc1807fe6b62672e7d6feb35ac1e8bbff49d5a7d183",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/rcm/motor_execution.py": "497fbc163854aa99af0e951e36388e0a53db8e791b6b6ae4382c7f106ed4c9b7",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/rcm/scene_v9.py": "c6b04b4aa33b653e78262feac073d48c099ce08982293eab5866571707ab7058",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/mujoco_model/motor_backend.py": "1bc2a5b79eceda9cc31bfaa49be20986e680784ad15e5ebc35fe629a453302e4",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/mujoco_model/driver_loader.py": "9de0dbcf5e2f837b89d3a366016412d3b81cfe3f5a2e856979a9f8dbb7ebeafe",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/mujoco_model/source_manifest.json": "a2aa24037df774f968bdef417984b9e4d0b1a2f8831e164d053c5dd46b73314d",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/mujoco_model/vendor/simulation_driver/ros_msg/src/robot_control/kinematics.py": "e48eb4a909208e8d1caa3ee2a7aff157de91c808730282dd17ccb17a46591530",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_quantization_recovery_v3/model.py": "be9641badf953a7f0aa1ea8064236702d3a0bc762dde81da34acb7d1fe1862e7",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_quantization_recovery_v3/campaign.py": "0f5f72016933bd83f9365cfa01e142457ad4cbd100d107f61f7d52ae472d7de1",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/scripts/research/terminal_oct_contract.py": "b90a93024b244d6cbe738428b0ad396959b0b3e125405ecb1ee82cd911a580ab",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/rcm/reference.py": "ce7dae2061e6272d0ba7d1a709a29a270456194f114f2b88a1b28a37642dc520",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/rcm/recovered_model.py": "9c23a20a18305cd1b4718f9266fa87fbe337c868a88b94b242bd4dbf7a870271",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/config.json": "72e42acb575f174baefd36063a637c9d8814782ed13c7ad7e234a3ade53997db",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/v9_alignment.json": "13954376243c1503490d43dfee451aa4498984a948cd51644dfd4dae1e06427d",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/v9_tool_mount.json": "6504207f7415780ab73530b25c483b6db2fb0bc27bbec8e39b2ddec000abb5e2",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/v9_side_profile.json": "8cc5bf048c883ba7c70630791b6319f263e7a17a85220406aad00e96e10d8f9f",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261201/policy_terminal_braking_v7/cpu_scene_v7.py": "2989281d8f668f70f41fb90939b1bc5ec4525d76b19bceaef9a7e864e45b9f75",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261201/policy_terminal_braking_v6/stage0_observability/observability_audit.json": "051cc35e3ccb972888fa9c0307a9cb980b39111a46501401989c9b5150ec9400",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261201/policy_terminal_braking_v5/implementation/common_v5.py": "6fa25a77ac9da17eeb4ebb96eb8b336b6c97c9c5b001708d0671cbcb292aa674"
+  },
+  "dataset_manifest": {
+    "path": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/dataset_manifest.json",
+    "sha256": "e81040a36f25b160a96dbd808c59380637307613d6d6be918cb8ac7e7f9248b2"
+  },
+  "initial_checkpoint": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261202/terminal_stability_repair/precision_oct20/guarded_training/training/checkpoint_1200.pth",
+  "initial_sha256": "0071e6f0c3ca5055a9bac1bf26d44f48f90fcc00e8a5b33ac6ce2b9e4cdd7160",
+  "normalization": {
+    "path": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261202/terminal_stability_repair/precision_oct20/oct20_config.json",
+    "sha256": "032d69e26574bfee41a466b0061be9091db9fec12de9684db721e1fc00090ea6"
+  },
+  "baseline_plan": {
+    "path": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261202/terminal_stability_repair/precision_oct20/adopted_baseline/plan.json",
+    "sha256": "294482454102b5c90d4125cc904e51123c2b32570b0e5047c4be6a3508120801"
+  },
+  "finetune": {
+    "updates": 1200,
+    "lr": 1e-05,
+    "weight_decay": 0.0001,
+    "batch_size": 16,
+    "seed": 2026120401,
+    "precision": "FP32",
+    "max_grad_norm": 1.0,
+    "parameters": "all-nonvision",
+    "sampling": "8-new-move+8-new-zero"
+  },
+  "selection": {
+    "step": 1200,
+    "mode": "fixed-final",
+    "fallback": false
+  },
+  "loss": {
+    "first": 1.0,
+    "sequence": 0.02,
+    "rf": 0.002,
+    "old_auxiliary_sources": []
+  },
+  "evaluation": {
+    "plan": {
+      "path": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261202/terminal_stability_repair/precision_oct20/validation14_20261203/evaluation_plan.json",
+      "sha256": "d42edb47ab919f9b9204d5973da04db9b39cf9818f682bc637e18e4e5c82725a"
+    },
+    "cycles": 240,
+    "world_limit_um": 12.5,
+    "maximum_penetration_um": 2.0,
+    "tail_zero_cycles": 200,
+    "approach_speed": "deferred",
+    "raw_margin": "diagnostic-only"
+  }
+}

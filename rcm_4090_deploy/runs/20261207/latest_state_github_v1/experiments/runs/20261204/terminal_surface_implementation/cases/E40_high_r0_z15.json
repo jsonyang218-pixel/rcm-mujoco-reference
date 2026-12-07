@@ -1,0 +1,2707 @@
+{
+  "kind": "offline_teacher_closed_loop_not_learned_policy",
+  "case": "E40_high_r0_z15",
+  "source_spec": "row:35",
+  "ticks": 18,
+  "substeps": 450,
+  "initial_world_error_um": 15.006434255735329,
+  "final_world_error_um": 1.8849624375634217,
+  "initial_axis_abs_Adeg_Bdeg_Cum": [
+    0.003336243506284958,
+    0.003092705088291722,
+    14.887533180116264
+  ],
+  "final_axis_abs_Adeg_Bdeg_Cum": [
+    0.003336243506284958,
+    0.003092705088291722,
+    0.018218990267826474
+  ],
+  "maximum_actual_penetration_um": 0.08847181607312302,
+  "maximum_preview_including_asym_penetration_um": 0.08847181607312302,
+  "outside_actual_substeps": 347,
+  "encoder_settled": true,
+  "stable_teacher_ticks": 10,
+  "full_axis_direction_reversals": [
+    0,
+    0,
+    0
+  ],
+  "tail250_axis_motion_counts": [
+    0,
+    0,
+    0
+  ],
+  "final_local_search_error_um": 1.8849624,
+  "global_optimality_proven": false,
+  "approach_speed_gate": "deferred",
+  "puncture_safety_verified": false,
+  "training_updates": 0,
+  "trace_ticks": [
+    {
+      "tick": 0,
+      "diagnostic": {
+        "contract": {
+          "schema": "surface-target-contract/v1",
+          "teacher": "surface-lattice-preview/v1",
+          "execution": "surface-zero-axis-preserve-pending/v1",
+          "target": "original-world-surface-point/v1",
+          "target_offset_um": 0.0,
+          "maximum_penetration_um": 2.0,
+          "oct_scale_um": 20.0,
+          "world_error_limit_um": 12.5,
+          "approach_speed_gate": "deferred",
+          "stop_rule": "unchanged-best-local-target-and-encoder-settled/v1"
+        },
+        "geometry": {
+          "min_gap_um": -0.08847181607312302,
+          "maximum_penetration_um": 0.08847181607312302,
+          "outside_count": 1,
+          "world_error_max_um": 15.006433987388847,
+          "endpoint_error_um": 1.8849624033858452,
+          "penetration_pass": true,
+          "speed_gate": "deferred",
+          "puncture_safety_verified": false
+        },
+        "initial_error_um": 15.006433987388847,
+        "endpoint_error_um": 1.8849624,
+        "endpoint_axis_abs_Adeg_Bdeg_Cum": [
+          0.003336243506284958,
+          0.003092705088291722,
+          0.018218990267826474
+        ],
+        "chosen_handles": [
+          0,
+          0,
+          51,
+          0
+        ],
+        "pending_target_retained": false,
+        "mode": "move",
+        "candidates_enumerated": 152,
+        "endpoints_ranked": 130,
+        "candidates_preview_rejected": [],
+        "global_lattice_optimum_proven": false,
+        "raw_relative_representative_deg_deg_mm": [
+          0.0,
+          0.0,
+          0.014869314189848437
+        ],
+        "training_label_admitted": false,
+        "offline_privileged_teacher": true
+      },
+      "motor": {
+        "driver": {
+          "variant": "g10",
+          "control_gear": 10,
+          "kinematics_path": "/home/him1/mujoco_bc/rcm_4090_deploy/mujoco_model/vendor/simulation_driver/ros_msg/src/robot_control/kinematics.py",
+          "kinematics_sha256": "e48eb4a909208e8d1caa3ee2a7aff157de91c808730282dd17ccb17a46591530"
+        },
+        "step_index": 2,
+        "start_time_s": 0.1,
+        "end_time_s": 0.15000000000000002,
+        "duration_s": 0.05,
+        "integration_steps": 25,
+        "tau_s": 0.04,
+        "requested_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.019875055493722052
+        ],
+        "commanded_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "requested_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "handles_ABCE": [
+          0,
+          0,
+          51,
+          0
+        ],
+        "quantized_target_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_before_robot_ABCE": [
+          587,
+          1902392,
+          2161998,
+          0
+        ],
+        "actual_after_robot_ABCE": [
+          587,
+          1902392,
+          2162675,
+          0
+        ],
+        "actual_before_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.019875055493722052
+        ],
+        "actual_after_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.019885663002369606
+        ],
+        "actual_velocity_rad_rad_m_per_s": [
+          0.0,
+          0.0,
+          0.0002121501729510783
+        ],
+        "tip_rcm_radius_before_mm": 23.875055363360936,
+        "tip_rcm_radius_after_mm": 23.885662872008496,
+        "tip_displacement_um": 10.607508647559687,
+        "status": "moving",
+        "fault": null,
+        "execution_contract": "surface-zero-axis-preserve-pending/v1",
+        "pending_before_robot_ABCE": [
+          587,
+          1902392,
+          2162572,
+          0
+        ]
+      },
+      "actual_error_um": 4.67673401970938
+    },
+    {
+      "tick": 1,
+      "diagnostic": {
+        "contract": {
+          "schema": "surface-target-contract/v1",
+          "teacher": "surface-lattice-preview/v1",
+          "execution": "surface-zero-axis-preserve-pending/v1",
+          "target": "original-world-surface-point/v1",
+          "target_offset_um": 0.0,
+          "maximum_penetration_um": 2.0,
+          "oct_scale_um": 20.0,
+          "world_error_limit_um": 12.5,
+          "approach_speed_gate": "deferred",
+          "stop_rule": "unchanged-best-local-target-and-encoder-settled/v1"
+        },
+        "geometry": {
+          "min_gap_um": -0.08847181607312302,
+          "maximum_penetration_um": 0.08847181607312302,
+          "outside_count": 1,
+          "world_error_max_um": 4.6767337630984755,
+          "endpoint_error_um": 1.8849624033858452,
+          "penetration_pass": true,
+          "speed_gate": "deferred",
+          "puncture_safety_verified": false
+        },
+        "initial_error_um": 4.6767337630984755,
+        "endpoint_error_um": 1.8849624,
+        "endpoint_axis_abs_Adeg_Bdeg_Cum": [
+          0.003336243506284958,
+          0.003092705088291722,
+          0.018218990267826474
+        ],
+        "chosen_handles": [
+          0,
+          0,
+          51,
+          0
+        ],
+        "pending_target_retained": true,
+        "mode": "continue",
+        "candidates_enumerated": 125,
+        "endpoints_ranked": 103,
+        "candidates_preview_rejected": [],
+        "global_lattice_optimum_proven": false,
+        "raw_relative_representative_deg_deg_mm": [
+          0.0,
+          0.0,
+          0.004261805542294522
+        ],
+        "training_label_admitted": false,
+        "offline_privileged_teacher": true
+      },
+      "motor": {
+        "driver": {
+          "variant": "g10",
+          "control_gear": 10,
+          "kinematics_path": "/home/him1/mujoco_bc/rcm_4090_deploy/mujoco_model/vendor/simulation_driver/ros_msg/src/robot_control/kinematics.py",
+          "kinematics_sha256": "e48eb4a909208e8d1caa3ee2a7aff157de91c808730282dd17ccb17a46591530"
+        },
+        "step_index": 3,
+        "start_time_s": 0.15000000000000002,
+        "end_time_s": 0.2,
+        "duration_s": 0.05,
+        "integration_steps": 25,
+        "tau_s": 0.04,
+        "requested_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.019885663002369606
+        ],
+        "commanded_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "requested_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "handles_ABCE": [
+          0,
+          0,
+          51,
+          0
+        ],
+        "quantized_target_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_before_robot_ABCE": [
+          587,
+          1902392,
+          2162675,
+          0
+        ],
+        "actual_after_robot_ABCE": [
+          587,
+          1902392,
+          2162869,
+          0
+        ],
+        "actual_before_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.019885663002369606
+        ],
+        "actual_after_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.019888702672499037
+        ],
+        "actual_velocity_rad_rad_m_per_s": [
+          0.0,
+          0.0,
+          6.079340258861865e-05
+        ],
+        "tip_rcm_radius_before_mm": 23.885662872008496,
+        "tip_rcm_radius_after_mm": 23.888702542137928,
+        "tip_displacement_um": 3.0396701294317006,
+        "status": "moving",
+        "fault": null,
+        "execution_contract": "surface-zero-axis-preserve-pending/v1",
+        "pending_before_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ]
+      },
+      "actual_error_um": 2.256406002098765
+    },
+    {
+      "tick": 2,
+      "diagnostic": {
+        "contract": {
+          "schema": "surface-target-contract/v1",
+          "teacher": "surface-lattice-preview/v1",
+          "execution": "surface-zero-axis-preserve-pending/v1",
+          "target": "original-world-surface-point/v1",
+          "target_offset_um": 0.0,
+          "maximum_penetration_um": 2.0,
+          "oct_scale_um": 20.0,
+          "world_error_limit_um": 12.5,
+          "approach_speed_gate": "deferred",
+          "stop_rule": "unchanged-best-local-target-and-encoder-settled/v1"
+        },
+        "geometry": {
+          "min_gap_um": -0.08847181607312302,
+          "maximum_penetration_um": 0.08847181607312302,
+          "outside_count": 1,
+          "world_error_max_um": 2.2564058292453866,
+          "endpoint_error_um": 1.8849624033858452,
+          "penetration_pass": true,
+          "speed_gate": "deferred",
+          "puncture_safety_verified": false
+        },
+        "initial_error_um": 2.2564058292453866,
+        "endpoint_error_um": 1.8849624,
+        "endpoint_axis_abs_Adeg_Bdeg_Cum": [
+          0.003336243506284958,
+          0.003092705088291722,
+          0.018218990267826474
+        ],
+        "chosen_handles": [
+          0,
+          0,
+          51,
+          0
+        ],
+        "pending_target_retained": true,
+        "mode": "continue",
+        "candidates_enumerated": 125,
+        "endpoints_ranked": 103,
+        "candidates_preview_rejected": [],
+        "global_lattice_optimum_proven": false,
+        "raw_relative_representative_deg_deg_mm": [
+          0.0,
+          0.0,
+          0.0012221354128635897
+        ],
+        "training_label_admitted": false,
+        "offline_privileged_teacher": true
+      },
+      "motor": {
+        "driver": {
+          "variant": "g10",
+          "control_gear": 10,
+          "kinematics_path": "/home/him1/mujoco_bc/rcm_4090_deploy/mujoco_model/vendor/simulation_driver/ros_msg/src/robot_control/kinematics.py",
+          "kinematics_sha256": "e48eb4a909208e8d1caa3ee2a7aff157de91c808730282dd17ccb17a46591530"
+        },
+        "step_index": 4,
+        "start_time_s": 0.2,
+        "end_time_s": 0.25,
+        "duration_s": 0.05,
+        "integration_steps": 25,
+        "tau_s": 0.04,
+        "requested_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.019888702672499037
+        ],
+        "commanded_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "requested_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "handles_ABCE": [
+          0,
+          0,
+          51,
+          0
+        ],
+        "quantized_target_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_before_robot_ABCE": [
+          587,
+          1902392,
+          2162869,
+          0
+        ],
+        "actual_after_robot_ABCE": [
+          587,
+          1902392,
+          2162925,
+          0
+        ],
+        "actual_before_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.019888702672499037
+        ],
+        "actual_after_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.019889580103051863
+        ],
+        "actual_velocity_rad_rad_m_per_s": [
+          0.0,
+          0.0,
+          1.754861105651706e-05
+        ],
+        "tip_rcm_radius_before_mm": 23.888702542137928,
+        "tip_rcm_radius_after_mm": 23.889579972690754,
+        "tip_displacement_um": 0.8774305528273123,
+        "status": "moving",
+        "fault": null,
+        "execution_contract": "surface-zero-axis-preserve-pending/v1",
+        "pending_before_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ]
+      },
+      "actual_error_um": 1.9195061798323818
+    },
+    {
+      "tick": 3,
+      "diagnostic": {
+        "contract": {
+          "schema": "surface-target-contract/v1",
+          "teacher": "surface-lattice-preview/v1",
+          "execution": "surface-zero-axis-preserve-pending/v1",
+          "target": "original-world-surface-point/v1",
+          "target_offset_um": 0.0,
+          "maximum_penetration_um": 2.0,
+          "oct_scale_um": 20.0,
+          "world_error_limit_um": 12.5,
+          "approach_speed_gate": "deferred",
+          "stop_rule": "unchanged-best-local-target-and-encoder-settled/v1"
+        },
+        "geometry": {
+          "min_gap_um": -0.08847181607312302,
+          "maximum_penetration_um": 0.08847181607312302,
+          "outside_count": 1,
+          "world_error_max_um": 1.9195060984079741,
+          "endpoint_error_um": 1.8849624033858452,
+          "penetration_pass": true,
+          "speed_gate": "deferred",
+          "puncture_safety_verified": false
+        },
+        "initial_error_um": 1.9195060984079741,
+        "endpoint_error_um": 1.8849624,
+        "endpoint_axis_abs_Adeg_Bdeg_Cum": [
+          0.003336243506284958,
+          0.003092705088291722,
+          0.018218990267826474
+        ],
+        "chosen_handles": [
+          0,
+          0,
+          51,
+          0
+        ],
+        "pending_target_retained": true,
+        "mode": "continue",
+        "candidates_enumerated": 125,
+        "endpoints_ranked": 103,
+        "candidates_preview_rejected": [],
+        "global_lattice_optimum_proven": false,
+        "raw_relative_representative_deg_deg_mm": [
+          0.0,
+          0.0,
+          0.0003447048600377367
+        ],
+        "training_label_admitted": false,
+        "offline_privileged_teacher": true
+      },
+      "motor": {
+        "driver": {
+          "variant": "g10",
+          "control_gear": 10,
+          "kinematics_path": "/home/him1/mujoco_bc/rcm_4090_deploy/mujoco_model/vendor/simulation_driver/ros_msg/src/robot_control/kinematics.py",
+          "kinematics_sha256": "e48eb4a909208e8d1caa3ee2a7aff157de91c808730282dd17ccb17a46591530"
+        },
+        "step_index": 5,
+        "start_time_s": 0.25,
+        "end_time_s": 0.3,
+        "duration_s": 0.05,
+        "integration_steps": 25,
+        "tau_s": 0.04,
+        "requested_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.019889580103051863
+        ],
+        "commanded_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "requested_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "handles_ABCE": [
+          0,
+          0,
+          51,
+          0
+        ],
+        "quantized_target_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_before_robot_ABCE": [
+          587,
+          1902392,
+          2162925,
+          0
+        ],
+        "actual_after_robot_ABCE": [
+          587,
+          1902392,
+          2162941,
+          0
+        ],
+        "actual_before_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.019889580103051863
+        ],
+        "actual_after_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.01988983079749553
+        ],
+        "actual_velocity_rad_rad_m_per_s": [
+          0.0,
+          0.0,
+          5.013888873320327e-06
+        ],
+        "tip_rcm_radius_before_mm": 23.889579972690754,
+        "tip_rcm_radius_after_mm": 23.88983066713442,
+        "tip_displacement_um": 0.2506944436644261,
+        "status": "moving",
+        "fault": null,
+        "execution_contract": "surface-zero-axis-preserve-pending/v1",
+        "pending_before_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ]
+      },
+      "actual_error_um": 1.8882154218624232
+    },
+    {
+      "tick": 4,
+      "diagnostic": {
+        "contract": {
+          "schema": "surface-target-contract/v1",
+          "teacher": "surface-lattice-preview/v1",
+          "execution": "surface-zero-axis-preserve-pending/v1",
+          "target": "original-world-surface-point/v1",
+          "target_offset_um": 0.0,
+          "maximum_penetration_um": 2.0,
+          "oct_scale_um": 20.0,
+          "world_error_limit_um": 12.5,
+          "approach_speed_gate": "deferred",
+          "stop_rule": "unchanged-best-local-target-and-encoder-settled/v1"
+        },
+        "geometry": {
+          "min_gap_um": -0.08847181607312302,
+          "maximum_penetration_um": 0.08847181607312302,
+          "outside_count": 23,
+          "world_error_max_um": 1.8882153744741694,
+          "endpoint_error_um": 1.8849624033858452,
+          "penetration_pass": true,
+          "speed_gate": "deferred",
+          "puncture_safety_verified": false
+        },
+        "initial_error_um": 1.8882153744741694,
+        "endpoint_error_um": 1.8849624,
+        "endpoint_axis_abs_Adeg_Bdeg_Cum": [
+          0.003336243506284958,
+          0.003092705088291722,
+          0.018218990267826474
+        ],
+        "chosen_handles": [
+          0,
+          0,
+          51,
+          0
+        ],
+        "pending_target_retained": true,
+        "mode": "continue",
+        "candidates_enumerated": 125,
+        "endpoints_ranked": 103,
+        "candidates_preview_rejected": [],
+        "global_lattice_optimum_proven": false,
+        "raw_relative_representative_deg_deg_mm": [
+          0.0,
+          0.0,
+          9.401041637172036e-05
+        ],
+        "training_label_admitted": false,
+        "offline_privileged_teacher": true
+      },
+      "motor": {
+        "driver": {
+          "variant": "g10",
+          "control_gear": 10,
+          "kinematics_path": "/home/him1/mujoco_bc/rcm_4090_deploy/mujoco_model/vendor/simulation_driver/ros_msg/src/robot_control/kinematics.py",
+          "kinematics_sha256": "e48eb4a909208e8d1caa3ee2a7aff157de91c808730282dd17ccb17a46591530"
+        },
+        "step_index": 6,
+        "start_time_s": 0.3,
+        "end_time_s": 0.35,
+        "duration_s": 0.05,
+        "integration_steps": 25,
+        "tau_s": 0.04,
+        "requested_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.01988983079749553
+        ],
+        "commanded_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "requested_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "handles_ABCE": [
+          0,
+          0,
+          51,
+          0
+        ],
+        "quantized_target_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_before_robot_ABCE": [
+          587,
+          1902392,
+          2162941,
+          0
+        ],
+        "actual_after_robot_ABCE": [
+          587,
+          1902392,
+          2162945,
+          0
+        ],
+        "actual_before_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.01988983079749553
+        ],
+        "actual_after_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.019889893471106444
+        ],
+        "actual_velocity_rad_rad_m_per_s": [
+          0.0,
+          0.0,
+          1.2534722183127345e-06
+        ],
+        "tip_rcm_radius_before_mm": 23.88983066713442,
+        "tip_rcm_radius_after_mm": 23.88989334074533,
+        "tip_displacement_um": 0.06267361091340434,
+        "status": "moving",
+        "fault": null,
+        "execution_contract": "surface-zero-axis-preserve-pending/v1",
+        "pending_before_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ]
+      },
+      "actual_error_um": 1.8855266540459843
+    },
+    {
+      "tick": 5,
+      "diagnostic": {
+        "contract": {
+          "schema": "surface-target-contract/v1",
+          "teacher": "surface-lattice-preview/v1",
+          "execution": "surface-zero-axis-preserve-pending/v1",
+          "target": "original-world-surface-point/v1",
+          "target_offset_um": 0.0,
+          "maximum_penetration_um": 2.0,
+          "oct_scale_um": 20.0,
+          "world_error_limit_um": 12.5,
+          "approach_speed_gate": "deferred",
+          "stop_rule": "unchanged-best-local-target-and-encoder-settled/v1"
+        },
+        "geometry": {
+          "min_gap_um": -0.08847181607312302,
+          "maximum_penetration_um": 0.08847181607312302,
+          "outside_count": 27,
+          "world_error_max_um": 1.8855266154491415,
+          "endpoint_error_um": 1.8849624033858452,
+          "penetration_pass": true,
+          "speed_gate": "deferred",
+          "puncture_safety_verified": false
+        },
+        "initial_error_um": 1.8855266154491415,
+        "endpoint_error_um": 1.8849624,
+        "endpoint_axis_abs_Adeg_Bdeg_Cum": [
+          0.003336243506284958,
+          0.003092705088291722,
+          0.018218990267826474
+        ],
+        "chosen_handles": [
+          0,
+          0,
+          51,
+          0
+        ],
+        "pending_target_retained": true,
+        "mode": "continue",
+        "candidates_enumerated": 125,
+        "endpoints_ranked": 103,
+        "candidates_preview_rejected": [],
+        "global_lattice_optimum_proven": false,
+        "raw_relative_representative_deg_deg_mm": [
+          0.0,
+          0.0,
+          3.133680545608364e-05
+        ],
+        "training_label_admitted": false,
+        "offline_privileged_teacher": true
+      },
+      "motor": {
+        "driver": {
+          "variant": "g10",
+          "control_gear": 10,
+          "kinematics_path": "/home/him1/mujoco_bc/rcm_4090_deploy/mujoco_model/vendor/simulation_driver/ros_msg/src/robot_control/kinematics.py",
+          "kinematics_sha256": "e48eb4a909208e8d1caa3ee2a7aff157de91c808730282dd17ccb17a46591530"
+        },
+        "step_index": 7,
+        "start_time_s": 0.35,
+        "end_time_s": 0.39999999999999997,
+        "duration_s": 0.05,
+        "integration_steps": 25,
+        "tau_s": 0.04,
+        "requested_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.019889893471106444
+        ],
+        "commanded_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "requested_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "handles_ABCE": [
+          0,
+          0,
+          51,
+          0
+        ],
+        "quantized_target_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_before_robot_ABCE": [
+          587,
+          1902392,
+          2162945,
+          0
+        ],
+        "actual_after_robot_ABCE": [
+          587,
+          1902392,
+          2162946,
+          0
+        ],
+        "actual_before_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.019889893471106444
+        ],
+        "actual_after_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.019889909139509172
+        ],
+        "actual_velocity_rad_rad_m_per_s": [
+          0.0,
+          0.0,
+          3.133680545608364e-07
+        ],
+        "tip_rcm_radius_before_mm": 23.88989334074533,
+        "tip_rcm_radius_after_mm": 23.889909009148063,
+        "tip_displacement_um": 0.01566840272933176,
+        "status": "moving",
+        "fault": null,
+        "execution_contract": "surface-zero-axis-preserve-pending/v1",
+        "pending_before_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ]
+      },
+      "actual_error_um": 1.8851794551520313
+    },
+    {
+      "tick": 6,
+      "diagnostic": {
+        "contract": {
+          "schema": "surface-target-contract/v1",
+          "teacher": "surface-lattice-preview/v1",
+          "execution": "surface-zero-axis-preserve-pending/v1",
+          "target": "original-world-surface-point/v1",
+          "target_offset_um": 0.0,
+          "maximum_penetration_um": 2.0,
+          "oct_scale_um": 20.0,
+          "world_error_limit_um": 12.5,
+          "approach_speed_gate": "deferred",
+          "stop_rule": "unchanged-best-local-target-and-encoder-settled/v1"
+        },
+        "geometry": {
+          "min_gap_um": -0.08847181607312302,
+          "maximum_penetration_um": 0.08847181607312302,
+          "outside_count": 27,
+          "world_error_max_um": 1.8851794187825182,
+          "endpoint_error_um": 1.8849624033858452,
+          "penetration_pass": true,
+          "speed_gate": "deferred",
+          "puncture_safety_verified": false
+        },
+        "initial_error_um": 1.8851794187825182,
+        "endpoint_error_um": 1.8849624,
+        "endpoint_axis_abs_Adeg_Bdeg_Cum": [
+          0.003336243506284958,
+          0.003092705088291722,
+          0.018218990267826474
+        ],
+        "chosen_handles": [
+          0,
+          0,
+          51,
+          0
+        ],
+        "pending_target_retained": true,
+        "mode": "continue",
+        "candidates_enumerated": 125,
+        "endpoints_ranked": 103,
+        "candidates_preview_rejected": [],
+        "global_lattice_optimum_proven": false,
+        "raw_relative_representative_deg_deg_mm": [
+          0.0,
+          0.0,
+          1.566840272804182e-05
+        ],
+        "training_label_admitted": false,
+        "offline_privileged_teacher": true
+      },
+      "motor": {
+        "driver": {
+          "variant": "g10",
+          "control_gear": 10,
+          "kinematics_path": "/home/him1/mujoco_bc/rcm_4090_deploy/mujoco_model/vendor/simulation_driver/ros_msg/src/robot_control/kinematics.py",
+          "kinematics_sha256": "e48eb4a909208e8d1caa3ee2a7aff157de91c808730282dd17ccb17a46591530"
+        },
+        "step_index": 8,
+        "start_time_s": 0.39999999999999997,
+        "end_time_s": 0.44999999999999996,
+        "duration_s": 0.05,
+        "integration_steps": 25,
+        "tau_s": 0.04,
+        "requested_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.019889909139509172
+        ],
+        "commanded_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "requested_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "handles_ABCE": [
+          0,
+          0,
+          51,
+          0
+        ],
+        "quantized_target_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_before_robot_ABCE": [
+          587,
+          1902392,
+          2162946,
+          0
+        ],
+        "actual_after_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_before_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.019889909139509172
+        ],
+        "actual_after_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "actual_velocity_rad_rad_m_per_s": [
+          0.0,
+          0.0,
+          3.133680545608364e-07
+        ],
+        "tip_rcm_radius_before_mm": 23.889909009148063,
+        "tip_rcm_radius_after_mm": 23.889924677550788,
+        "tip_displacement_um": 0.015668402725615736,
+        "status": "holding",
+        "fault": null,
+        "execution_contract": "surface-zero-axis-preserve-pending/v1",
+        "pending_before_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ]
+      },
+      "actual_error_um": 1.8849624375634217
+    },
+    {
+      "tick": 7,
+      "diagnostic": {
+        "contract": {
+          "schema": "surface-target-contract/v1",
+          "teacher": "surface-lattice-preview/v1",
+          "execution": "surface-zero-axis-preserve-pending/v1",
+          "target": "original-world-surface-point/v1",
+          "target_offset_um": 0.0,
+          "maximum_penetration_um": 2.0,
+          "oct_scale_um": 20.0,
+          "world_error_limit_um": 12.5,
+          "approach_speed_gate": "deferred",
+          "stop_rule": "unchanged-best-local-target-and-encoder-settled/v1"
+        },
+        "geometry": {
+          "min_gap_um": -0.08847181607312302,
+          "maximum_penetration_um": 0.08847181607312302,
+          "outside_count": 27,
+          "world_error_max_um": 1.8849624033858452,
+          "endpoint_error_um": 1.8849624033858452,
+          "penetration_pass": true,
+          "speed_gate": "deferred",
+          "puncture_safety_verified": false
+        },
+        "initial_error_um": 1.8849624033858452,
+        "endpoint_error_um": 1.8849624,
+        "endpoint_axis_abs_Adeg_Bdeg_Cum": [
+          0.003336243506284958,
+          0.003092705088291722,
+          0.018218990267826474
+        ],
+        "chosen_handles": [
+          0,
+          0,
+          51,
+          0
+        ],
+        "pending_target_retained": true,
+        "mode": "continue",
+        "candidates_enumerated": 125,
+        "endpoints_ranked": 103,
+        "candidates_preview_rejected": [],
+        "global_lattice_optimum_proven": false,
+        "raw_relative_representative_deg_deg_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "training_label_admitted": false,
+        "offline_privileged_teacher": true
+      },
+      "motor": {
+        "driver": {
+          "variant": "g10",
+          "control_gear": 10,
+          "kinematics_path": "/home/him1/mujoco_bc/rcm_4090_deploy/mujoco_model/vendor/simulation_driver/ros_msg/src/robot_control/kinematics.py",
+          "kinematics_sha256": "e48eb4a909208e8d1caa3ee2a7aff157de91c808730282dd17ccb17a46591530"
+        },
+        "step_index": 9,
+        "start_time_s": 0.44999999999999996,
+        "end_time_s": 0.49999999999999994,
+        "duration_s": 0.05,
+        "integration_steps": 25,
+        "tau_s": 0.04,
+        "requested_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "commanded_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "requested_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "handles_ABCE": [
+          0,
+          0,
+          51,
+          0
+        ],
+        "quantized_target_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_before_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_after_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_before_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "actual_after_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "actual_velocity_rad_rad_m_per_s": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "tip_rcm_radius_before_mm": 23.889924677550788,
+        "tip_rcm_radius_after_mm": 23.889924677550788,
+        "tip_displacement_um": 0.0,
+        "status": "holding",
+        "fault": null,
+        "execution_contract": "surface-zero-axis-preserve-pending/v1",
+        "pending_before_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ]
+      },
+      "actual_error_um": 1.8849624375634217
+    },
+    {
+      "tick": 8,
+      "diagnostic": {
+        "contract": {
+          "schema": "surface-target-contract/v1",
+          "teacher": "surface-lattice-preview/v1",
+          "execution": "surface-zero-axis-preserve-pending/v1",
+          "target": "original-world-surface-point/v1",
+          "target_offset_um": 0.0,
+          "maximum_penetration_um": 2.0,
+          "oct_scale_um": 20.0,
+          "world_error_limit_um": 12.5,
+          "approach_speed_gate": "deferred",
+          "stop_rule": "unchanged-best-local-target-and-encoder-settled/v1"
+        },
+        "geometry": {
+          "min_gap_um": -0.08847181607312302,
+          "maximum_penetration_um": 0.08847181607312302,
+          "outside_count": 27,
+          "world_error_max_um": 1.8849624033858452,
+          "endpoint_error_um": 1.8849624033858452,
+          "penetration_pass": true,
+          "speed_gate": "deferred",
+          "puncture_safety_verified": false
+        },
+        "initial_error_um": 1.8849624033858452,
+        "endpoint_error_um": 1.8849624,
+        "endpoint_axis_abs_Adeg_Bdeg_Cum": [
+          0.003336243506284958,
+          0.003092705088291722,
+          0.018218990267826474
+        ],
+        "chosen_handles": [
+          0,
+          0,
+          51,
+          0
+        ],
+        "pending_target_retained": true,
+        "mode": "settled",
+        "candidates_enumerated": 125,
+        "endpoints_ranked": 103,
+        "candidates_preview_rejected": [],
+        "global_lattice_optimum_proven": false,
+        "raw_relative_representative_deg_deg_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "training_label_admitted": false,
+        "offline_privileged_teacher": true
+      },
+      "motor": {
+        "driver": {
+          "variant": "g10",
+          "control_gear": 10,
+          "kinematics_path": "/home/him1/mujoco_bc/rcm_4090_deploy/mujoco_model/vendor/simulation_driver/ros_msg/src/robot_control/kinematics.py",
+          "kinematics_sha256": "e48eb4a909208e8d1caa3ee2a7aff157de91c808730282dd17ccb17a46591530"
+        },
+        "step_index": 10,
+        "start_time_s": 0.49999999999999994,
+        "end_time_s": 0.5499999999999999,
+        "duration_s": 0.05,
+        "integration_steps": 25,
+        "tau_s": 0.04,
+        "requested_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "commanded_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "requested_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "handles_ABCE": [
+          0,
+          0,
+          51,
+          0
+        ],
+        "quantized_target_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_before_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_after_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_before_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "actual_after_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "actual_velocity_rad_rad_m_per_s": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "tip_rcm_radius_before_mm": 23.889924677550788,
+        "tip_rcm_radius_after_mm": 23.889924677550788,
+        "tip_displacement_um": 0.0,
+        "status": "holding",
+        "fault": null,
+        "execution_contract": "surface-zero-axis-preserve-pending/v1",
+        "pending_before_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ]
+      },
+      "actual_error_um": 1.8849624375634217
+    },
+    {
+      "tick": 9,
+      "diagnostic": {
+        "contract": {
+          "schema": "surface-target-contract/v1",
+          "teacher": "surface-lattice-preview/v1",
+          "execution": "surface-zero-axis-preserve-pending/v1",
+          "target": "original-world-surface-point/v1",
+          "target_offset_um": 0.0,
+          "maximum_penetration_um": 2.0,
+          "oct_scale_um": 20.0,
+          "world_error_limit_um": 12.5,
+          "approach_speed_gate": "deferred",
+          "stop_rule": "unchanged-best-local-target-and-encoder-settled/v1"
+        },
+        "geometry": {
+          "min_gap_um": -0.08847181607312302,
+          "maximum_penetration_um": 0.08847181607312302,
+          "outside_count": 27,
+          "world_error_max_um": 1.8849624033858452,
+          "endpoint_error_um": 1.8849624033858452,
+          "penetration_pass": true,
+          "speed_gate": "deferred",
+          "puncture_safety_verified": false
+        },
+        "initial_error_um": 1.8849624033858452,
+        "endpoint_error_um": 1.8849624,
+        "endpoint_axis_abs_Adeg_Bdeg_Cum": [
+          0.003336243506284958,
+          0.003092705088291722,
+          0.018218990267826474
+        ],
+        "chosen_handles": [
+          0,
+          0,
+          51,
+          0
+        ],
+        "pending_target_retained": true,
+        "mode": "settled",
+        "candidates_enumerated": 125,
+        "endpoints_ranked": 103,
+        "candidates_preview_rejected": [],
+        "global_lattice_optimum_proven": false,
+        "raw_relative_representative_deg_deg_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "training_label_admitted": false,
+        "offline_privileged_teacher": true
+      },
+      "motor": {
+        "driver": {
+          "variant": "g10",
+          "control_gear": 10,
+          "kinematics_path": "/home/him1/mujoco_bc/rcm_4090_deploy/mujoco_model/vendor/simulation_driver/ros_msg/src/robot_control/kinematics.py",
+          "kinematics_sha256": "e48eb4a909208e8d1caa3ee2a7aff157de91c808730282dd17ccb17a46591530"
+        },
+        "step_index": 11,
+        "start_time_s": 0.5499999999999999,
+        "end_time_s": 0.6,
+        "duration_s": 0.05,
+        "integration_steps": 25,
+        "tau_s": 0.04,
+        "requested_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "commanded_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "requested_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "handles_ABCE": [
+          0,
+          0,
+          51,
+          0
+        ],
+        "quantized_target_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_before_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_after_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_before_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "actual_after_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "actual_velocity_rad_rad_m_per_s": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "tip_rcm_radius_before_mm": 23.889924677550788,
+        "tip_rcm_radius_after_mm": 23.889924677550788,
+        "tip_displacement_um": 0.0,
+        "status": "holding",
+        "fault": null,
+        "execution_contract": "surface-zero-axis-preserve-pending/v1",
+        "pending_before_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ]
+      },
+      "actual_error_um": 1.8849624375634217
+    },
+    {
+      "tick": 10,
+      "diagnostic": {
+        "contract": {
+          "schema": "surface-target-contract/v1",
+          "teacher": "surface-lattice-preview/v1",
+          "execution": "surface-zero-axis-preserve-pending/v1",
+          "target": "original-world-surface-point/v1",
+          "target_offset_um": 0.0,
+          "maximum_penetration_um": 2.0,
+          "oct_scale_um": 20.0,
+          "world_error_limit_um": 12.5,
+          "approach_speed_gate": "deferred",
+          "stop_rule": "unchanged-best-local-target-and-encoder-settled/v1"
+        },
+        "geometry": {
+          "min_gap_um": -0.08847181607312302,
+          "maximum_penetration_um": 0.08847181607312302,
+          "outside_count": 27,
+          "world_error_max_um": 1.8849624033858452,
+          "endpoint_error_um": 1.8849624033858452,
+          "penetration_pass": true,
+          "speed_gate": "deferred",
+          "puncture_safety_verified": false
+        },
+        "initial_error_um": 1.8849624033858452,
+        "endpoint_error_um": 1.8849624,
+        "endpoint_axis_abs_Adeg_Bdeg_Cum": [
+          0.003336243506284958,
+          0.003092705088291722,
+          0.018218990267826474
+        ],
+        "chosen_handles": [
+          0,
+          0,
+          51,
+          0
+        ],
+        "pending_target_retained": true,
+        "mode": "settled",
+        "candidates_enumerated": 125,
+        "endpoints_ranked": 103,
+        "candidates_preview_rejected": [],
+        "global_lattice_optimum_proven": false,
+        "raw_relative_representative_deg_deg_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "training_label_admitted": false,
+        "offline_privileged_teacher": true
+      },
+      "motor": {
+        "driver": {
+          "variant": "g10",
+          "control_gear": 10,
+          "kinematics_path": "/home/him1/mujoco_bc/rcm_4090_deploy/mujoco_model/vendor/simulation_driver/ros_msg/src/robot_control/kinematics.py",
+          "kinematics_sha256": "e48eb4a909208e8d1caa3ee2a7aff157de91c808730282dd17ccb17a46591530"
+        },
+        "step_index": 12,
+        "start_time_s": 0.6,
+        "end_time_s": 0.65,
+        "duration_s": 0.05,
+        "integration_steps": 25,
+        "tau_s": 0.04,
+        "requested_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "commanded_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "requested_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "handles_ABCE": [
+          0,
+          0,
+          51,
+          0
+        ],
+        "quantized_target_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_before_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_after_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_before_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "actual_after_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "actual_velocity_rad_rad_m_per_s": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "tip_rcm_radius_before_mm": 23.889924677550788,
+        "tip_rcm_radius_after_mm": 23.889924677550788,
+        "tip_displacement_um": 0.0,
+        "status": "holding",
+        "fault": null,
+        "execution_contract": "surface-zero-axis-preserve-pending/v1",
+        "pending_before_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ]
+      },
+      "actual_error_um": 1.8849624375634217
+    },
+    {
+      "tick": 11,
+      "diagnostic": {
+        "contract": {
+          "schema": "surface-target-contract/v1",
+          "teacher": "surface-lattice-preview/v1",
+          "execution": "surface-zero-axis-preserve-pending/v1",
+          "target": "original-world-surface-point/v1",
+          "target_offset_um": 0.0,
+          "maximum_penetration_um": 2.0,
+          "oct_scale_um": 20.0,
+          "world_error_limit_um": 12.5,
+          "approach_speed_gate": "deferred",
+          "stop_rule": "unchanged-best-local-target-and-encoder-settled/v1"
+        },
+        "geometry": {
+          "min_gap_um": -0.08847181607312302,
+          "maximum_penetration_um": 0.08847181607312302,
+          "outside_count": 27,
+          "world_error_max_um": 1.8849624033858452,
+          "endpoint_error_um": 1.8849624033858452,
+          "penetration_pass": true,
+          "speed_gate": "deferred",
+          "puncture_safety_verified": false
+        },
+        "initial_error_um": 1.8849624033858452,
+        "endpoint_error_um": 1.8849624,
+        "endpoint_axis_abs_Adeg_Bdeg_Cum": [
+          0.003336243506284958,
+          0.003092705088291722,
+          0.018218990267826474
+        ],
+        "chosen_handles": [
+          0,
+          0,
+          51,
+          0
+        ],
+        "pending_target_retained": true,
+        "mode": "settled",
+        "candidates_enumerated": 125,
+        "endpoints_ranked": 103,
+        "candidates_preview_rejected": [],
+        "global_lattice_optimum_proven": false,
+        "raw_relative_representative_deg_deg_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "training_label_admitted": false,
+        "offline_privileged_teacher": true
+      },
+      "motor": {
+        "driver": {
+          "variant": "g10",
+          "control_gear": 10,
+          "kinematics_path": "/home/him1/mujoco_bc/rcm_4090_deploy/mujoco_model/vendor/simulation_driver/ros_msg/src/robot_control/kinematics.py",
+          "kinematics_sha256": "e48eb4a909208e8d1caa3ee2a7aff157de91c808730282dd17ccb17a46591530"
+        },
+        "step_index": 13,
+        "start_time_s": 0.65,
+        "end_time_s": 0.7000000000000001,
+        "duration_s": 0.05,
+        "integration_steps": 25,
+        "tau_s": 0.04,
+        "requested_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "commanded_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "requested_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "handles_ABCE": [
+          0,
+          0,
+          51,
+          0
+        ],
+        "quantized_target_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_before_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_after_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_before_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "actual_after_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "actual_velocity_rad_rad_m_per_s": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "tip_rcm_radius_before_mm": 23.889924677550788,
+        "tip_rcm_radius_after_mm": 23.889924677550788,
+        "tip_displacement_um": 0.0,
+        "status": "holding",
+        "fault": null,
+        "execution_contract": "surface-zero-axis-preserve-pending/v1",
+        "pending_before_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ]
+      },
+      "actual_error_um": 1.8849624375634217
+    },
+    {
+      "tick": 12,
+      "diagnostic": {
+        "contract": {
+          "schema": "surface-target-contract/v1",
+          "teacher": "surface-lattice-preview/v1",
+          "execution": "surface-zero-axis-preserve-pending/v1",
+          "target": "original-world-surface-point/v1",
+          "target_offset_um": 0.0,
+          "maximum_penetration_um": 2.0,
+          "oct_scale_um": 20.0,
+          "world_error_limit_um": 12.5,
+          "approach_speed_gate": "deferred",
+          "stop_rule": "unchanged-best-local-target-and-encoder-settled/v1"
+        },
+        "geometry": {
+          "min_gap_um": -0.08847181607312302,
+          "maximum_penetration_um": 0.08847181607312302,
+          "outside_count": 27,
+          "world_error_max_um": 1.8849624033858452,
+          "endpoint_error_um": 1.8849624033858452,
+          "penetration_pass": true,
+          "speed_gate": "deferred",
+          "puncture_safety_verified": false
+        },
+        "initial_error_um": 1.8849624033858452,
+        "endpoint_error_um": 1.8849624,
+        "endpoint_axis_abs_Adeg_Bdeg_Cum": [
+          0.003336243506284958,
+          0.003092705088291722,
+          0.018218990267826474
+        ],
+        "chosen_handles": [
+          0,
+          0,
+          51,
+          0
+        ],
+        "pending_target_retained": true,
+        "mode": "settled",
+        "candidates_enumerated": 125,
+        "endpoints_ranked": 103,
+        "candidates_preview_rejected": [],
+        "global_lattice_optimum_proven": false,
+        "raw_relative_representative_deg_deg_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "training_label_admitted": false,
+        "offline_privileged_teacher": true
+      },
+      "motor": {
+        "driver": {
+          "variant": "g10",
+          "control_gear": 10,
+          "kinematics_path": "/home/him1/mujoco_bc/rcm_4090_deploy/mujoco_model/vendor/simulation_driver/ros_msg/src/robot_control/kinematics.py",
+          "kinematics_sha256": "e48eb4a909208e8d1caa3ee2a7aff157de91c808730282dd17ccb17a46591530"
+        },
+        "step_index": 14,
+        "start_time_s": 0.7000000000000001,
+        "end_time_s": 0.7500000000000001,
+        "duration_s": 0.05,
+        "integration_steps": 25,
+        "tau_s": 0.04,
+        "requested_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "commanded_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "requested_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "handles_ABCE": [
+          0,
+          0,
+          51,
+          0
+        ],
+        "quantized_target_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_before_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_after_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_before_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "actual_after_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "actual_velocity_rad_rad_m_per_s": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "tip_rcm_radius_before_mm": 23.889924677550788,
+        "tip_rcm_radius_after_mm": 23.889924677550788,
+        "tip_displacement_um": 0.0,
+        "status": "holding",
+        "fault": null,
+        "execution_contract": "surface-zero-axis-preserve-pending/v1",
+        "pending_before_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ]
+      },
+      "actual_error_um": 1.8849624375634217
+    },
+    {
+      "tick": 13,
+      "diagnostic": {
+        "contract": {
+          "schema": "surface-target-contract/v1",
+          "teacher": "surface-lattice-preview/v1",
+          "execution": "surface-zero-axis-preserve-pending/v1",
+          "target": "original-world-surface-point/v1",
+          "target_offset_um": 0.0,
+          "maximum_penetration_um": 2.0,
+          "oct_scale_um": 20.0,
+          "world_error_limit_um": 12.5,
+          "approach_speed_gate": "deferred",
+          "stop_rule": "unchanged-best-local-target-and-encoder-settled/v1"
+        },
+        "geometry": {
+          "min_gap_um": -0.08847181607312302,
+          "maximum_penetration_um": 0.08847181607312302,
+          "outside_count": 27,
+          "world_error_max_um": 1.8849624033858452,
+          "endpoint_error_um": 1.8849624033858452,
+          "penetration_pass": true,
+          "speed_gate": "deferred",
+          "puncture_safety_verified": false
+        },
+        "initial_error_um": 1.8849624033858452,
+        "endpoint_error_um": 1.8849624,
+        "endpoint_axis_abs_Adeg_Bdeg_Cum": [
+          0.003336243506284958,
+          0.003092705088291722,
+          0.018218990267826474
+        ],
+        "chosen_handles": [
+          0,
+          0,
+          51,
+          0
+        ],
+        "pending_target_retained": true,
+        "mode": "settled",
+        "candidates_enumerated": 125,
+        "endpoints_ranked": 103,
+        "candidates_preview_rejected": [],
+        "global_lattice_optimum_proven": false,
+        "raw_relative_representative_deg_deg_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "training_label_admitted": false,
+        "offline_privileged_teacher": true
+      },
+      "motor": {
+        "driver": {
+          "variant": "g10",
+          "control_gear": 10,
+          "kinematics_path": "/home/him1/mujoco_bc/rcm_4090_deploy/mujoco_model/vendor/simulation_driver/ros_msg/src/robot_control/kinematics.py",
+          "kinematics_sha256": "e48eb4a909208e8d1caa3ee2a7aff157de91c808730282dd17ccb17a46591530"
+        },
+        "step_index": 15,
+        "start_time_s": 0.7500000000000001,
+        "end_time_s": 0.8000000000000002,
+        "duration_s": 0.05,
+        "integration_steps": 25,
+        "tau_s": 0.04,
+        "requested_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "commanded_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "requested_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "handles_ABCE": [
+          0,
+          0,
+          51,
+          0
+        ],
+        "quantized_target_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_before_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_after_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_before_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "actual_after_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "actual_velocity_rad_rad_m_per_s": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "tip_rcm_radius_before_mm": 23.889924677550788,
+        "tip_rcm_radius_after_mm": 23.889924677550788,
+        "tip_displacement_um": 0.0,
+        "status": "holding",
+        "fault": null,
+        "execution_contract": "surface-zero-axis-preserve-pending/v1",
+        "pending_before_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ]
+      },
+      "actual_error_um": 1.8849624375634217
+    },
+    {
+      "tick": 14,
+      "diagnostic": {
+        "contract": {
+          "schema": "surface-target-contract/v1",
+          "teacher": "surface-lattice-preview/v1",
+          "execution": "surface-zero-axis-preserve-pending/v1",
+          "target": "original-world-surface-point/v1",
+          "target_offset_um": 0.0,
+          "maximum_penetration_um": 2.0,
+          "oct_scale_um": 20.0,
+          "world_error_limit_um": 12.5,
+          "approach_speed_gate": "deferred",
+          "stop_rule": "unchanged-best-local-target-and-encoder-settled/v1"
+        },
+        "geometry": {
+          "min_gap_um": -0.08847181607312302,
+          "maximum_penetration_um": 0.08847181607312302,
+          "outside_count": 27,
+          "world_error_max_um": 1.8849624033858452,
+          "endpoint_error_um": 1.8849624033858452,
+          "penetration_pass": true,
+          "speed_gate": "deferred",
+          "puncture_safety_verified": false
+        },
+        "initial_error_um": 1.8849624033858452,
+        "endpoint_error_um": 1.8849624,
+        "endpoint_axis_abs_Adeg_Bdeg_Cum": [
+          0.003336243506284958,
+          0.003092705088291722,
+          0.018218990267826474
+        ],
+        "chosen_handles": [
+          0,
+          0,
+          51,
+          0
+        ],
+        "pending_target_retained": true,
+        "mode": "settled",
+        "candidates_enumerated": 125,
+        "endpoints_ranked": 103,
+        "candidates_preview_rejected": [],
+        "global_lattice_optimum_proven": false,
+        "raw_relative_representative_deg_deg_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "training_label_admitted": false,
+        "offline_privileged_teacher": true
+      },
+      "motor": {
+        "driver": {
+          "variant": "g10",
+          "control_gear": 10,
+          "kinematics_path": "/home/him1/mujoco_bc/rcm_4090_deploy/mujoco_model/vendor/simulation_driver/ros_msg/src/robot_control/kinematics.py",
+          "kinematics_sha256": "e48eb4a909208e8d1caa3ee2a7aff157de91c808730282dd17ccb17a46591530"
+        },
+        "step_index": 16,
+        "start_time_s": 0.8000000000000002,
+        "end_time_s": 0.8500000000000002,
+        "duration_s": 0.05,
+        "integration_steps": 25,
+        "tau_s": 0.04,
+        "requested_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "commanded_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "requested_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "handles_ABCE": [
+          0,
+          0,
+          51,
+          0
+        ],
+        "quantized_target_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_before_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_after_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_before_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "actual_after_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "actual_velocity_rad_rad_m_per_s": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "tip_rcm_radius_before_mm": 23.889924677550788,
+        "tip_rcm_radius_after_mm": 23.889924677550788,
+        "tip_displacement_um": 0.0,
+        "status": "holding",
+        "fault": null,
+        "execution_contract": "surface-zero-axis-preserve-pending/v1",
+        "pending_before_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ]
+      },
+      "actual_error_um": 1.8849624375634217
+    },
+    {
+      "tick": 15,
+      "diagnostic": {
+        "contract": {
+          "schema": "surface-target-contract/v1",
+          "teacher": "surface-lattice-preview/v1",
+          "execution": "surface-zero-axis-preserve-pending/v1",
+          "target": "original-world-surface-point/v1",
+          "target_offset_um": 0.0,
+          "maximum_penetration_um": 2.0,
+          "oct_scale_um": 20.0,
+          "world_error_limit_um": 12.5,
+          "approach_speed_gate": "deferred",
+          "stop_rule": "unchanged-best-local-target-and-encoder-settled/v1"
+        },
+        "geometry": {
+          "min_gap_um": -0.08847181607312302,
+          "maximum_penetration_um": 0.08847181607312302,
+          "outside_count": 27,
+          "world_error_max_um": 1.8849624033858452,
+          "endpoint_error_um": 1.8849624033858452,
+          "penetration_pass": true,
+          "speed_gate": "deferred",
+          "puncture_safety_verified": false
+        },
+        "initial_error_um": 1.8849624033858452,
+        "endpoint_error_um": 1.8849624,
+        "endpoint_axis_abs_Adeg_Bdeg_Cum": [
+          0.003336243506284958,
+          0.003092705088291722,
+          0.018218990267826474
+        ],
+        "chosen_handles": [
+          0,
+          0,
+          51,
+          0
+        ],
+        "pending_target_retained": true,
+        "mode": "settled",
+        "candidates_enumerated": 125,
+        "endpoints_ranked": 103,
+        "candidates_preview_rejected": [],
+        "global_lattice_optimum_proven": false,
+        "raw_relative_representative_deg_deg_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "training_label_admitted": false,
+        "offline_privileged_teacher": true
+      },
+      "motor": {
+        "driver": {
+          "variant": "g10",
+          "control_gear": 10,
+          "kinematics_path": "/home/him1/mujoco_bc/rcm_4090_deploy/mujoco_model/vendor/simulation_driver/ros_msg/src/robot_control/kinematics.py",
+          "kinematics_sha256": "e48eb4a909208e8d1caa3ee2a7aff157de91c808730282dd17ccb17a46591530"
+        },
+        "step_index": 17,
+        "start_time_s": 0.8500000000000002,
+        "end_time_s": 0.9000000000000002,
+        "duration_s": 0.05,
+        "integration_steps": 25,
+        "tau_s": 0.04,
+        "requested_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "commanded_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "requested_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "handles_ABCE": [
+          0,
+          0,
+          51,
+          0
+        ],
+        "quantized_target_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_before_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_after_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_before_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "actual_after_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "actual_velocity_rad_rad_m_per_s": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "tip_rcm_radius_before_mm": 23.889924677550788,
+        "tip_rcm_radius_after_mm": 23.889924677550788,
+        "tip_displacement_um": 0.0,
+        "status": "holding",
+        "fault": null,
+        "execution_contract": "surface-zero-axis-preserve-pending/v1",
+        "pending_before_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ]
+      },
+      "actual_error_um": 1.8849624375634217
+    },
+    {
+      "tick": 16,
+      "diagnostic": {
+        "contract": {
+          "schema": "surface-target-contract/v1",
+          "teacher": "surface-lattice-preview/v1",
+          "execution": "surface-zero-axis-preserve-pending/v1",
+          "target": "original-world-surface-point/v1",
+          "target_offset_um": 0.0,
+          "maximum_penetration_um": 2.0,
+          "oct_scale_um": 20.0,
+          "world_error_limit_um": 12.5,
+          "approach_speed_gate": "deferred",
+          "stop_rule": "unchanged-best-local-target-and-encoder-settled/v1"
+        },
+        "geometry": {
+          "min_gap_um": -0.08847181607312302,
+          "maximum_penetration_um": 0.08847181607312302,
+          "outside_count": 27,
+          "world_error_max_um": 1.8849624033858452,
+          "endpoint_error_um": 1.8849624033858452,
+          "penetration_pass": true,
+          "speed_gate": "deferred",
+          "puncture_safety_verified": false
+        },
+        "initial_error_um": 1.8849624033858452,
+        "endpoint_error_um": 1.8849624,
+        "endpoint_axis_abs_Adeg_Bdeg_Cum": [
+          0.003336243506284958,
+          0.003092705088291722,
+          0.018218990267826474
+        ],
+        "chosen_handles": [
+          0,
+          0,
+          51,
+          0
+        ],
+        "pending_target_retained": true,
+        "mode": "settled",
+        "candidates_enumerated": 125,
+        "endpoints_ranked": 103,
+        "candidates_preview_rejected": [],
+        "global_lattice_optimum_proven": false,
+        "raw_relative_representative_deg_deg_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "training_label_admitted": false,
+        "offline_privileged_teacher": true
+      },
+      "motor": {
+        "driver": {
+          "variant": "g10",
+          "control_gear": 10,
+          "kinematics_path": "/home/him1/mujoco_bc/rcm_4090_deploy/mujoco_model/vendor/simulation_driver/ros_msg/src/robot_control/kinematics.py",
+          "kinematics_sha256": "e48eb4a909208e8d1caa3ee2a7aff157de91c808730282dd17ccb17a46591530"
+        },
+        "step_index": 18,
+        "start_time_s": 0.9000000000000002,
+        "end_time_s": 0.9500000000000003,
+        "duration_s": 0.05,
+        "integration_steps": 25,
+        "tau_s": 0.04,
+        "requested_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "commanded_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "requested_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "handles_ABCE": [
+          0,
+          0,
+          51,
+          0
+        ],
+        "quantized_target_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_before_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_after_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_before_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "actual_after_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "actual_velocity_rad_rad_m_per_s": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "tip_rcm_radius_before_mm": 23.889924677550788,
+        "tip_rcm_radius_after_mm": 23.889924677550788,
+        "tip_displacement_um": 0.0,
+        "status": "holding",
+        "fault": null,
+        "execution_contract": "surface-zero-axis-preserve-pending/v1",
+        "pending_before_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ]
+      },
+      "actual_error_um": 1.8849624375634217
+    },
+    {
+      "tick": 17,
+      "diagnostic": {
+        "contract": {
+          "schema": "surface-target-contract/v1",
+          "teacher": "surface-lattice-preview/v1",
+          "execution": "surface-zero-axis-preserve-pending/v1",
+          "target": "original-world-surface-point/v1",
+          "target_offset_um": 0.0,
+          "maximum_penetration_um": 2.0,
+          "oct_scale_um": 20.0,
+          "world_error_limit_um": 12.5,
+          "approach_speed_gate": "deferred",
+          "stop_rule": "unchanged-best-local-target-and-encoder-settled/v1"
+        },
+        "geometry": {
+          "min_gap_um": -0.08847181607312302,
+          "maximum_penetration_um": 0.08847181607312302,
+          "outside_count": 27,
+          "world_error_max_um": 1.8849624033858452,
+          "endpoint_error_um": 1.8849624033858452,
+          "penetration_pass": true,
+          "speed_gate": "deferred",
+          "puncture_safety_verified": false
+        },
+        "initial_error_um": 1.8849624033858452,
+        "endpoint_error_um": 1.8849624,
+        "endpoint_axis_abs_Adeg_Bdeg_Cum": [
+          0.003336243506284958,
+          0.003092705088291722,
+          0.018218990267826474
+        ],
+        "chosen_handles": [
+          0,
+          0,
+          51,
+          0
+        ],
+        "pending_target_retained": true,
+        "mode": "settled",
+        "candidates_enumerated": 125,
+        "endpoints_ranked": 103,
+        "candidates_preview_rejected": [],
+        "global_lattice_optimum_proven": false,
+        "raw_relative_representative_deg_deg_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "training_label_admitted": false,
+        "offline_privileged_teacher": true
+      },
+      "motor": {
+        "driver": {
+          "variant": "g10",
+          "control_gear": 10,
+          "kinematics_path": "/home/him1/mujoco_bc/rcm_4090_deploy/mujoco_model/vendor/simulation_driver/ros_msg/src/robot_control/kinematics.py",
+          "kinematics_sha256": "e48eb4a909208e8d1caa3ee2a7aff157de91c808730282dd17ccb17a46591530"
+        },
+        "step_index": 19,
+        "start_time_s": 0.9500000000000003,
+        "end_time_s": 1.0000000000000002,
+        "duration_s": 0.05,
+        "integration_steps": 25,
+        "tau_s": 0.04,
+        "requested_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "commanded_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "requested_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "handles_ABCE": [
+          0,
+          0,
+          51,
+          0
+        ],
+        "quantized_target_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_before_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_after_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ],
+        "actual_before_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "actual_after_task_rad_rad_m": [
+          0.018441148876572087,
+          0.08678210922757441,
+          0.0198899248079119
+        ],
+        "actual_velocity_rad_rad_m_per_s": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "tip_rcm_radius_before_mm": 23.889924677550788,
+        "tip_rcm_radius_after_mm": 23.889924677550788,
+        "tip_displacement_um": 0.0,
+        "status": "holding",
+        "fault": null,
+        "execution_contract": "surface-zero-axis-preserve-pending/v1",
+        "pending_before_robot_ABCE": [
+          587,
+          1902392,
+          2162947,
+          0
+        ]
+      },
+      "actual_error_um": 1.8849624375634217
+    }
+  ],
+  "near_surface_zero_checks": [
+    {
+      "tick": 2,
+      "velocity_si": [
+        0.0,
+        0.0,
+        6.079340258861865e-05
+      ],
+      "pending": true,
+      "actual_encoder_settled": false,
+      "world_error_um": 2.256406002098765,
+      "zero_is_continue_not_actual_stop": true,
+      "exact_target_and_substep_parity": true,
+      "training_label_admitted": false
+    },
+    {
+      "tick": 3,
+      "velocity_si": [
+        0.0,
+        0.0,
+        1.754861105651706e-05
+      ],
+      "pending": true,
+      "actual_encoder_settled": false,
+      "world_error_um": 1.9195061798323818,
+      "zero_is_continue_not_actual_stop": true,
+      "exact_target_and_substep_parity": true,
+      "training_label_admitted": false
+    },
+    {
+      "tick": 4,
+      "velocity_si": [
+        0.0,
+        0.0,
+        5.013888873320327e-06
+      ],
+      "pending": true,
+      "actual_encoder_settled": false,
+      "world_error_um": 1.8882154218624232,
+      "zero_is_continue_not_actual_stop": true,
+      "exact_target_and_substep_parity": true,
+      "training_label_admitted": false
+    },
+    {
+      "tick": 5,
+      "velocity_si": [
+        0.0,
+        0.0,
+        1.2534722183127345e-06
+      ],
+      "pending": true,
+      "actual_encoder_settled": false,
+      "world_error_um": 1.8855266540459843,
+      "zero_is_continue_not_actual_stop": true,
+      "exact_target_and_substep_parity": true,
+      "training_label_admitted": false
+    },
+    {
+      "tick": 6,
+      "velocity_si": [
+        0.0,
+        0.0,
+        3.133680545608364e-07
+      ],
+      "pending": true,
+      "actual_encoder_settled": false,
+      "world_error_um": 1.8851794551520313,
+      "zero_is_continue_not_actual_stop": true,
+      "exact_target_and_substep_parity": true,
+      "training_label_admitted": false
+    },
+    {
+      "tick": 7,
+      "velocity_si": [
+        0.0,
+        0.0,
+        3.133680545608364e-07
+      ],
+      "pending": false,
+      "actual_encoder_settled": false,
+      "world_error_um": 1.8849624375634217,
+      "zero_is_continue_not_actual_stop": true,
+      "exact_target_and_substep_parity": true,
+      "training_label_admitted": false
+    },
+    {
+      "tick": 8,
+      "velocity_si": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pending": false,
+      "actual_encoder_settled": true,
+      "world_error_um": 1.8849624375634217,
+      "zero_is_continue_not_actual_stop": true,
+      "exact_target_and_substep_parity": true,
+      "training_label_admitted": false
+    },
+    {
+      "tick": 9,
+      "velocity_si": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pending": false,
+      "actual_encoder_settled": true,
+      "world_error_um": 1.8849624375634217,
+      "zero_is_continue_not_actual_stop": true,
+      "exact_target_and_substep_parity": true,
+      "training_label_admitted": false
+    },
+    {
+      "tick": 10,
+      "velocity_si": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pending": false,
+      "actual_encoder_settled": true,
+      "world_error_um": 1.8849624375634217,
+      "zero_is_continue_not_actual_stop": true,
+      "exact_target_and_substep_parity": true,
+      "training_label_admitted": false
+    },
+    {
+      "tick": 11,
+      "velocity_si": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pending": false,
+      "actual_encoder_settled": true,
+      "world_error_um": 1.8849624375634217,
+      "zero_is_continue_not_actual_stop": true,
+      "exact_target_and_substep_parity": true,
+      "training_label_admitted": false
+    },
+    {
+      "tick": 12,
+      "velocity_si": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pending": false,
+      "actual_encoder_settled": true,
+      "world_error_um": 1.8849624375634217,
+      "zero_is_continue_not_actual_stop": true,
+      "exact_target_and_substep_parity": true,
+      "training_label_admitted": false
+    },
+    {
+      "tick": 13,
+      "velocity_si": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pending": false,
+      "actual_encoder_settled": true,
+      "world_error_um": 1.8849624375634217,
+      "zero_is_continue_not_actual_stop": true,
+      "exact_target_and_substep_parity": true,
+      "training_label_admitted": false
+    },
+    {
+      "tick": 14,
+      "velocity_si": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pending": false,
+      "actual_encoder_settled": true,
+      "world_error_um": 1.8849624375634217,
+      "zero_is_continue_not_actual_stop": true,
+      "exact_target_and_substep_parity": true,
+      "training_label_admitted": false
+    },
+    {
+      "tick": 15,
+      "velocity_si": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pending": false,
+      "actual_encoder_settled": true,
+      "world_error_um": 1.8849624375634217,
+      "zero_is_continue_not_actual_stop": true,
+      "exact_target_and_substep_parity": true,
+      "training_label_admitted": false
+    },
+    {
+      "tick": 16,
+      "velocity_si": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pending": false,
+      "actual_encoder_settled": true,
+      "world_error_um": 1.8849624375634217,
+      "zero_is_continue_not_actual_stop": true,
+      "exact_target_and_substep_parity": true,
+      "training_label_admitted": false
+    },
+    {
+      "tick": 17,
+      "velocity_si": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pending": false,
+      "actual_encoder_settled": true,
+      "world_error_um": 1.8849624375634217,
+      "zero_is_continue_not_actual_stop": true,
+      "exact_target_and_substep_parity": true,
+      "training_label_admitted": false
+    }
+  ],
+  "near_surface_moving_zero_checks": 6,
+  "checks": {
+    "settled": true,
+    "tail_no_motion": true,
+    "geometric_depth": true,
+    "preview_depth": true,
+    "original_world_error": true,
+    "no_error_regression": true
+  },
+  "status": "passed"
+}

@@ -1,0 +1,5 @@
+{
+  "status": "failed",
+  "error": "RuntimeError(\"Stage failed: train_entry ('preflight',)\")",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/pipeline.py\", line 35, in <module>\n    try:main()\n        ^^^^^^\n  File \"/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/pipeline.py\", line 20, in main\n    run('pack_dataset');run('build_plan');run('test_guard');run('train_entry','preflight');run('train_entry','train')\n                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/pipeline.py\", line 9, in run\n    if p.returncode:raise RuntimeError('Stage failed: '+name+' '+str(args))\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Stage failed: train_entry ('preflight',)\n"
+}

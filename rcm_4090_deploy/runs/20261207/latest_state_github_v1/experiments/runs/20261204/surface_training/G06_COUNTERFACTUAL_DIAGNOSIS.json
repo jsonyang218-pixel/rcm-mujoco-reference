@@ -1,0 +1,37 @@
+{
+  "status": "diagnostic_verified",
+  "case": "G06_s1926112701_surface_start0",
+  "neural_actual_C_encoder_period": 5,
+  "model_tail_C_reversals": 159,
+  "model_tail_moving_cycles": 200,
+  "branches": {
+    "zero_continue_diagnostic_only": {
+      "final_error_um": 3.6885221822545726,
+      "settled": true,
+      "tail250_motion_counts": [
+        0,
+        0,
+        0
+      ],
+      "maximum_penetration_um": 0.0,
+      "not_a_policy_fix": true,
+      "not_substituted_into_generalization_results": true
+    },
+    "new_teacher_oracle": {
+      "final_error_um": 3.323613141767569,
+      "settled": true,
+      "tail250_motion_counts": [
+        0,
+        0,
+        0
+      ],
+      "maximum_penetration_um": 0.0,
+      "not_a_policy_fix": true,
+      "not_substituted_into_generalization_results": true
+    }
+  },
+  "training_updates": 0,
+  "weights_unchanged": true,
+  "original_model_generalization_status": "physical_gate_failed",
+  "conclusion": "Motor and new teacher can settle from the same state; learned policy repeatedly retargets adjacent C handles at this G06 lattice phase. This is an observed policy transfer failure, not proof that attention architecture is required."
+}

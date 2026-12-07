@@ -1,0 +1,72 @@
+{
+  "status": "physical_gate_failed",
+  "id": "G06_s1926112701_surface_start0",
+  "gates": {
+    "position": true,
+    "inner_position": true,
+    "depth": true,
+    "tail_ABC_zero": false,
+    "tail_inner_xyz_zero": false,
+    "stopped_final_three": false,
+    "C_full_le4": false
+  },
+  "kind": "trained_model_with_real_RGBD_OCT_sensor",
+  "checkpoint_sha256": "97d2dff34f4baa2b6c5ef64eeb087084263f4546bba85883ef0e0ec4cc930394",
+  "normalization_um": 20,
+  "evaluator_source_sha256": "4f484d66c6ea188f88ed5950c7cdea52e039d8b176d17263d3a94272947d844b",
+  "legacy_sensor_probe_sha256": "9425785716bbca8970ddb2c39fe00b0fc9b8d17ba238803a17d95d1d29f7cd3d",
+  "terminal_xyz_signed_um": [
+    -2.0515878351829997,
+    -2.8213202832567674,
+    0.7837604775318141
+  ],
+  "terminal_xyz_abs_um": [
+    2.0515878351829997,
+    2.8213202832567674,
+    0.7837604775318141
+  ],
+  "tail200_xyz_mae_um": [
+    1.8371104310062947,
+    2.8642460396607627,
+    0.4070800437716571
+  ],
+  "terminal_3d_error_um": 3.575351908879434,
+  "tail200_max_3d_error_um": 3.575351908879434,
+  "maximum_penetration_um": 0.0,
+  "outside_substeps": 0,
+  "final_three_encoder_targets_reached": false,
+  "tail_inner_xyz_range_um": [
+    0.4088957705334906,
+    0.08183687371854376,
+    0.7181317623121686
+  ],
+  "ABC_full_reversals": [
+    1,
+    0,
+    185
+  ],
+  "ABC_tail_reversals": [
+    0,
+    0,
+    159
+  ],
+  "ABC_tail_moving_cycles": [
+    0,
+    0,
+    200
+  ],
+  "last50_max_abs_rawC_um": 0.602557361125946,
+  "approach_speed_gate": "deferred",
+  "puncture_safety_verified": false,
+  "old_gates_retained_as_legacy_diagnostics": {
+    "inner_position": true,
+    "stopped_final_three": false,
+    "position": true,
+    "zero_outside": true,
+    "AB_zero": true,
+    "XZ_zero": false,
+    "C_tail_zero": false,
+    "C_full_le4": false,
+    "raw_margin": false
+  }
+}

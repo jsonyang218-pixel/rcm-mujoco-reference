@@ -1,0 +1,5 @@
+{
+  "status": "failed",
+  "error": "RuntimeError('Followup stage failed: prepare_generalization ()')",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/followup.py\", line 36, in <module>\n    try:main()\n        ^^^^^^\n  File \"/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/followup.py\", line 24, in main\n    run('prepare_generalization')\n  File \"/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/followup.py\", line 10, in run\n    if p.returncode:raise RuntimeError('Followup stage failed: '+name+' '+str(args))\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Followup stage failed: prepare_generalization ()\n"
+}

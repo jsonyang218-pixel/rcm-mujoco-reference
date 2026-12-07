@@ -1,0 +1,15 @@
+{"time": "2026-12-04T20:38:54.129152+08:00", "experiment": "surface_contact_implementation_zero_training", "stage": "generalization_start_preparation_failed", "result": {"status": "failed", "error": "KeyError('G00_s1926112701')"}}
+Traceback (most recent call last):
+  File "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/prepare_generalization.py", line 40, in <module>
+    try:main()
+        ^^^^^^
+  File "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/prepare_generalization.py", line 19, in main
+    scene,world,meta=cpu.make_scene(job,octv,prefix=[[0,0,0],[0,0,0]],tolerance_um=3.)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261201/policy_terminal_braking_v7/cpu_scene_v7.py", line 36, in make_scene
+    world=world_for(name);scene=engine.RCMSceneV9();scene.set_target_world(world)
+          ^^^^^^^^^^^^^^^
+  File "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261201/policy_terminal_braking_v7/cpu_scene_v7.py", line 29, in world_for
+    def world_for(name):return np.asarray((G if name.startswith('G') else TASKS)[name]['target_world_mm'])
+                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+KeyError: 'G00_s1926112701'

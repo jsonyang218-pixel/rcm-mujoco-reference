@@ -1,0 +1,76 @@
+{
+  "status": "passed",
+  "id": "G04_s1926112701_surface_start1",
+  "gates": {
+    "position": true,
+    "inner_position": true,
+    "depth": true,
+    "tail_ABC_zero": true,
+    "tail_inner_xyz_zero": true,
+    "stopped_final_three": true,
+    "C_full_le4": true
+  },
+  "kind": "trained_model_with_real_RGBD_OCT_sensor",
+  "checkpoint_sha256": "97d2dff34f4baa2b6c5ef64eeb087084263f4546bba85883ef0e0ec4cc930394",
+  "normalization_um": 20,
+  "legacy_sensor_probe_sha256": "9425785716bbca8970ddb2c39fe00b0fc9b8d17ba238803a17d95d1d29f7cd3d",
+  "terminal_xyz_signed_um": [
+    0.34424763373408496,
+    -1.3896412013760795,
+    0.49926509296938093
+  ],
+  "terminal_xyz_abs_um": [
+    0.34424763373408496,
+    1.3896412013760795,
+    0.49926509296938093
+  ],
+  "tail200_xyz_mae_um": [
+    0.34424763373408496,
+    1.3896412013760873,
+    0.49926509296938093
+  ],
+  "terminal_3d_error_um": 1.5162040545227398,
+  "tail200_max_3d_error_um": 1.5162040545227398,
+  "maximum_penetration_um": 0.287877969046995,
+  "outside_substeps": 5870,
+  "final_three_encoder_targets_reached": true,
+  "tail_inner_xyz_range_um": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "ABC_full_reversals": [
+    0,
+    0,
+    0
+  ],
+  "ABC_tail_reversals": [
+    0,
+    0,
+    0
+  ],
+  "ABC_tail_moving_cycles": [
+    0,
+    0,
+    0
+  ],
+  "last50_max_abs_rawC_um": 0.2847179174423218,
+  "approach_speed_gate": "deferred",
+  "puncture_safety_verified": false,
+  "old_gates_retained_as_legacy_diagnostics": {
+    "inner_position": true,
+    "stopped_final_three": true,
+    "position": true,
+    "zero_outside": false,
+    "AB_zero": true,
+    "XZ_zero": true,
+    "C_tail_zero": true,
+    "C_full_le4": true,
+    "raw_margin": true
+  },
+  "independent_replay_substeps": 6000,
+  "independent_replay_max_abs_mm": 0.0,
+  "scoring_source_sha256": "636fd365e1697b178342fa04a44ff3a7088f372c50be212a802be19e345c7003",
+  "execution_adapter_sha256": "53b5fe3722c707979fc2f1150588c4903d90b0c790ef6b45aafb531074305fd5",
+  "model_runtime_sha256": "d469ed1202e09cb2819a821b5dd639a13fc29c4562362286ae10a26e1d3cebb4"
+}

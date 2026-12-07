@@ -1,0 +1,178 @@
+{
+  "captured_at": "2026-12-07T10:07:35+08:00",
+  "latest_experiment_date": "2026-12-04",
+  "training": {
+    "status": "completed",
+    "actual_updates": 1200,
+    "checkpoint": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/guarded_training/checkpoint_1200.pth",
+    "sha256": "97d2dff34f4baa2b6c5ef64eeb087084263f4546bba85883ef0e0ec4cc930394",
+    "elapsed_s": 170.93814613396535,
+    "old_supervision_sources": 0,
+    "normalization_um": 20,
+    "selection": "fixed-final1200"
+  },
+  "validation14": {
+    "status": "passed",
+    "planned": 14,
+    "completed": 14,
+    "passed": 14,
+    "normalization_um": 20,
+    "baseline_adopted": false,
+    "mean_terminal_absolute_xyz_um": [
+      0.7739745369162522,
+      1.920579425953203,
+      0.8510013206911741
+    ],
+    "worst_terminal_absolute_xyz_um": [
+      2.430063388430881,
+      3.16632029084829,
+      1.9428468180535674
+    ],
+    "mean_terminal_3d_um": 2.548645491121576,
+    "worst_terminal_3d_um": 3.2247709700325893,
+    "max_penetration_um": 0.1663374328853956,
+    "all_tail_zero": true,
+    "original_files_verified": 2014,
+    "original_files_changed": [],
+    "current_model_pointer_unchanged": true
+  },
+  "generalization9": {
+    "status": "physical_gate_failed",
+    "planned": 9,
+    "completed": 9,
+    "passed": 8,
+    "scope": "geometric transfer of this finetune;historical development G locations,not-blind-final-test",
+    "training_G_targets": 0,
+    "checkpoint_selection_on_G": false,
+    "mean_terminal_absolute_xyz_um": [
+      1.6411332940404262,
+      1.9423376811731587,
+      1.2467982419808423
+    ],
+    "worst_terminal_absolute_xyz_um": [
+      2.9223791922277087,
+      4.00295370313053,
+      1.9514613763931266
+    ],
+    "mean_terminal_3d_um": 3.0595064794614193,
+    "worst_terminal_3d_um": 4.94722290677786,
+    "maximum_penetration_um": 1.3124545079406649
+  },
+  "failed_cases": [
+    {
+      "status": "physical_gate_failed",
+      "id": "G06_s1926112701_surface_start0",
+      "gates": {
+        "position": true,
+        "inner_position": true,
+        "depth": true,
+        "tail_ABC_zero": false,
+        "tail_inner_xyz_zero": false,
+        "stopped_final_three": false,
+        "C_full_le4": false
+      },
+      "kind": "trained_model_with_real_RGBD_OCT_sensor",
+      "checkpoint_sha256": "97d2dff34f4baa2b6c5ef64eeb087084263f4546bba85883ef0e0ec4cc930394",
+      "normalization_um": 20,
+      "legacy_sensor_probe_sha256": "9425785716bbca8970ddb2c39fe00b0fc9b8d17ba238803a17d95d1d29f7cd3d",
+      "terminal_xyz_signed_um": [
+        -2.0515878351829997,
+        -2.8213202832567674,
+        0.7837604775318141
+      ],
+      "terminal_xyz_abs_um": [
+        2.0515878351829997,
+        2.8213202832567674,
+        0.7837604775318141
+      ],
+      "tail200_xyz_mae_um": [
+        1.8371104310062947,
+        2.8642460396607627,
+        0.4070800437716571
+      ],
+      "terminal_3d_error_um": 3.575351908879434,
+      "tail200_max_3d_error_um": 3.575351908879434,
+      "maximum_penetration_um": 0.0,
+      "outside_substeps": 0,
+      "final_three_encoder_targets_reached": false,
+      "tail_inner_xyz_range_um": [
+        0.4088957705334906,
+        0.08183687371854376,
+        0.7181317623121686
+      ],
+      "ABC_full_reversals": [
+        1,
+        0,
+        185
+      ],
+      "ABC_tail_reversals": [
+        0,
+        0,
+        159
+      ],
+      "ABC_tail_moving_cycles": [
+        0,
+        0,
+        200
+      ],
+      "last50_max_abs_rawC_um": 0.602557361125946,
+      "approach_speed_gate": "deferred",
+      "puncture_safety_verified": false,
+      "old_gates_retained_as_legacy_diagnostics": {
+        "inner_position": true,
+        "stopped_final_three": false,
+        "position": true,
+        "zero_outside": true,
+        "AB_zero": true,
+        "XZ_zero": false,
+        "C_tail_zero": false,
+        "C_full_le4": false,
+        "raw_margin": false
+      },
+      "independent_replay_substeps": 6000,
+      "independent_replay_max_abs_mm": 0.0,
+      "scoring_source_sha256": "636fd365e1697b178342fa04a44ff3a7088f372c50be212a802be19e345c7003",
+      "execution_adapter_sha256": "53b5fe3722c707979fc2f1150588c4903d90b0c790ef6b45aafb531074305fd5",
+      "model_runtime_sha256": "d469ed1202e09cb2819a821b5dd639a13fc29c4562362286ae10a26e1d3cebb4"
+    }
+  ],
+  "active_model_manifest": {
+    "schema": "terminal-active-research-baseline/v1",
+    "scope": "research-baseline",
+    "normalization_um": 20,
+    "checkpoint_step": 1200,
+    "runtime": "scripts.research.terminal_oct_runtime.load",
+    "entrypoint_sha256": "b0ee7fced63d7d7fee6775b455e114258a7c9bcbf7bfa8799cabe5c059395770",
+    "configuration": {
+      "path": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261202/terminal_stability_repair/precision_oct20/oct20_config.json",
+      "sha256": "032d69e26574bfee41a466b0061be9091db9fec12de9684db721e1fc00090ea6"
+    },
+    "plan": {
+      "path": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261202/terminal_stability_repair/precision_oct20/adopted_baseline/plan.json",
+      "sha256": "294482454102b5c90d4125cc904e51123c2b32570b0e5047c4be6a3508120801"
+    },
+    "checkpoint": {
+      "path": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261202/terminal_stability_repair/precision_oct20/guarded_training/training/checkpoint_1200.pth",
+      "sha256": "0071e6f0c3ca5055a9bac1bf26d44f48f90fcc00e8a5b33ac6ce2b9e4cdd7160"
+    },
+    "verified_scope": "3 fixed E41 development starts,240cycles each; full14/70/G pending",
+    "rejected_alternative": {
+      "normalization_um": 10,
+      "reason": "Sustained C oscillation: tail20067 reversals, not stopped; full precision1/3",
+      "result_path": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261202/terminal_stability_repair/precision_oct10/result_summary.json"
+    }
+  },
+  "adoption": "unchanged; surface checkpoint is not the active model",
+  "protocol": {
+    "position_error_max_um": 12.5,
+    "geometric_penetration_max_um": 2,
+    "tail_motion_cycles_required_zero": 200,
+    "C_full_reversals_max": 4,
+    "approach_speed_gate": "deferred",
+    "blind_final_test": false
+  },
+  "archive_scope": "source snapshot, latest surface experiment evidence, implementation evidence and adopted20um validation14; not a full data/checkpoint backup",
+  "weights_uploaded": false,
+  "raw_arrays_uploaded": false,
+  "baseline_git_commit": "a419a9e8d5fa2268c469125a78fb8eae659134fb"
+}

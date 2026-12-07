@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "checks": [
+    "SHA-256 and length for every archived file",
+    "source inventory matches copied bytes",
+    "Python AST and JSON/JSONL format",
+    "private file and token pattern checks",
+    "surface checkpoint SHA-256 from local bytes",
+    "14/14 and 8/9 results with failed G06 retained"
+  ],
+  "initial_snapshot_verification": {
+    "status": "passed",
+    "counts": {
+      "files": 1039,
+      "bytes": 90610608,
+      "python": 408,
+      "json": 393,
+      "jsonl": 27
+    },
+    "snapshot_at": "2026-12-07T10:07:35+08:00"
+  },
+  "experiment_rerun": false,
+  "compute": "CPU standard-library file I/O only"
+}

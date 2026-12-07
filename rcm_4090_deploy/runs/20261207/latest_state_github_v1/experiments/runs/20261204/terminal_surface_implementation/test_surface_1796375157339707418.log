@@ -1,0 +1,27 @@
+test_no_legacy_contract_or_renamed_labels (__main__.ContractTests.test_no_legacy_contract_or_renamed_labels) ... ok
+{"time": "2026-12-04T17:05:57.600328+08:00", "experiment": "surface_contact_implementation_zero_training", "stage": "__main__.ContractTests.test_no_legacy_contract_or_renamed_labels", "result": {"status": "passed"}}
+test_penetration_boundary_uses_full_path_not_outside_count (__main__.ContractTests.test_penetration_boundary_uses_full_path_not_outside_count) ... ok
+{"time": "2026-12-04T17:05:57.601662+08:00", "experiment": "surface_contact_implementation_zero_training", "stage": "__main__.ContractTests.test_penetration_boundary_uses_full_path_not_outside_count", "result": {"status": "passed"}}
+setUpClass (__main__.ExecutionTests) ... ERROR
+{"time": "2026-12-04T17:05:58.853683+08:00", "experiment": "surface_contact_implementation_zero_training", "stage": "setUpClass (__main__.ExecutionTests)", "result": {"status": "error", "detail": "Traceback (most recent call last):\n  File \"/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/terminal_surface_implementation/test_surface.py\", line 13, in setUpClass\n    cls.scene, cls.world, _ = existing_row(0)\n                              ^^^^^^^^^^^^^^^\n  File \"/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/terminal_surface_implementation/scene_inputs.py\", line 27, in existing_row\n    cpu.snapshot_api.restore_state(scene, row['full_prestate'])\n  File \"/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261201/policy_terminal_braking_v5/implementation/data_v5.py\", line 80, in restore_state\n    mujoco.mj_setState(scene.model,scene.data,snapshot['mujoco_state'],snapshot['mujoco_mask'])\nTypeError: mj_setState(): incompatible function arguments. The following argument types are supported:\n    1. (m: mujoco._structs.MjModel, d: mujoco._structs.MjData, state: typing.Annotated[numpy.typing.NDArray[numpy.float64], \"[m, 1]\", \"flags.writeable\"], sig: typing.SupportsInt) -> None\n\nInvoked with: <mujoco._structs.MjModel object at 0x71ce8951cfb0>, <mujoco._structs.MjData object at 0x71ce8951cd30>, [0.0, -0.01834690109696439, 0.08665840232300548, -0.019881589087298947, 0.08665840232300548, -0.08665840232300548, -0.08665840232300548, 0.006827349805148245, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 1.0, 1.0, 1.0], 8191\n"}}
+
+======================================================================
+ERROR: setUpClass (__main__.ExecutionTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/terminal_surface_implementation/test_surface.py", line 13, in setUpClass
+    cls.scene, cls.world, _ = existing_row(0)
+                              ^^^^^^^^^^^^^^^
+  File "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/terminal_surface_implementation/scene_inputs.py", line 27, in existing_row
+    cpu.snapshot_api.restore_state(scene, row['full_prestate'])
+  File "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261201/policy_terminal_braking_v5/implementation/data_v5.py", line 80, in restore_state
+    mujoco.mj_setState(scene.model,scene.data,snapshot['mujoco_state'],snapshot['mujoco_mask'])
+TypeError: mj_setState(): incompatible function arguments. The following argument types are supported:
+    1. (m: mujoco._structs.MjModel, d: mujoco._structs.MjData, state: typing.Annotated[numpy.typing.NDArray[numpy.float64], "[m, 1]", "flags.writeable"], sig: typing.SupportsInt) -> None
+
+Invoked with: <mujoco._structs.MjModel object at 0x71ce8951cfb0>, <mujoco._structs.MjData object at 0x71ce8951cd30>, [0.0, -0.01834690109696439, 0.08665840232300548, -0.019881589087298947, 0.08665840232300548, -0.08665840232300548, -0.08665840232300548, 0.006827349805148245, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 1.0, 1.0, 1.0], 8191
+
+----------------------------------------------------------------------
+Ran 2 tests in 1.255s
+
+FAILED (errors=1)

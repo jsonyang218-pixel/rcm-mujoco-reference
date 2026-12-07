@@ -1,0 +1,5 @@
+{
+  "status": "failed",
+  "error": "ValueError('Target must be on the original surface')",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/generate_labels.py\", line 84, in <module>\n    try:main()\n        ^^^^^^\n  File \"/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/generate_labels.py\", line 72, in main\n    values,metadata=one(scene,row,{k:arrays[k][n] for k in arrays.files})\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/generate_labels.py\", line 26, in one\n    motion, trace, diagnostic = propose(scene,world,cpu.gap)\n                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/terminal_surface_implementation/surface_teacher.py\", line 60, in propose\n    raise ValueError('Target must be on the original surface')\nValueError: Target must be on the original surface\n"
+}
