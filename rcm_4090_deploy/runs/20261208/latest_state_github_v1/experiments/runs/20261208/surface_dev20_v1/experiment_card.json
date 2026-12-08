@@ -1,0 +1,1163 @@
+{
+  "schema": "surface-dev20/v1",
+  "hypothesis": "Measure full-start transfer of the fixed surface policy on E00-E19",
+  "model": {
+    "status": "completed",
+    "actual_updates": 1200,
+    "checkpoint": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/guarded_training/checkpoint_1200.pth",
+    "sha256": "97d2dff34f4baa2b6c5ef64eeb087084263f4546bba85883ef0e0ec4cc930394",
+    "elapsed_s": 170.93814613396535,
+    "old_supervision_sources": 0,
+    "normalization_um": 20,
+    "selection": "fixed-final1200"
+  },
+  "training_plan": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/training_plan.json",
+  "training_updates": 0,
+  "target_manifest": "/home/him1/mujoco_bc/rcm_4090_deploy/configs/v12_reachable_development_targets_0p35um.json",
+  "targets": [
+    {
+      "generator_versions": [
+        "v7_runtime_random_fundus_targets"
+      ],
+      "id": "target_d30721d6bc45",
+      "point_mm": [
+        -4.895777,
+        6.559563,
+        21.960329
+      ],
+      "roles": [
+        "development"
+      ],
+      "seed": null,
+      "seeds": [],
+      "sources": [
+        "outputs\\evaluation_v7_guided_dagger1_cached_20261106\\g3\\evaluation_results.json"
+      ],
+      "target_hash": "D30721D6BC455373749E127A64D3F53CF5FB2857FD9622D9DC64B6828B2C9328",
+      "nominal_target_robot_mm": [
+        -4.895777,
+        6.559563,
+        21.960329
+      ],
+      "nominal_target_world_mm": [
+        348.8248848746289,
+        -16.156528975362203,
+        373.9431550938722
+      ],
+      "reachable_target_robot_mm": [
+        -4.895682513721456,
+        6.559561331997307,
+        21.960349202481627
+      ],
+      "reachable_target_world_mm": [
+        348.8248906374382,
+        -16.15643448908366,
+        373.9431356590445
+      ],
+      "reachable_encoder_counts_ABC": [
+        -6982,
+        1255324,
+        2133985
+      ],
+      "target_shift_um": 0.09663632510827451,
+      "target_shift_vector_um": [
+        0.005762809337284125,
+        0.09448627854169445,
+        -0.019434827663644683
+      ],
+      "quantization_search_radius_counts": 2
+    },
+    {
+      "generator_versions": [
+        "v7_runtime_random_fundus_targets"
+      ],
+      "id": "target_aa2ca282c44d",
+      "point_mm": [
+        -4.375785,
+        3.453539,
+        22.796049
+      ],
+      "roles": [
+        "development"
+      ],
+      "seed": null,
+      "seeds": [],
+      "sources": [
+        "outputs\\evaluation_v7_guided_20mm_repeat_20261106\\g2\\evaluation_results.json"
+      ],
+      "target_hash": "AA2CA282C44DC77393EB26B12E74EFE13C1CBFB7CF018EAE36FD3FBF7BEAF59E",
+      "nominal_target_robot_mm": [
+        -4.375785,
+        3.453539,
+        22.796049
+      ],
+      "nominal_target_world_mm": [
+        346.23247764259236,
+        -15.636536975362201,
+        372.0391493821527
+      ],
+      "reachable_target_robot_mm": [
+        -4.376036993380837,
+        3.453538266958512,
+        22.795996108808982
+      ],
+      "reachable_target_world_mm": [
+        346.2324578015886,
+        -15.636788968743042,
+        372.0391984163245
+      ],
+      "reachable_encoder_counts_ABC": [
+        -6037,
+        1931878,
+        2136001
+      ],
+      "target_shift_um": 0.25748529942879533,
+      "target_shift_vector_um": [
+        -0.019841003734200058,
+        -0.2519933808411423,
+        0.04903417180912584
+      ],
+      "quantization_search_radius_counts": 2
+    },
+    {
+      "generator_versions": [
+        "v7_runtime_random_fundus_targets"
+      ],
+      "id": "target_26985bd28045",
+      "point_mm": [
+        -4.317954,
+        7.796397,
+        21.676404
+      ],
+      "roles": [
+        "development"
+      ],
+      "seed": null,
+      "seeds": [],
+      "sources": [
+        "outputs\\evaluation_v7_guided_20mm_repeat_20261106\\g3\\evaluation_results.json"
+      ],
+      "target_hash": "26985BD280453A605878BAD286A72EBCB31C7323D27D8373BDA4CEA784213F31",
+      "nominal_target_robot_mm": [
+        -4.317954,
+        7.796397,
+        21.676404
+      ],
+      "nominal_target_world_mm": [
+        349.8748927723188,
+        -15.578705975362203,
+        374.6557946689519
+      ],
+      "reachable_target_robot_mm": [
+        -4.318072172943514,
+        7.796396643991712,
+        21.676382035161915
+      ],
+      "reachable_target_world_mm": [
+        349.8748844845924,
+        -15.578824148305719,
+        374.6558150133478
+      ],
+      "reachable_encoder_counts_ABC": [
+        -6259,
+        996013,
+        2134043
+      ],
+      "target_shift_um": 0.12019744353699921,
+      "target_shift_vector_um": [
+        -0.008287726359412773,
+        -0.11817294351601504,
+        0.020344395920801617
+      ],
+      "quantization_search_radius_counts": 2
+    },
+    {
+      "generator_versions": [
+        "v7_runtime_random_fundus_targets"
+      ],
+      "id": "target_3af19f0abe43",
+      "point_mm": [
+        -3.981907,
+        6.161959,
+        22.480054
+      ],
+      "roles": [
+        "development"
+      ],
+      "seed": null,
+      "seeds": [],
+      "sources": [
+        "outputs\\evaluation_v7_guided_dagger1_cached_20261106\\g2\\evaluation_results.json"
+      ],
+      "target_hash": "3AF19F0ABE4356BD299CEAC960AD13F1125FB2168D293D7D3A933BE24DF66F6F",
+      "nominal_target_robot_mm": [
+        -3.981907,
+        6.161959,
+        22.480054
+      ],
+      "nominal_target_world_mm": [
+        348.64252942004566,
+        -15.242658975362202,
+        373.3147050126209
+      ],
+      "reachable_target_robot_mm": [
+        -3.9816517943435406,
+        6.161961377399526,
+        22.480105653909753
+      ],
+      "reachable_target_world_mm": [
+        348.6425503455934,
+        -15.242403769705746,
+        373.314657727318
+      ],
+      "reachable_encoder_counts_ABC": [
+        -5580,
+        1351822,
+        2147440
+      ],
+      "target_shift_um": 0.2603914466860723,
+      "target_shift_vector_um": [
+        0.020925547744354844,
+        0.25520565645642534,
+        -0.047285302912314364
+      ],
+      "quantization_search_radius_counts": 2
+    },
+    {
+      "generator_versions": [
+        "v7_runtime_random_fundus_targets"
+      ],
+      "id": "target_1f3394af4340",
+      "point_mm": [
+        -3.731948,
+        5.903715,
+        22.644844
+      ],
+      "roles": [
+        "development"
+      ],
+      "seed": null,
+      "seeds": [],
+      "sources": [
+        "outputs\\evaluation_v7_guided_dagger1_cached_20261106\\g3\\evaluation_results.json"
+      ],
+      "target_hash": "1F3394AF4340273DFDB267F4D642738025BDBEA0495423C0559BAB091F1B3F9F",
+      "nominal_target_robot_mm": [
+        -3.731948,
+        5.903715,
+        22.644844
+      ],
+      "nominal_target_world_mm": [
+        348.4615097740221,
+        -14.992699975362203,
+        373.0675661945661
+      ],
+      "reachable_target_robot_mm": [
+        -3.731860269439577,
+        5.9037119809473,
+        22.644855338903398
+      ],
+      "reachable_target_world_mm": [
+        348.4615110670426,
+        -14.992612244801782,
+        373.0675545320832
+      ],
+      "reachable_encoder_counts_ABC": [
+        -5199,
+        1409421,
+        2150664
+      ],
+      "target_shift_um": 0.08851178814930179,
+      "target_shift_vector_um": [
+        0.001293020488901675,
+        0.08773056042166161,
+        -0.01166248290473959
+      ],
+      "quantization_search_radius_counts": 2
+    },
+    {
+      "generator_versions": [
+        "v7_runtime_random_fundus_targets"
+      ],
+      "id": "target_c3ec6b3c195b",
+      "point_mm": [
+        -3.329305,
+        4.500127,
+        23.061498
+      ],
+      "roles": [
+        "development"
+      ],
+      "seed": null,
+      "seeds": [],
+      "sources": [
+        "outputs\\evaluation_v7_guided_dagger1_cached_20261106\\g3\\evaluation_results.json"
+      ],
+      "target_hash": "C3EC6B3C195B39CEC2D6DE5941FE854C90EA853FF6D3A3AE410947B2CC0FC077",
+      "nominal_target_robot_mm": [
+        -3.329305,
+        4.500127,
+        23.061498
+      ],
+      "nominal_target_world_mm": [
+        347.3041469000647,
+        -14.590056975362202,
+        372.17081037080743
+      ],
+      "reachable_target_robot_mm": [
+        -3.3294538324129057,
+        4.500127328966719,
+        23.06146985793912
+      ],
+      "reachable_target_world_mm": [
+        347.30413701334686,
+        -14.59020580777511,
+        372.1708367210753
+      ],
+      "reachable_encoder_counts_ABC": [
+        -4564,
+        1712429,
+        2152814
+      ],
+      "target_shift_um": 0.15147003314115057,
+      "target_shift_vector_um": [
+        -0.0098867178621731,
+        -0.14883241290775118,
+        0.026350267887664813
+      ],
+      "quantization_search_radius_counts": 2
+    },
+    {
+      "generator_versions": [
+        "v7_runtime_random_fundus_targets"
+      ],
+      "id": "target_6f265ab4f315",
+      "point_mm": [
+        -2.954261,
+        4.051411,
+        23.21469
+      ],
+      "roles": [
+        "development"
+      ],
+      "seed": null,
+      "seeds": [],
+      "sources": [
+        "outputs\\evaluation_v7_guided_20mm_repeat_20261106\\g2\\evaluation_results.json"
+      ],
+      "target_hash": "6F265AB4F315043291ACCDB1F8ABD734B9A751C322817282055276F6142F7FDC",
+      "nominal_target_robot_mm": [
+        -2.954261,
+        4.051411,
+        23.21469
+      ],
+      "nominal_target_world_mm": [
+        346.941388078532,
+        -14.215012975362203,
+        371.8654910708604
+      ],
+      "reachable_target_robot_mm": [
+        -2.954188813533135,
+        4.051412070561124,
+        23.214701169322478
+      ],
+      "reachable_target_world_mm": [
+        346.94139312204265,
+        -14.214940788895339,
+        371.8654810477438
+      ],
+      "reachable_encoder_counts_ABC": [
+        -4029,
+        1810560,
+        2154018
+      ],
+      "target_shift_um": 0.0730533083757913,
+      "target_shift_vector_um": [
+        0.005043510668656381,
+        0.07218646686446561,
+        -0.01002311660158739
+      ],
+      "quantization_search_radius_counts": 2
+    },
+    {
+      "generator_versions": [
+        "v7_runtime_random_fundus_targets"
+      ],
+      "id": "target_16f33fbaf614",
+      "point_mm": [
+        -2.865534,
+        2.31705,
+        23.254634
+      ],
+      "roles": [
+        "development"
+      ],
+      "seed": null,
+      "seeds": [],
+      "sources": [
+        "outputs\\evaluation_v7_guided_dagger1_cached_20261106\\g1\\evaluation_results.json"
+      ],
+      "target_hash": "16F33FBAF61442FFEA46F96C91F8E1805AA1F06726AD93D8D33267C555AAA19C",
+      "nominal_target_robot_mm": [
+        -2.865534,
+        2.31705,
+        23.254634
+      ],
+      "nominal_target_world_mm": [
+        345.33926462004854,
+        -14.126285975362203,
+        371.20005585595663
+      ],
+      "reachable_target_robot_mm": [
+        -2.8657720014479495,
+        2.3170487503788397,
+        23.254608762589662
+      ],
+      "reachable_target_world_mm": [
+        345.3392543140292,
+        -14.126523976810153,
+        371.2000789270294
+      ],
+      "reachable_encoder_counts_ABC": [
+        -3903,
+        2186055,
+        2140921
+      ],
+      "target_shift_um": 0.23933904332422692,
+      "target_shift_vector_um": [
+        -0.01030601936236053,
+        -0.23800144795060874,
+        0.02307107274646114
+      ],
+      "quantization_search_radius_counts": 2
+    },
+    {
+      "generator_versions": [
+        "v7_runtime_random_fundus_targets"
+      ],
+      "id": "target_29b219ad42c3",
+      "point_mm": [
+        -2.350914,
+        9.106387,
+        21.563409
+      ],
+      "roles": [
+        "development"
+      ],
+      "seed": null,
+      "seeds": [],
+      "sources": [
+        "outputs\\evaluation_v7_guided_20mm_repeat_20261106\\g1\\evaluation_results.json"
+      ],
+      "target_hash": "29B219AD42C3C7854D901148B62709BB20B4C3F3D32F00D8F6C1865AFB9A1948",
+      "nominal_target_robot_mm": [
+        -2.350914,
+        9.106387,
+        21.563409
+      ],
+      "nominal_target_world_mm": [
+        351.0550017322704,
+        -13.611665975362204,
+        375.2356088743375
+      ],
+      "reachable_target_robot_mm": [
+        -2.3511386854165575,
+        9.106386260772627,
+        21.563377047492345
+      ],
+      "reachable_target_world_mm": [
+        351.0549894697093,
+        -13.611890660778762,
+        375.23563838939805
+      ],
+      "reachable_encoder_counts_ABC": [
+        -3457,
+        736275,
+        2139667
+      ],
+      "target_shift_um": 0.22694723090762572,
+      "target_shift_vector_um": [
+        -0.012262561085663037,
+        -0.22468541655840113,
+        0.029515060532503412
+      ],
+      "quantization_search_radius_counts": 2
+    },
+    {
+      "generator_versions": [
+        "v7_runtime_random_fundus_targets"
+      ],
+      "id": "target_6cbc262e87a7",
+      "point_mm": [
+        -2.330103,
+        7.710486,
+        22.359498
+      ],
+      "roles": [
+        "development"
+      ],
+      "seed": null,
+      "seeds": [],
+      "sources": [
+        "outputs\\evaluation_v7_guided_dagger1_cached_20261106\\g2\\evaluation_results.json"
+      ],
+      "target_hash": "6CBC262E87A7B4EE829F7E044108DBDEFC685D73AA199A8F16B20F8B4CF04205",
+      "nominal_target_robot_mm": [
+        -2.330103,
+        7.710486,
+        22.359498
+      ],
+      "nominal_target_world_mm": [
+        350.04223917878454,
+        -13.590854975362202,
+        373.98796737615834
+      ],
+      "reachable_target_robot_mm": [
+        -2.329958913139483,
+        7.7104864177139865,
+        22.35951287126014
+      ],
+      "reachable_target_world_mm": [
+        350.04224495465905,
+        -13.590710888501688,
+        373.9879536660111
+      ],
+      "reachable_encoder_counts_ABC": [
+        -3305,
+        1035961,
+        2155045
+      ],
+      "target_shift_um": 0.14485286409530312,
+      "target_shift_vector_um": [
+        0.005775874512892187,
+        0.14408686051403663,
+        -0.01371014724327324
+      ],
+      "quantization_search_radius_counts": 2
+    },
+    {
+      "generator_versions": [
+        "v7_runtime_random_fundus_targets"
+      ],
+      "id": "target_087ecb1a48ae",
+      "point_mm": [
+        -2.200243,
+        2.670803,
+        23.417099
+      ],
+      "roles": [
+        "development"
+      ],
+      "seed": null,
+      "seeds": [],
+      "sources": [
+        "outputs\\evaluation_v7_guided_dagger1_cached_20261106\\g2\\evaluation_results.json"
+      ],
+      "target_hash": "087ECB1A48AEE81B7CC033C60C5CB014817C15C643624C9405022F8A9E1B5ED4",
+      "nominal_target_robot_mm": [
+        -2.200243,
+        2.670803,
+        23.417099
+      ],
+      "nominal_target_world_mm": [
+        345.7278430161764,
+        -13.460994975362203,
+        371.17675582813104
+      ],
+      "reachable_target_robot_mm": [
+        -2.2002087349869464,
+        2.670805762951985,
+        23.417107763719475
+      ],
+      "reachable_target_world_mm": [
+        345.7278487658241,
+        -13.46096071034915,
+        371.1767486602698
+      ],
+      "reachable_encoder_counts_ABC": [
+        -2982,
+        2110688,
+        2149000
+      ],
+      "target_shift_um": 0.035475735405015876,
+      "target_shift_vector_um": [
+        0.005749647698394256,
+        0.03426501305270335,
+        -0.007167861213019933
+      ],
+      "quantization_search_radius_counts": 2
+    },
+    {
+      "generator_versions": [
+        "v7_runtime_random_fundus_targets"
+      ],
+      "id": "target_9d730c206335",
+      "point_mm": [
+        -1.960534,
+        7.72407,
+        22.427236
+      ],
+      "roles": [
+        "development"
+      ],
+      "seed": null,
+      "seeds": [],
+      "sources": [
+        "outputs\\evaluation_v7_guided_20mm_repeat_20261106\\g2\\evaluation_results.json"
+      ],
+      "target_hash": "9D730C2063354F3D7F072592C4EE91085E2A7C009BB1D35B7E17572ACC5F5F01",
+      "nominal_target_robot_mm": [
+        -1.960534,
+        7.72407,
+        22.427236
+      ],
+      "nominal_target_world_mm": [
+        350.0794361826028,
+        -13.221285975362203,
+        373.92974929815034
+      ],
+      "reachable_target_robot_mm": [
+        -1.9608638763361235,
+        7.724069186827619,
+        22.427203136736953
+      ],
+      "reachable_target_world_mm": [
+        350.0794235212328,
+        -13.221615851698328,
+        373.929779635339
+      ],
+      "reachable_encoder_counts_ABC": [
+        -2776,
+        1035495,
+        2157269
+      ],
+      "target_shift_um": 0.3315102599340621,
+      "target_shift_vector_um": [
+        -0.012661370021760376,
+        -0.3298763361243573,
+        0.030337188661633263
+      ],
+      "quantization_search_radius_counts": 2
+    },
+    {
+      "generator_versions": [
+        "v7_runtime_random_fundus_targets"
+      ],
+      "id": "target_8c09d0273c72",
+      "point_mm": [
+        -1.700215,
+        8.524879,
+        22.054708
+      ],
+      "roles": [
+        "development"
+      ],
+      "seed": null,
+      "seeds": [],
+      "sources": [
+        "outputs\\evaluation_v7_guided_dagger1_cached_20261106\\g1\\evaluation_results.json"
+      ],
+      "target_hash": "8C09D0273C72B39B1A1A83AD4303320CA23A9005BE2B4B9BB91114CF6B6C1A35",
+      "nominal_target_robot_mm": [
+        -1.700215,
+        8.524879,
+        22.054708
+      ],
+      "nominal_target_world_mm": [
+        350.6909338348454,
+        -12.960966975362204,
+        374.56704262666307
+      ],
+      "reachable_target_robot_mm": [
+        -1.7001920414426035,
+        8.524877540882986,
+        22.054703084871
+      ],
+      "reachable_target_world_mm": [
+        350.690930694497,
+        -12.960944016804808,
+        374.5670466795296
+      ],
+      "reachable_encoder_counts_ABC": [
+        -2449,
+        866317,
+        2151208
+      ],
+      "target_shift_um": 0.023524091327895985,
+      "target_shift_vector_um": [
+        -0.0031403483831127232,
+        0.022958557396535184,
+        0.004052866529491439
+      ],
+      "quantization_search_radius_counts": 2
+    },
+    {
+      "generator_versions": [
+        "v7_runtime_random_fundus_targets"
+      ],
+      "id": "target_6568a41173bf",
+      "point_mm": [
+        -1.22299,
+        7.689812,
+        22.552039
+      ],
+      "roles": [
+        "development"
+      ],
+      "seed": null,
+      "seeds": [],
+      "sources": [
+        "outputs\\evaluation_v7_guided_dagger1_cached_20261106\\g2\\evaluation_results.json"
+      ],
+      "target_hash": "6568A41173BFFCF79C693FFDC52C7DA03125F097F21D7868CA334347589CA4E2",
+      "nominal_target_robot_mm": [
+        -1.22299,
+        7.689812,
+        22.552039
+      ],
+      "nominal_target_world_mm": [
+        350.0927093673126,
+        -12.483741975362204,
+        373.80101227184997
+      ],
+      "reachable_target_robot_mm": [
+        -1.2226389043600447,
+        7.689811091446944,
+        22.552055403799237
+      ],
+      "reachable_target_world_mm": [
+        350.0927144620799,
+        -12.483390879722249,
+        373.8009966528409
+      ],
+      "reachable_encoder_counts_ABC": [
+        -1724,
+        1046299,
+        2160935
+      ],
+      "target_shift_um": 0.35147981235519193,
+      "target_shift_vector_um": [
+        0.0050947673457812925,
+        0.35109563995483484,
+        -0.015619009047895815
+      ],
+      "quantization_search_radius_counts": 2
+    },
+    {
+      "generator_versions": [
+        "v7_runtime_random_fundus_targets"
+      ],
+      "id": "target_60c55f2f653c",
+      "point_mm": [
+        -1.073372,
+        6.985692,
+        22.863668
+      ],
+      "roles": [
+        "development"
+      ],
+      "seed": null,
+      "seeds": [],
+      "sources": [
+        "outputs\\evaluation_v7_guided_20mm_repeat_20261106\\g3\\evaluation_results.json"
+      ],
+      "target_hash": "60C55F2F653CD81BADFFB2FEB64CB7D2CA119A3DC3272DA848690D1444BB56E5",
+      "nominal_target_robot_mm": [
+        -1.073372,
+        6.985692,
+        22.863668
+      ],
+      "nominal_target_world_mm": [
+        349.5492769308964,
+        -12.334123975362203,
+        373.2555044395581
+      ],
+      "reachable_target_robot_mm": [
+        -1.073184297167867,
+        6.985690700726829,
+        22.863672217935296
+      ],
+      "reachable_target_world_mm": [
+        349.54927724762854,
+        -12.333936272530071,
+        373.2555000374257
+      ],
+      "reachable_encoder_counts_ABC": [
+        -1493,
+        1195678,
+        2165577
+      ],
+      "target_shift_um": 0.1877547130683382,
+      "target_shift_vector_um": [
+        0.00031673215517002973,
+        0.18770283213243033,
+        -0.004402132390168845
+      ],
+      "quantization_search_radius_counts": 2
+    },
+    {
+      "generator_versions": [
+        "v7_runtime_random_fundus_targets"
+      ],
+      "id": "target_a17303552cb6",
+      "point_mm": [
+        -0.276437,
+        5.496592,
+        23.357619
+      ],
+      "roles": [
+        "development"
+      ],
+      "seed": null,
+      "seeds": [],
+      "sources": [
+        "outputs\\evaluation_v7_guided_dagger1_cached_20261106\\g3\\evaluation_results.json"
+      ],
+      "target_hash": "A17303552CB62C9EE368F3D8B2892E59EEB7AFD9BD3AB181C80DE87788A92C1B",
+      "nominal_target_robot_mm": [
+        -0.276437,
+        5.496592,
+        23.357619
+      ],
+      "nominal_target_world_mm": [
+        348.34020640804204,
+        -11.537188975362204,
+        372.2557270287482
+      ],
+      "reachable_target_robot_mm": [
+        -0.27665599344696234,
+        5.496594463595088,
+        23.357618064308266
+      ],
+      "reachable_target_world_mm": [
+        348.34020836543283,
+        -11.537407968809166,
+        372.2557287932428
+      ],
+      "reachable_encoder_counts_ABC": [
+        -377,
+        1510994,
+        2169796
+      ],
+      "target_shift_um": 0.21900930261586204,
+      "target_shift_vector_um": [
+        0.001957390793450031,
+        -0.21899344696230116,
+        0.0017644945842221205
+      ],
+      "quantization_search_radius_counts": 2
+    },
+    {
+      "generator_versions": [
+        "v7_runtime_random_fundus_targets"
+      ],
+      "id": "target_fbc038a60a6e",
+      "point_mm": [
+        -0.170419,
+        2.404065,
+        23.60576
+      ],
+      "roles": [
+        "development"
+      ],
+      "seed": null,
+      "seeds": [],
+      "sources": [
+        "outputs\\evaluation_v7_guided_20mm_repeat_20261106\\g1\\evaluation_results.json"
+      ],
+      "target_hash": "FBC038A60A6EB830D448D7AB96DF10CD8ACB2FC2D77C73451FA01E2E03EA7BFC",
+      "nominal_target_robot_mm": [
+        -0.170419,
+        2.404065,
+        23.60576
+      ],
+      "nominal_target_world_mm": [
+        345.5475524675886,
+        -11.431170975362203,
+        370.9042903226906
+      ],
+      "reachable_target_robot_mm": [
+        -0.17057025498171252,
+        2.4040650391464036,
+        23.60576242012045
+      ],
+      "reachable_target_world_mm": [
+        345.54755338066957,
+        -11.431322230343916,
+        370.90428808108436
+      ],
+      "reachable_encoder_counts_ABC": [
+        -230,
+        2170857,
+        2152643
+      ],
+      "target_shift_um": 0.15127434682826665,
+      "target_shift_vector_um": [
+        0.0009130809530688566,
+        -0.15125498171286722,
+        -0.0022416062392949243
+      ],
+      "quantization_search_radius_counts": 2
+    },
+    {
+      "generator_versions": [
+        "v7_runtime_random_fundus_targets"
+      ],
+      "id": "target_baf07b4fdc81",
+      "point_mm": [
+        0.163872,
+        3.967289,
+        23.591114
+      ],
+      "roles": [
+        "development"
+      ],
+      "seed": null,
+      "seeds": [],
+      "sources": [
+        "outputs\\evaluation_v7_guided_dagger1_cached_20261106\\g2\\evaluation_results.json"
+      ],
+      "target_hash": "BAF07B4FDC8195D64802267843AD1A8B3B5BAD6130FE5DD2664E24B5C30759BD",
+      "nominal_target_robot_mm": [
+        0.163872,
+        3.967289,
+        23.591114
+      ],
+      "nominal_target_world_mm": [
+        346.99932294804455,
+        -11.096879975362203,
+        371.48415776579174
+      ],
+      "reachable_target_robot_mm": [
+        0.1637938561961161,
+        3.9672898531770837,
+        23.591115815768966
+      ],
+      "reachable_target_world_mm": [
+        346.9993244009782,
+        -11.096958119166088,
+        371.4841563823497
+      ],
+      "reachable_encoder_counts_ABC": [
+        221,
+        1835106,
+        2165054
+      ],
+      "target_shift_um": 0.07816955298356447,
+      "target_shift_vector_um": [
+        0.001452933645396115,
+        -0.07814380388460052,
+        -0.0013834420542480075
+      ],
+      "quantization_search_radius_counts": 2
+    },
+    {
+      "generator_versions": [
+        "v7_runtime_random_fundus_targets"
+      ],
+      "id": "target_9f48f99f6b42",
+      "point_mm": [
+        0.214089,
+        4.247493,
+        23.564248
+      ],
+      "roles": [
+        "development"
+      ],
+      "seed": null,
+      "seeds": [],
+      "sources": [
+        "outputs\\evaluation_v7_guided_dagger1_cached_20261106\\g1\\evaluation_results.json"
+      ],
+      "target_hash": "9F48F99F6B42AE6B88A00721BA14664EC156AEEACBD87A2C097104634E8E3A45",
+      "nominal_target_robot_mm": [
+        0.214089,
+        4.247493,
+        23.564248
+      ],
+      "nominal_target_world_mm": [
+        347.2507689348282,
+        -11.046662975362203,
+        371.61069226425917
+      ],
+      "reachable_target_robot_mm": [
+        0.2139504631867635,
+        4.24749103281788,
+        23.564247846340663
+      ],
+      "reachable_target_world_mm": [
+        347.2507670455679,
+        -11.04680151217544,
+        371.6106916949507
+      ],
+      "reachable_encoder_counts_ABC": [
+        289,
+        1775465,
+        2166459
+      ],
+      "target_shift_um": 0.13855086444560236,
+      "target_shift_vector_um": [
+        -0.0018892603179665457,
+        -0.1385368132371667,
+        -0.0005693084972335782
+      ],
+      "quantization_search_radius_counts": 2
+    },
+    {
+      "generator_versions": [
+        "v7_runtime_random_fundus_targets"
+      ],
+      "id": "target_ce1d61e67e1a",
+      "point_mm": [
+        0.435144,
+        7.797104,
+        22.562056
+      ],
+      "roles": [
+        "development"
+      ],
+      "seed": null,
+      "seeds": [],
+      "sources": [
+        "outputs\\evaluation_v7_guided_dagger1_cached_20261106\\g3\\evaluation_results.json"
+      ],
+      "target_hash": "CE1D61E67E1AB1D7B47AA41930ADA87C448F9556F940D892F00EDA294BF68D38",
+      "nominal_target_robot_mm": [
+        0.435144,
+        7.797104,
+        22.562056
+      ],
+      "nominal_target_world_mm": [
+        350.1963441122714,
+        -10.825607975362203,
+        373.8305377386595
+      ],
+      "reachable_target_robot_mm": [
+        0.4352618651983895,
+        7.797102437950081,
+        22.562047336642618
+      ],
+      "reachable_target_world_mm": [
+        350.19633951833237,
+        -10.825490110163814,
+        373.8305452479527
+      ],
+      "reachable_encoder_counts_ABC": [
+        614,
+        1025525,
+        2162014
+      ],
+      "target_shift_um": 0.11819348015941282,
+      "target_shift_vector_um": [
+        -0.0045939390247440315,
+        0.11786519838885567,
+        0.007509293254770455
+      ],
+      "quantization_search_radius_counts": 2
+    }
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61
+  ],
+  "initial_state": "Fresh RCMSceneV9 default ABC zero; no target-relative initial offset",
+  "controller": "surface-zero-axis-preserve-pending/v1",
+  "driver": "g10",
+  "control_period_s": 0.05,
+  "max_steps": 1600,
+  "action_limits_deg_deg_mm": [
+    0.2,
+    0.1,
+    0.03
+  ],
+  "history": 2,
+  "rf_steps": 4,
+  "predicted_actions": 16,
+  "executed_actions": 1,
+  "action_samples": 1,
+  "sensor": "StrictRGBDSensor rendered RGBD/OCT; no analytic OCT replacement",
+  "canonical_success": "Error <=0.35um and MotorExecution.settled for 3 consecutive observations; stop on success",
+  "surface_metrics": "12.5um position; maximum geometric penetration<=2um; tail200 ABC/XYZ zero motion; final3 settled; C reversals<=4. Tail200 unavailable if early success before200 actions",
+  "sequence": [
+    "1-target 12-cycle engineering smoke",
+    "E00-E09 screen10",
+    "E10-E19 completion of requested dev20"
+  ],
+  "gates": "Smoke checks initialization/rendering/finite trajectory only; no metric-based target selection. All20 independent cases run unless engineering failure/timeout/interruption",
+  "workers": 4,
+  "max_workers": 4,
+  "per_case_timeout_s": 2400,
+  "per_stage_timeout_s": 7200,
+  "runtime_budget": "Expected30-90min; hard cap3h including setup; no retries",
+  "baseline": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261121/clean_oct_dev20_authorized_v1/dev20/summary.json",
+  "baseline_role": "historical reference only; policy/execution differ, no same-method paired improvement claim",
+  "development_not_blind": true,
+  "E00_E02_used_for_training": true,
+  "output_dir": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261208/surface_dev20_v1",
+  "identities": {
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/prepare_sources.py": "12f21ca237ed9452fbcfa54bdea330822a1e19ddb5e8bb1cdc7f73e96ff2a2cf",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/generate_labels.py": "8ef2e302612b32c5da30947f2366ba374d5b92f820cf3d2068e55234020d2761",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/pack_dataset.py": "e5d74627fdee2c54149bf72f3c0467641a3005a2af88ed83434e5fb683137db4",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/surface_contract.py": "24276c30dc2d6b4325ac30830ae38028c278f436bfa2e8b36972d06f59449e11",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/surface_execution.py": "53b5fe3722c707979fc2f1150588c4903d90b0c790ef6b45aafb531074305fd5",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/surface_teacher.py": "b5a2583e4134f6cbe49ea835193ad589a306097bdb8cb9fff078060d12b8e0e9",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/surface_admission.py": "382cad87a1a2810c0c7fdfbb72119207bd61d497d6490e94209f97925df10ae3",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/guarded_surface_entry.py": "7b9b70ae375674e718e51326445b4cfc5ee23a4774475bff8091838f675dbdb9",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/surface_train.py": "a289f0ed5966870c3aec7592ab1d33a1876b047018fd6832fa8ec5f86cae1b2a",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/surface_runtime.py": "d469ed1202e09cb2819a821b5dd639a13fc29c4562362286ae10a26e1d3cebb4",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/build_plan.py": "a9968f110be410d1329851d0c559dae7516e16731d076a3fd50a0b80059961ca",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/implementation/scripts/__init__.py": "93151b59b79ba6137bf730c9d26d888b1bf73d4020dbe0ebc07cde7483f26706",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/implementation/scripts/research/__init__.py": "fcdd3ea03d50048460baacf976bbc2ebf86d17b486d8a741ebff50ec83b62d30",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/implementation/scripts/research/train_terminal_policy_guarded.py": "7b9b70ae375674e718e51326445b4cfc5ee23a4774475bff8091838f675dbdb9",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/lerobot_training/dit_rectified_flow.py": "9b73bf96d7a04107f5f8365f74703f7d00388e62b0466b16da66377675829b38",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/lerobot_training/dit_state_attention.py": "006a675fdede216d1e4832d19f279f851fa365a0518fd846944584bf8bf5133f",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/lerobot_training/eval_policy.py": "416448b00b77a71ae57decf3fa2896c87e241697e3d5b3f9bc00cf8e0489846a",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/lerobot_training/label_integrity.py": "320384e7dc3279d6c057fdc1807fe6b62672e7d6feb35ac1e8bbff49d5a7d183",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/rcm/motor_execution.py": "497fbc163854aa99af0e951e36388e0a53db8e791b6b6ae4382c7f106ed4c9b7",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/rcm/scene_v9.py": "c6b04b4aa33b653e78262feac073d48c099ce08982293eab5866571707ab7058",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/mujoco_model/motor_backend.py": "1bc2a5b79eceda9cc31bfaa49be20986e680784ad15e5ebc35fe629a453302e4",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/mujoco_model/driver_loader.py": "9de0dbcf5e2f837b89d3a366016412d3b81cfe3f5a2e856979a9f8dbb7ebeafe",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/mujoco_model/source_manifest.json": "a2aa24037df774f968bdef417984b9e4d0b1a2f8831e164d053c5dd46b73314d",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/mujoco_model/vendor/simulation_driver/ros_msg/src/robot_control/kinematics.py": "e48eb4a909208e8d1caa3ee2a7aff157de91c808730282dd17ccb17a46591530",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_quantization_recovery_v3/model.py": "be9641badf953a7f0aa1ea8064236702d3a0bc762dde81da34acb7d1fe1862e7",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261127/dit_quantization_recovery_v3/campaign.py": "0f5f72016933bd83f9365cfa01e142457ad4cbd100d107f61f7d52ae472d7de1",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/scripts/research/terminal_oct_contract.py": "b90a93024b244d6cbe738428b0ad396959b0b3e125405ecb1ee82cd911a580ab",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/rcm/reference.py": "ce7dae2061e6272d0ba7d1a709a29a270456194f114f2b88a1b28a37642dc520",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/rcm/recovered_model.py": "9c23a20a18305cd1b4718f9266fa87fbe337c868a88b94b242bd4dbf7a870271",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/config.json": "72e42acb575f174baefd36063a637c9d8814782ed13c7ad7e234a3ade53997db",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/v9_alignment.json": "13954376243c1503490d43dfee451aa4498984a948cd51644dfd4dae1e06427d",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/v9_tool_mount.json": "6504207f7415780ab73530b25c483b6db2fb0bc27bbec8e39b2ddec000abb5e2",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/v9_side_profile.json": "8cc5bf048c883ba7c70630791b6319f263e7a17a85220406aad00e96e10d8f9f",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261201/policy_terminal_braking_v7/cpu_scene_v7.py": "2989281d8f668f70f41fb90939b1bc5ec4525d76b19bceaef9a7e864e45b9f75",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261201/policy_terminal_braking_v6/stage0_observability/observability_audit.json": "051cc35e3ccb972888fa9c0307a9cb980b39111a46501401989c9b5150ec9400",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261201/policy_terminal_braking_v5/implementation/common_v5.py": "6fa25a77ac9da17eeb4ebb96eb8b336b6c97c9c5b001708d0671cbcb292aa674",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261202/terminal_stability_repair/precision_oct20/oct20_config.json": "032d69e26574bfee41a466b0061be9091db9fec12de9684db721e1fc00090ea6",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261202/terminal_stability_repair/precision_oct20/adopted_baseline/plan.json": "294482454102b5c90d4125cc904e51123c2b32570b0e5047c4be6a3508120801",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/dataset_manifest.json": "e81040a36f25b160a96dbd808c59380637307613d6d6be918cb8ac7e7f9248b2",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261202/terminal_stability_repair/precision_oct20/validation14_20261203/evaluation_plan.json": "d42edb47ab919f9b9204d5973da04db9b39cf9818f682bc637e18e4e5c82725a",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/configs/v12_reachable_development_targets_0p35um.json": "fcc4872a9d5b58bb7158b36d3c0ab6d7452e4d8d747317dfb077b6e7bbc815c7",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/training_plan.json": "63b5a70dcb1b4c325576893b94845e4319ac94e4dd85f515f9a466d6371009df",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261208/surface_dev20_v1/evaluate_dev20.py": "e013c2eea58bac86ddda6489cdf901603073d53080954a3ef16f7f0356b8686d",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/configs/research/terminal_precision_active.json": "306b440d5a69ec04a4f6f231ab643c2a6b77fcebf372b8fb28bd6b3bee4e96c8",
+    "/home/him1/mujoco_bc/rcm_4090_deploy/scripts/research/gpu_episode_pool.py": "323421d338664349811d6479cb03929e743509c900a8588f7dd3fa24f3153b19"
+  },
+  "process_isolation": "One scene per task, one process per worker; trace hook never shared across threads"
+}

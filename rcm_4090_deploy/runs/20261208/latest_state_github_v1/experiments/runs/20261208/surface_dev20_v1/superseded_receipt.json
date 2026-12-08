@@ -1,0 +1,52 @@
+{
+  "time": "2026-12-08T16:42:01.071136+08:00",
+  "experiment": "surface_dev20_v1",
+  "stage": "superseded_by_user_dual_model_retest",
+  "prior_status": {
+    "status": "running",
+    "stage": "screen10",
+    "pid": 182976
+  },
+  "completed_case_snapshot": [
+    {
+      "path": "runs/20261208/surface_dev20_v1/screen10/tasks/surface_E00/result.json",
+      "id": "E00",
+      "status": "completed",
+      "steps": 1600,
+      "final_error_um": 4.992888292391533
+    },
+    {
+      "path": "runs/20261208/surface_dev20_v1/screen10/tasks/surface_E01/result.json",
+      "id": "E01",
+      "status": "completed",
+      "steps": 1600,
+      "final_error_um": 3.7035195559104572
+    },
+    {
+      "path": "runs/20261208/surface_dev20_v1/screen10/tasks/surface_E02/result.json",
+      "id": "E02",
+      "status": "completed",
+      "steps": 1600,
+      "final_error_um": 6.411558141227313
+    },
+    {
+      "path": "runs/20261208/surface_dev20_v1/screen10/tasks/surface_E03/result.json",
+      "id": "E03",
+      "status": "completed",
+      "steps": 1600,
+      "final_error_um": 4.262758873492091
+    },
+    {
+      "path": "runs/20261208/surface_dev20_v1/smoke/tasks/surface_smoke_E00/result.json",
+      "id": "smoke_E00",
+      "status": "completed",
+      "steps": 12,
+      "final_error_um": 19292.904066209936
+    }
+  ],
+  "reason": "Single-model full-start test does not implement user requested two-model method; preserve partial data, exclude from dual-model result",
+  "checkpoint_sha256": "97d2dff34f4baa2b6c5ef64eeb087084263f4546bba85883ef0e0ec4cc930394",
+  "config": "runs/20261208/surface_dev20_v1/experiment_card.json",
+  "signal_sent": "SIGINT to verified coordinator",
+  "pid": 182976
+}

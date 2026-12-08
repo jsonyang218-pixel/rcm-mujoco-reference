@@ -1,0 +1,6 @@
+{
+  "status": "interrupted",
+  "error": "KeyboardInterrupt('received SIGINT')",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261208/surface_dev20_v1/evaluate_dev20.py\", line 306, in run\n    results.update(stage(name, [dict(id=f\"E{i:02d}\", episode_index=i, steps=1600) for i in indices], 4))\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261208/surface_dev20_v1/evaluate_dev20.py\", line 296, in stage\n    return run_pool({\"surface\": dict(factory=\"evaluate_dev20:Worker\", spec={}, tasks=tasks)}, OUT / name,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/him1/mujoco_bc/rcm_4090_deploy/scripts/research/gpu_episode_pool.py\", line 268, in run_pool\n    time.sleep(.05)\n  File \"/home/him1/mujoco_bc/rcm_4090_deploy/scripts/research/gpu_episode_pool.py\", line 198, in interrupt\n    raise KeyboardInterrupt(f\"received {signal.Signals(signum).name}\")\nKeyboardInterrupt: received SIGINT\n",
+  "elapsed_s": 1073.4845833829895
+}

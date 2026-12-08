@@ -1,0 +1,86 @@
+{
+  "status": "completed",
+  "signature": "7cbfe9b1224b2fb2d26b3cdbe18a797bb0fce2f386d2c78c6ec328e895e4de4d",
+  "files": {
+    "cycles.json": "8d593d39f8d4c012e0aca5e74fe5eebff056a7f7cca842095c9fddfa540de8b9",
+    "progress.json": "b94d52ee5487a53fceee87c2cb635a96d49cee82a5923eac034c9abc45eab9bb",
+    "result.json": "42c6e8695ec38691d04debd33d6cb386f6b55d55b316e53d443bbc4f1bed937a",
+    "trace.npz": "d6631526c102c22142b9c01bfafbfe534adc6af796a3beb9688cf50ff0a848e4"
+  },
+  "result": {
+    "id": "smoke_E41_switch",
+    "episode_index": 0,
+    "target_id": "target_d30721d6bc45",
+    "seed": 42,
+    "target_robot_mm": null,
+    "target_world_mm": [
+      349.2189832461999,
+      -12.630317456102267,
+      373.0088801232904
+    ],
+    "target_task_si": [
+      -0.05954347970880375,
+      -0.0385895223852399,
+      0.019939183976147298
+    ],
+    "steps": 12,
+    "max_steps": 12,
+    "canonical_success": false,
+    "status": "completed",
+    "switched": true,
+    "switch_receipt": {
+      "action_cycle": 1,
+      "observed_OCT_norm_mm": 0.01902574673295021,
+      "history_before": 1,
+      "previous_action": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "history_reset": false,
+      "physical_state_reset": false
+    },
+    "route_counts": {
+      "far": 0,
+      "near": 12
+    },
+    "far_model_sha256": "6cc389df3786f1f34c43cf65d6dc17fe910ab342fae8d84c8e37cea6a7db6c11",
+    "final_error_um": 2.687315484134138,
+    "terminal_xyz_abs_um": [
+      0.02953448245079926,
+      2.469737095040614,
+      1.0588630256052056
+    ],
+    "terminal_xyz_signed_um": [
+      -0.02953448245079926,
+      2.469737095040614,
+      1.0588630256052056
+    ],
+    "terminal_ABC_abs_Adeg_Bdeg_Cum": [
+      0.005990084837310672,
+      0.0015719377903735676,
+      1.000487829980301
+    ],
+    "tail200_max_error_um": null,
+    "maximum_penetration_um": 0.0,
+    "outside_substeps": 0,
+    "ABC_tail_moving_cycles": null,
+    "ABC_tail_reversals": null,
+    "surface_gates": {
+      "position": true,
+      "penetration": true,
+      "stopped_final3": true,
+      "tail200_ABC_zero": null,
+      "tail200_XYZ_zero": null,
+      "C_reversals_le4": true,
+      "inner_position": null
+    },
+    "surface_success": null,
+    "elapsed_s": 4.3788424850208685,
+    "model_sha256": "97d2dff34f4baa2b6c5ef64eeb087084263f4546bba85883ef0e0ec4cc930394",
+    "ground_truth_used_for_control": false,
+    "target_manifest_sha256": "fcc4872a9d5b58bb7158b36d3c0ab6d7452e4d8d747317dfb077b6e7bbc815c7",
+    "default_model_adopted": false,
+    "mode": "smoke"
+  }
+}

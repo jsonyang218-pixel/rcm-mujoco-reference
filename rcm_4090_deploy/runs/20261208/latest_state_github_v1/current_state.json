@@ -1,0 +1,122 @@
+{
+  "captured_at": "2026-12-08T18:32:56+08:00",
+  "latest_experiment_date": "2026-12-08",
+  "repository": "jsonyang218-pixel/rcm-mujoco-reference",
+  "branch": "experiment/output-head-sanity-20261125",
+  "prior_publication_commit": "526be4dd1fe97b51c3b2c608d6006763eb63a37f",
+  "evaluation": {
+    "status": "completed",
+    "completed_targets": 20,
+    "canonical_success_count": 0,
+    "surface_success_count": 14,
+    "surface_unassessed_short_tail": 0,
+    "final_mean_um": 3.1697638725978305,
+    "final_median_um": 2.969352235110836,
+    "final_max_um": 4.872083293751494,
+    "switched_target_count": 20,
+    "far_model_sha256": "6cc389df3786f1f34c43cf65d6dc17fe910ab342fae8d84c8e37cea6a7db6c11",
+    "model_sha256": "97d2dff34f4baa2b6c5ef64eeb087084263f4546bba85883ef0e0ec4cc930394",
+    "elapsed_s": 5117.557836780994,
+    "metric_improvement": "Not asserted: historical reference has different model/execution",
+    "default_model_unchanged": true
+  },
+  "completion_audit": {
+    "time": "2026-12-08T18:25:58.690575+08:00",
+    "status": "completed_artifacts_verified",
+    "targets": 20,
+    "steps_per_target": [
+      1600
+    ],
+    "switched": 20,
+    "final_mean_um": 3.1697638725978305,
+    "final_median_um": 2.969352235110836,
+    "final_range_um": [
+      1.376395375557802,
+      4.872083293751494
+    ],
+    "XYZ_final_MAE_um": [
+      1.403621765865637,
+      2.1742929799199118,
+      1.1688620955482065
+    ],
+    "tail200_ABC_zero": 20,
+    "tail200_XYZ_zero": 20,
+    "stopped_final3": 20,
+    "max_penetration_um": 0.9855711282446356,
+    "surface_success_count": 14,
+    "canonical_success_count": 0,
+    "failures": [
+      {
+        "id": "E00",
+        "failed_gates": [
+          "C_reversals_le4"
+        ],
+        "C_reversals_full": 14,
+        "C_reversals_far": 14,
+        "C_reversals_near": 0
+      },
+      {
+        "id": "E04",
+        "failed_gates": [
+          "C_reversals_le4"
+        ],
+        "C_reversals_full": 18,
+        "C_reversals_far": 17,
+        "C_reversals_near": 0
+      },
+      {
+        "id": "E06",
+        "failed_gates": [
+          "C_reversals_le4"
+        ],
+        "C_reversals_full": 50,
+        "C_reversals_far": 50,
+        "C_reversals_near": 0
+      },
+      {
+        "id": "E07",
+        "failed_gates": [
+          "C_reversals_le4"
+        ],
+        "C_reversals_full": 5,
+        "C_reversals_far": 4,
+        "C_reversals_near": 1
+      },
+      {
+        "id": "E10",
+        "failed_gates": [
+          "C_reversals_le4"
+        ],
+        "C_reversals_full": 18,
+        "C_reversals_far": 18,
+        "C_reversals_near": 0
+      },
+      {
+        "id": "E13",
+        "failed_gates": [
+          "C_reversals_le4"
+        ],
+        "C_reversals_full": 32,
+        "C_reversals_far": 32,
+        "C_reversals_near": 0
+      }
+    ],
+    "elapsed_minutes": 85.29263061301657
+  },
+  "plots": {
+    "status": "passed",
+    "cases": 20,
+    "samples": 32000,
+    "directory": "experiments/runs/20261208/dual_oct20_error_plots_v1"
+  },
+  "superseded_run": {
+    "path": "experiments/runs/20261208/surface_dev20_v1",
+    "status": "interrupted_superseded_single_model",
+    "excluded_from_dual_model_metrics": true
+  },
+  "model_adoption": "unchanged",
+  "new_training_or_evaluation": false,
+  "weights_uploaded": false,
+  "raw_arrays_uploaded": false,
+  "scope": "Full current lightweight source snapshot, Dec 8 dual and superseded single-model evidence including cycle JSON, five plot sets and raw plot CSV; Dec 7 history remains in parent commit."
+}

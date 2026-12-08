@@ -1,0 +1,111 @@
+{
+  "status": "prepared_awaiting_near_model_identity",
+  "created": "2026-12-08T16:43:11.272233+08:00",
+  "purpose": "User requested rerun of two-model full-start E00-E19 development evaluation",
+  "far_model": {
+    "path": "/home/him1/mujoco_bc/rcm_4090_deploy/outputs/homog_label_fix_20261124_v5/homog_label_fix_20261124_v5_phase1_A/step_004000.pth",
+    "sha256": "6cc389df3786f1f34c43cf65d6dc17fe910ab342fae8d84c8e37cea6a7db6c11",
+    "loader": "campaign.evaluator; original visual/state/OCT conditioning"
+  },
+  "near_model_choices": {
+    "adopted_oct20": {
+      "path": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261202/terminal_stability_repair/precision_oct20/guarded_training/training/checkpoint_1200.pth",
+      "sha256": "0071e6f0c3ca5055a9bac1bf26d44f48f90fcc00e8a5b33ac6ce2b9e4cdd7160"
+    },
+    "surface_oct20": {
+      "path": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261204/surface_training/guarded_training/checkpoint_1200.pth",
+      "sha256": "97d2dff34f4baa2b6c5ef64eeb087084263f4546bba85883ef0e0ec4cc930394"
+    }
+  },
+  "near_model_selected": null,
+  "routing": {
+    "observable": "valid rendered OCT XYZ norm",
+    "threshold_mm": 0.1,
+    "source": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261128/xz_oscillation_v5/full_start/evaluate.py",
+    "one_way": true,
+    "preserve_history": true,
+    "preserve_motor_state": true,
+    "normalization_um": 20,
+    "normalization_is_not_switch_threshold": true
+  },
+  "evaluation": {
+    "target_manifest": "/home/him1/mujoco_bc/rcm_4090_deploy/configs/v12_reachable_development_targets_0p35um.json",
+    "manifest_sha256": "fcc4872a9d5b58bb7158b36d3c0ab6d7452e4d8d747317dfb077b6e7bbc815c7",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "target_ids": [
+      "target_d30721d6bc45",
+      "target_aa2ca282c44d",
+      "target_26985bd28045",
+      "target_3af19f0abe43",
+      "target_1f3394af4340",
+      "target_c3ec6b3c195b",
+      "target_6f265ab4f315",
+      "target_16f33fbaf614",
+      "target_29b219ad42c3",
+      "target_6cbc262e87a7",
+      "target_087ecb1a48ae",
+      "target_9d730c206335",
+      "target_8c09d0273c72",
+      "target_6568a41173bf",
+      "target_60c55f2f653c",
+      "target_a17303552cb6",
+      "target_fbc038a60a6e",
+      "target_baf07b4fdc81",
+      "target_9f48f99f6b42",
+      "target_ce1d61e67e1a"
+    ],
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61
+    ],
+    "max_steps": 1600,
+    "control_period_s": 0.05,
+    "workers": 4,
+    "strict_success": "<=0.35um with3 consecutive MotorExecution.settled observations",
+    "initial_state": "fresh scene default zero ABC",
+    "smoke": "check both model loaders and switch continuity before10+10 target test",
+    "training_updates": 0,
+    "retries": 0
+  },
+  "output_dir": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261208/dual_oct20_dev20_v1",
+  "superseded_run": "/home/him1/mujoco_bc/rcm_4090_deploy/runs/20261208/surface_dev20_v1"
+}

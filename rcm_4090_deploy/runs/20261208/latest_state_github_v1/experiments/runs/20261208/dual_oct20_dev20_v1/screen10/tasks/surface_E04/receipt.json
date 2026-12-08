@@ -1,0 +1,98 @@
+{
+  "status": "completed",
+  "signature": "8788df655e5ba9522d2d192c8719e6a40a20535a27fcde85dc639d1091485dd6",
+  "files": {
+    "cycles.json": "09f7f22cae2272f4a545f649790277b013239ef01c1884e8bf5811723a0c1355",
+    "progress.json": "e23bc29c22aec58cd96c2faccbd49d3584e6d1141805dc0fb6e268fc7490d617",
+    "result.json": "b74896bde5622a26be437cfd6eeee86e05d7ffb4b5bc8f31b94e4a6b7564b856",
+    "trace.npz": "aef33f67ad3ab81cdb379172d6dd3695f64c66995f5f61ec84955c59071e600d"
+  },
+  "result": {
+    "id": "E04",
+    "episode_index": 4,
+    "target_id": "target_1f3394af4340",
+    "seed": 46,
+    "target_robot_mm": [
+      -3.731860269439577,
+      5.9037119809473,
+      22.644855338903398
+    ],
+    "target_world_mm": [
+      348.4615110670426,
+      -14.99261224480178,
+      373.0675545320832
+    ],
+    "target_task_si": [
+      -0.16333140205857588,
+      -0.011553116755254679,
+      0.019697469686539616
+    ],
+    "steps": 1600,
+    "max_steps": 1600,
+    "canonical_success": false,
+    "status": "completed",
+    "switched": true,
+    "switch_receipt": {
+      "action_cycle": 749,
+      "observed_OCT_norm_mm": 0.09934365749359131,
+      "history_before": 2,
+      "previous_action": [
+        0.00905176717787981,
+        -0.00025579921202734113,
+        -0.0004127100110054016
+      ],
+      "history_reset": false,
+      "physical_state_reset": false
+    },
+    "route_counts": {
+      "far": 748,
+      "near": 852
+    },
+    "far_model_sha256": "6cc389df3786f1f34c43cf65d6dc17fe910ab342fae8d84c8e37cea6a7db6c11",
+    "final_error_um": 2.5302590524811324,
+    "terminal_xyz_abs_um": [
+      2.0211068679145683,
+      0.38373742661867993,
+      1.4731203238511625
+    ],
+    "terminal_xyz_signed_um": [
+      -2.0211068679145683,
+      -0.38373742661867993,
+      1.4731203238511625
+    ],
+    "terminal_ABC_abs_Adeg_Bdeg_Cum": [
+      0.0018000000892364199,
+      0.0019484204177331321,
+      2.2874561468491095
+    ],
+    "tail200_max_error_um": 2.5302590524811324,
+    "maximum_penetration_um": 0.0,
+    "outside_substeps": 0,
+    "ABC_tail_moving_cycles": [
+      0,
+      0,
+      0
+    ],
+    "ABC_tail_reversals": [
+      0,
+      0,
+      0
+    ],
+    "surface_gates": {
+      "position": true,
+      "penetration": true,
+      "stopped_final3": true,
+      "tail200_ABC_zero": true,
+      "tail200_XYZ_zero": true,
+      "C_reversals_le4": false,
+      "inner_position": true
+    },
+    "surface_success": false,
+    "elapsed_s": 774.4707437829929,
+    "model_sha256": "97d2dff34f4baa2b6c5ef64eeb087084263f4546bba85883ef0e0ec4cc930394",
+    "ground_truth_used_for_control": false,
+    "target_manifest_sha256": "fcc4872a9d5b58bb7158b36d3c0ab6d7452e4d8d747317dfb077b6e7bbc815c7",
+    "default_model_adopted": false,
+    "mode": "evaluation"
+  }
+}
