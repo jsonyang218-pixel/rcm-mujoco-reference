@@ -10,7 +10,7 @@ Software-only MuJoCo evaluation; no physical or clinical validation. Normal moti
 | 0.2 mm approaches, 15 um handoff | 0/2 reached handoff. |
 | Standard start, 15 um handoff | J01 started at 19.546886 mm; 36.915670 um endpoint, never handed off. |
 | Standard start, 100 um handoff | Same J01; 0.133592 um endpoint and exact simulated actuator stillness for final 28.124 s. Full 1,600 cycles (80 s); no original protection aborts. First 1,007 far OCT observations/actions match control. |
-| Full-route four new goals | Running at capture; see in_progress and frozen manifest. No final claim. |
+| Full-route four new goals | 4/4 handoffs, 3/4 strict passes, one original protection abort. [Final outcomes](final_generalization/README.md). |
 
 The near checkpoint is available through Git LFS. The far checkpoint upload is pending and its pointer is deliberately not included here. FILES.json records the original and published hashes and the pending checkpoint identity. Numeric traces are gzip-compressed. Original rendered frames, caches, runtime environments, personal notes and credentials are excluded.
 

@@ -1,0 +1,99 @@
+{
+  "scope": "MuJoCo same-eye spatial generalization development pilot, one standard zero-ABC start per target; not external or clinical validation",
+  "manifest_sha256": "7050627d384fd313c83ece6e2f3dceaac7e449bb5d30e3dd16e44c4db6d484d5",
+  "evaluator_sha256": "df99b8d9a5c38ee24a67db0794836a438e51821701c4386e9d90af9ab35352c9",
+  "weight_sha256": {
+    "far": "6cc389df3786f1f34c43cf65d6dc17fe910ab342fae8d84c8e37cea6a7db6c11",
+    "near": "db7447f141bc2430726ee21a9ef237e5391705560fc54a8bc356237671058649"
+  },
+  "strict_pass_definition": "Finish 1600 control cycles with no protection abort; simulated actuators exactly still and 3D tip-reference error below 0.35 um at every native sample of final 2 s.",
+  "handoffs": 4,
+  "strict_pass": 3,
+  "attempted": 4,
+  "episodes": [
+    {
+      "case": "K01_S0",
+      "start_distance_mm": 19.61707594,
+      "status": "completed",
+      "first_near_cycle_zero_based": 1023,
+      "oct_handoff_two_um": [
+        99.98197476378577,
+        99.38251136117306
+      ],
+      "verified_motor_continuity": true,
+      "far_actions": 1023,
+      "near_actions": 577,
+      "native_samples": 40000,
+      "strict_pass": true,
+      "endpoint_error_um": 0.1270632098949875,
+      "final_2s_max_um": 0.1270632098949875,
+      "continuous_hold_to_end_s": 27.354,
+      "abort_cycle_zero_based": null,
+      "abort_reason": null,
+      "last_sample_before_or_at_abort_um": null
+    },
+    {
+      "case": "K02_S0",
+      "start_distance_mm": 19.59517447,
+      "status": "completed",
+      "first_near_cycle_zero_based": 1001,
+      "oct_handoff_two_um": [
+        98.07251456256914,
+        95.61378030462012
+      ],
+      "verified_motor_continuity": true,
+      "far_actions": 1001,
+      "near_actions": 599,
+      "native_samples": 40000,
+      "strict_pass": true,
+      "endpoint_error_um": 0.07828660611172578,
+      "final_2s_max_um": 0.07828660611172578,
+      "continuous_hold_to_end_s": 28.314,
+      "abort_cycle_zero_based": null,
+      "abort_reason": null,
+      "last_sample_before_or_at_abort_um": null
+    },
+    {
+      "case": "K03_S0",
+      "start_distance_mm": 19.87349338,
+      "status": "failed",
+      "first_near_cycle_zero_based": 1035,
+      "oct_handoff_two_um": [
+        99.57363199539658,
+        99.611863559012
+      ],
+      "verified_motor_continuity": true,
+      "far_actions": 1035,
+      "near_actions": 11,
+      "native_samples": 26144,
+      "strict_pass": false,
+      "endpoint_error_um": null,
+      "final_2s_max_um": null,
+      "continuous_hold_to_end_s": null,
+      "abort_cycle_zero_based": 1045,
+      "abort_reason": "ValueError('1 um outward-retina gate exceeded')",
+      "last_sample_before_or_at_abort_um": 1.5455714303719539
+    },
+    {
+      "case": "K04_S0",
+      "start_distance_mm": 19.58627713,
+      "status": "completed",
+      "first_near_cycle_zero_based": 917,
+      "oct_handoff_two_um": [
+        96.9830430160131,
+        95.27532698335277
+      ],
+      "verified_motor_continuity": true,
+      "far_actions": 917,
+      "near_actions": 683,
+      "native_samples": 40000,
+      "strict_pass": true,
+      "endpoint_error_um": 0.11047396183852869,
+      "final_2s_max_um": 0.11047396183852869,
+      "continuous_hold_to_end_s": 32.514,
+      "abort_cycle_zero_based": null,
+      "abort_reason": null,
+      "last_sample_before_or_at_abort_um": null
+    }
+  ]
+}
